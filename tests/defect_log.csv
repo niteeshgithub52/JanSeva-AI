@@ -1,0 +1,5 @@
+Defect_ID,Module,Description,Severity,Priority,Status,Resolution
+BUG001,Officer Workspace,Authentication not implemented,Critical,High,Open,Implement role based access control before deployment
+BUG002,Citizen Portal,Duplicate submission prevention not implemented,High,High,Open,Implement idempotent submission handling
+BUG003,Audit Management,Status change history not recorded,High,High,Open,Implement audit trail
+BUG004,AI Classification,Synthetic training data limits generalization,High,High,Open,Collect representative labeled data and evaluate

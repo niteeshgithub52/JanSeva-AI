@@ -1,0 +1,31 @@
+Test_ID,Module,Test_Scenario,Expected_Result,Actual_Result,Status,Severity
+TC001,Citizen Portal,Submit valid grievance,Grievance created with unique ID,,Not Run,High
+TC002,Citizen Portal,Submit empty complaint,Validation error displayed,,Not Run,High
+TC003,Citizen Portal,Submit without department,Submission prevented,,Not Run,High
+TC004,Citizen Portal,Change selected state,District options updated,,Not Run,Medium
+TC005,AI Classification,Analyze valid complaint,Department suggestion or abstention displayed,,Not Run,High
+TC006,AI Classification,Analyze ambiguous complaint,Human verification available,,Not Run,High
+TC007,Tracking,Search valid grievance ID,Grievance details displayed,,Not Run,High
+TC008,Tracking,Search invalid grievance ID,Not found message displayed,,Not Run,Medium
+TC009,Officer Workspace,Update status to In Progress,Database status updated,,Not Run,High
+TC010,Officer Workspace,Resolve grievance,Resolution date and duration recorded,,Not Run,High
+TC011,Officer Workspace,Reassign department,Department updated,,Not Run,High
+TC012,Feedback,Submit rating after resolution,Rating stored,,Not Run,Medium
+TC013,Feedback,Submit rating before resolution,Feedback unavailable,,Not Run,Medium
+TC014,Feedback,Submit duplicate feedback,Duplicate feedback prevented,,Not Run,Medium
+TC015,Executive Dashboard,Submit new grievance,Total grievance KPI increases,,Not Run,High
+TC016,Executive Dashboard,Resolve grievance,Resolved KPI increases,,Not Run,High
+TC017,Advanced Analytics,Apply department filter,All relevant metrics update,,Not Run,High
+TC018,Advanced Analytics,Apply state filter,Regional metrics update,,Not Run,High
+TC019,Advanced Analytics,Apply date range,Selected submission cohort displayed,,Not Run,High
+TC020,Advanced Analytics,Select invalid date range,Validation error displayed,,Not Run,Medium
+TC021,Advanced Analytics,Change SLA target,SLA metrics recalculated,,Not Run,High
+TC022,Advanced Analytics,Select district drilldown,District performance displayed,,Not Run,Medium
+TC023,Advanced Analytics,Download KPI report,CSV file downloaded,,Not Run,Medium
+TC024,Advanced Analytics,Download filtered dataset,Export matches filters,,Not Run,Medium
+TC025,Advanced Analytics,Apply filters with no results,Empty state displayed,,Not Run,Medium
+TC026,Security,Enter SQL injection test string,No unauthorized records returned,,Not Run,High
+TC027,UI,Open all navigation pages,Pages render without errors,,Not Run,High
+TC028,Database,Restart application,Submitted data remains available,,Not Run,High
+TC029,Citizen Portal,Click submit repeatedly,Accidental duplicate submission prevented,,Not Run,High
+TC030,Security,Access officer workspace without login,Unauthorized access prevented,,Not Run,Critical

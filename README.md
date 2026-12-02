@@ -354,4 +354,4 @@ Artificial Intelligence and Technology Consulting.
 
 This project is an independent educational prototype.
 It is not an official government grievance platform
-and is not affiliated with Deloitte or any government agency.
+and is not affiliated any government agency.

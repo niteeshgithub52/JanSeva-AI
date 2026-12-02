@@ -1,0 +1,136 @@
+/* ========================================
+   JANSEVA AI - ENTERPRISE DESIGN SYSTEM
+   ======================================== */
+
+:root {
+    --primary: #102641;
+    --blue: #2563EB;
+    --success: #16836B;
+    --warning: #B45309;
+    --critical: #DC2626;
+    --background: #F5F7FA;
+    --white: #FFFFFF;
+    --text: #1E293B;
+    --border: #E2E8F0;
+}
+
+/* Main application */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Inter, Arial, sans-serif;
+}
+
+/* Main content */
+
+.block-container {
+    max-width: 1440px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: #FFFFFF;
+    border-right: 1px solid var(--border);
+}
+
+/* Headings */
+
+h1,
+h2,
+h3 {
+    color: var(--primary);
+    font-weight: 650;
+}
+
+/* Application banner */
+
+.app-banner {
+    background: var(--primary);
+    color: white;
+    padding: 24px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+.app-banner h1 {
+    color: white;
+    margin: 0;
+}
+
+.app-banner p {
+    color: #CBD5E1;
+    margin-top: 8px;
+}
+
+/* KPI cards */
+
+[data-testid="stMetric"] {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Buttons */
+
+.stButton>button {
+    border-radius: 8px;
+    font-weight: 600;
+    min-height: 42px;
+    transition: 0.2s ease;
+}
+
+/* Forms */
+
+[data-testid="stForm"] {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+/* Status indicators */
+
+.status-resolved {
+    color: #166534;
+    background: #DCFCE7;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.status-pending {
+    color: #92400E;
+    background: #FEF3C7;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.status-progress {
+    color: #1D4ED8;
+    background: #DBEAFE;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.priority-critical {
+    color: #991B1B;
+    background: #FEE2E2;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+/* Footer */
+
+.app-footer {
+    text-align: center;
+    color: #64748B;
+    font-size: 13px;
+    padding: 20px;
+    border-top: 1px solid var(--border);
+    margin-top: 30px;
+}

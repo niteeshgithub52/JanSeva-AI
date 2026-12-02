@@ -9,6 +9,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
+from dashboard.advanced_analytics import render_advanced_dashboard
 from src.database_service import (
     create_grievance,
     database_health_check,
@@ -914,6 +915,7 @@ with st.sidebar:
             "Track Grievance",
             "Officer Workspace",
             "Public Services Analytics",
+            "Executive Intelligence",
             "AI Model Insights",
             "About Project",
         ],
@@ -946,6 +948,7 @@ pages = {
     "Track Grievance": tracking_page,
     "Officer Workspace": officer_page,
     "Public Services Analytics": analytics_page,
+    "Executive Intelligence": render_advanced_dashboard,
     "AI Model Insights": ai_insights_page,
     "About Project": about_page,
 }

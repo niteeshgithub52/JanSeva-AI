@@ -1,0 +1,481 @@
+Complaint_ID,Complaint,Department,Template_Group,Predicted_Department,Correct_Prediction
+NLP001979,Please investigate because the property tax assessment is incorrect and requires immediate attention.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000135,I am raising a complaint because the borewell is not functioning Kindly take appropriate action.,Water Supply,water_supply_07,Healthcare,False
+NLP001290,Residents have complained that the transport permit is delayed in our area.,Transport,transport_05,Transport,True
+NLP001908,Please investigate because the residence certificate is delayed Kindly take appropriate action.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP001522,Please investigate because the scholarship payment is delayed since yesterday.,Education,education_02,Education,True
+NLP000519,The transformer is producing sparks since yesterday.,Electricity,electricity_11,Electricity,True
+NLP000975,The primary health centre is closed Kindly take appropriate action.,Healthcare,healthcare_04,Healthcare,True
+NLP001674,Please investigate because the student certificate has not been issued,Education,education_09,Revenue Services,False
+NLP001436,I am raising a complaint because the bus shelter is damaged in our area.,Transport,transport_12,Transport,True
+NLP000963,Please investigate because the primary health centre is closed Please resolve this issue.,Healthcare,healthcare_04,Healthcare,True
+NLP002322,Please investigate because the waste disposal facility is not functioning since yesterday.,Sanitation,sanitation_12,Sanitation,True
+NLP001666,I am raising a complaint because the student certificate has not been issued in our area.,Education,education_09,Revenue Services,False
+NLP000556,Residents have complained that the electric cable is damaged Please resolve this issue.,Electricity,electricity_13,Electricity,True
+NLP000875,We need assistance because the public market building needs repairs since yesterday.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP001128,We need assistance because the public hospital has insufficient beds in our area.,Healthcare,healthcare_12,Healthcare,True
+NLP001540,We need assistance because the scholarship payment is delayed and requires immediate attention.,Education,education_02,Education,True
+NLP001434,I would like to report that the bus shelter is damaged This problem is affecting residents.,Transport,transport_12,Transport,True
+NLP000887,We need assistance because the street signboards are missing This problem is affecting residents.,Municipal Services,municipal_services_15,Sanitation,False
+NLP001969,I would like to report that the property tax assessment is incorrect in our area.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000870,I am raising a complaint because the public market building needs repairs in our area.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP000810,Residents have complained that the public garden requires maintenance This problem is affecting residents.,Municipal Services,municipal_services_11,Transport,False
+NLP001668,The student certificate has not been issued and requires immediate attention.,Education,education_09,Revenue Services,False
+NLP001628,Residents have complained that the school laboratory lacks equipment,Education,education_07,Education,True
+NLP001906,Please investigate because the residence certificate is delayed in our area.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP000980,Please investigate because the primary health centre is closed in our area.,Healthcare,healthcare_04,Healthcare,True
+NLP001138,Residents have complained that the public hospital has insufficient beds Please resolve this issue.,Healthcare,healthcare_12,Healthcare,True
+NLP002286,We need assistance because the public dustbins are overflowing in our area.,Sanitation,sanitation_10,Municipal Services,False
+NLP001129,Residents have complained that the public hospital has insufficient beds since yesterday.,Healthcare,healthcare_12,Healthcare,True
+NLP001871,Please investigate because the land ownership records are incorrect Please resolve this issue.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP001964,I am raising a complaint because the property tax assessment is incorrect Please resolve this issue.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP001488,I am raising a complaint because the bus conductor is refusing to issue tickets and requires immediate attention.,Transport,transport_15,Transport,True
+NLP001160,I would like to report that the health centre lacks essential medicines in our area.,Healthcare,healthcare_13,Healthcare,True
+NLP000297,I would like to report that the public drinking water tap is broken for the past three days.,Water Supply,water_supply_15,Water Supply,True
+NLP001531,We need assistance because the scholarship payment is delayed since yesterday.,Education,education_02,Education,True
+NLP000820,I would like to report that the public garden requires maintenance in our area.,Municipal Services,municipal_services_11,Transport,False
+NLP000097,We need assistance because the public water tank is damaged and requires immediate attention.,Water Supply,water_supply_05,Water Supply,True
+NLP000283,We need assistance because the public drinking water tap is broken Please resolve this issue.,Water Supply,water_supply_15,Water Supply,True
+NLP001487,We need assistance because the bus conductor is refusing to issue tickets Kindly take appropriate action.,Transport,transport_15,Transport,True
+NLP002176,Residents have complained that the public toilet is not clean for the past three days.,Sanitation,sanitation_04,Transport,False
+NLP000510,Please investigate because the transformer is producing sparks and requires immediate attention.,Electricity,electricity_11,Electricity,True
+NLP000545,Residents have complained that the electric cable is damaged,Electricity,electricity_13,Electricity,True
+NLP000125,I am raising a complaint because the borewell is not functioning for the past three days.,Water Supply,water_supply_07,Electricity,False
+NLP000882,The street signboards are missing and requires immediate attention.,Municipal Services,municipal_services_15,Sanitation,False
+NLP001912,Residents have complained that the residence certificate is delayed,Revenue Services,revenue_services_06,Revenue Services,True
+NLP000555,We need assistance because the electric cable is damaged in our area.,Electricity,electricity_13,Electricity,True
+NLP001870,We need assistance because the land ownership records are incorrect Please resolve this issue.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP001139,I am raising a complaint because the public hospital has insufficient beds This problem is affecting residents.,Healthcare,healthcare_12,Healthcare,True
+NLP001865,The land ownership records are incorrect and requires immediate attention.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP000966,Please investigate because the primary health centre is closed since yesterday.,Healthcare,healthcare_04,Healthcare,True
+NLP001966,We need assistance because the property tax assessment is incorrect and requires immediate attention.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000292,We need assistance because the public drinking water tap is broken in our area.,Water Supply,water_supply_15,Water Supply,True
+NLP001421,Residents have complained that the bus shelter is damaged for the past three days.,Transport,transport_12,Transport,True
+NLP000300,We need assistance because the public drinking water tap is broken This problem is affecting residents.,Water Supply,water_supply_15,Water Supply,True
+NLP002295,Please investigate because the public dustbins are overflowing,Sanitation,sanitation_10,Municipal Services,False
+NLP000085,I am raising a complaint because the public water tank is damaged,Water Supply,water_supply_05,Water Supply,True
+NLP001880,Please investigate because the land ownership records are incorrect and requires immediate attention.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP001977,Residents have complained that the property tax assessment is incorrect in our area.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000291,We need assistance because the public drinking water tap is broken,Water Supply,water_supply_15,Water Supply,True
+NLP001875,We need assistance because the land ownership records are incorrect This problem is affecting residents.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP000862,I would like to report that the public market building needs repairs This problem is affecting residents.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP001536,Residents have complained that the scholarship payment is delayed in our area.,Education,education_02,Education,True
+NLP000801,The public garden requires maintenance Kindly take appropriate action.,Municipal Services,municipal_services_11,Transport,False
+NLP000136,Please investigate because the borewell is not functioning in our area.,Water Supply,water_supply_07,Electricity,False
+NLP000890,The street signboards are missing since yesterday.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000974,We need assistance because the primary health centre is closed and requires immediate attention.,Healthcare,healthcare_04,Healthcare,True
+NLP000290,Residents have complained that the public drinking water tap is broken This problem is affecting residents.,Water Supply,water_supply_15,Water Supply,True
+NLP000874,I would like to report that the public market building needs repairs Please resolve this issue.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP000129,Residents have complained that the borewell is not functioning,Water Supply,water_supply_07,Healthcare,False
+NLP001495,Residents have complained that the bus conductor is refusing to issue tickets since yesterday.,Transport,transport_15,Transport,True
+NLP000811,Please investigate because the public garden requires maintenance in our area.,Municipal Services,municipal_services_11,Transport,False
+NLP000509,We need assistance because the transformer is producing sparks This problem is affecting residents.,Electricity,electricity_11,Electricity,True
+NLP001630,We need assistance because the school laboratory lacks equipment Please resolve this issue.,Education,education_07,Education,True
+NLP000508,We need assistance because the transformer is producing sparks Please resolve this issue.,Electricity,electricity_11,Electricity,True
+NLP002168,I am raising a complaint because the public toilet is not clean in our area.,Sanitation,sanitation_04,Transport,False
+NLP000299,Please investigate because the public drinking water tap is broken for the past three days.,Water Supply,water_supply_15,Water Supply,True
+NLP000582,Please investigate because there is unusually low voltage in our area.,Electricity,electricity_15,Electricity,True
+NLP001967,The property tax assessment is incorrect since yesterday.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP002175,The public toilet is not clean This problem is affecting residents.,Sanitation,sanitation_04,Transport,False
+NLP001293,The transport permit is delayed Kindly take appropriate action.,Transport,transport_05,Transport,True
+NLP000282,The public drinking water tap is broken for the past three days.,Water Supply,water_supply_15,Water Supply,True
+NLP001868,I am raising a complaint because the land ownership records are incorrect,Revenue Services,revenue_services_04,Revenue Services,True
+NLP000977,The primary health centre is closed,Healthcare,healthcare_04,Healthcare,True
+NLP000893,We need assistance because the street signboards are missing and requires immediate attention.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000121,The borewell is not functioning Kindly take appropriate action.,Water Supply,water_supply_07,Electricity,False
+NLP000284,We need assistance because the public drinking water tap is broken since yesterday.,Water Supply,water_supply_15,Water Supply,True
+NLP001437,Please investigate because the bus shelter is damaged Kindly take appropriate action.,Transport,transport_12,Transport,True
+NLP000600,Please investigate because there is unusually low voltage This problem is affecting residents.,Electricity,electricity_15,Electricity,True
+NLP001905,Please investigate because the residence certificate is delayed Please resolve this issue.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP001428,The bus shelter is damaged This problem is affecting residents.,Transport,transport_12,Transport,True
+NLP001976,I am raising a complaint because the property tax assessment is incorrect since yesterday.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000287,I am raising a complaint because the public drinking water tap is broken for the past three days.,Water Supply,water_supply_15,Water Supply,True
+NLP001438,I am raising a complaint because the bus shelter is damaged Please resolve this issue.,Transport,transport_12,Transport,True
+NLP002300,I would like to report that the public dustbins are overflowing,Sanitation,sanitation_10,Municipal Services,False
+NLP000583,We need assistance because there is unusually low voltage in our area.,Electricity,electricity_15,Electricity,True
+NLP000597,I would like to report that there is unusually low voltage in our area.,Electricity,electricity_15,Electricity,True
+NLP000298,The public drinking water tap is broken since yesterday.,Water Supply,water_supply_15,Water Supply,True
+NLP000100,I would like to report that the public water tank is damaged Kindly take appropriate action.,Water Supply,water_supply_05,Water Supply,True
+NLP000884,The street signboards are missing,Municipal Services,municipal_services_15,Sanitation,False
+NLP001494,We need assistance because the bus conductor is refusing to issue tickets Please resolve this issue.,Transport,transport_15,Transport,True
+NLP000512,Residents have complained that the transformer is producing sparks and requires immediate attention.,Electricity,electricity_11,Electricity,True
+NLP000808,I am raising a complaint because the public garden requires maintenance Please resolve this issue.,Municipal Services,municipal_services_11,Transport,False
+NLP002294,Please investigate because the public dustbins are overflowing This problem is affecting residents.,Sanitation,sanitation_10,Municipal Services,False
+NLP000549,I would like to report that the electric cable is damaged in our area.,Electricity,electricity_13,Electricity,True
+NLP000288,I am raising a complaint because the public drinking water tap is broken in our area.,Water Supply,water_supply_15,Water Supply,True
+NLP000515,We need assistance because the transformer is producing sparks,Electricity,electricity_11,Electricity,True
+NLP001500,I am raising a complaint because the bus conductor is refusing to issue tickets,Transport,transport_15,Transport,True
+NLP001282,Please investigate because the transport permit is delayed Kindly take appropriate action.,Transport,transport_05,Transport,True
+NLP000599,I would like to report that there is unusually low voltage and requires immediate attention.,Electricity,electricity_15,Electricity,True
+NLP000964,Residents have complained that the primary health centre is closed since yesterday.,Healthcare,healthcare_04,Healthcare,True
+NLP000122,I would like to report that the borewell is not functioning in our area.,Water Supply,water_supply_07,Electricity,False
+NLP001152,The health centre lacks essential medicines and requires immediate attention.,Healthcare,healthcare_13,Healthcare,True
+NLP001133,We need assistance because the public hospital has insufficient beds Please resolve this issue.,Healthcare,healthcare_12,Healthcare,True
+NLP000809,I would like to report that the public garden requires maintenance Please resolve this issue.,Municipal Services,municipal_services_11,Transport,False
+NLP001481,We need assistance because the bus conductor is refusing to issue tickets and requires immediate attention.,Transport,transport_15,Transport,True
+NLP000592,I am raising a complaint because there is unusually low voltage in our area.,Electricity,electricity_15,Electricity,True
+NLP002296,I am raising a complaint because the public dustbins are overflowing for the past three days.,Sanitation,sanitation_10,Municipal Services,False
+NLP000553,I would like to report that the electric cable is damaged This problem is affecting residents.,Electricity,electricity_13,Electricity,True
+NLP000088,Please investigate because the public water tank is damaged and requires immediate attention.,Water Supply,water_supply_05,Water Supply,True
+NLP002162,Residents have complained that the public toilet is not clean Please resolve this issue.,Sanitation,sanitation_04,Transport,False
+NLP000544,I am raising a complaint because the electric cable is damaged and requires immediate attention.,Electricity,electricity_13,Electricity,True
+NLP000965,Residents have complained that the primary health centre is closed Kindly take appropriate action.,Healthcare,healthcare_04,Healthcare,True
+NLP000501,Residents have complained that the transformer is producing sparks in our area.,Electricity,electricity_11,Electricity,True
+NLP001422,I am raising a complaint because the bus shelter is damaged This problem is affecting residents.,Transport,transport_12,Transport,True
+NLP000558,Please investigate because the electric cable is damaged in our area.,Electricity,electricity_13,Electricity,True
+NLP000880,Residents have complained that the public market building needs repairs This problem is affecting residents.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP000591,I am raising a complaint because there is unusually low voltage since yesterday.,Electricity,electricity_15,Electricity,True
+NLP000520,I would like to report that the transformer is producing sparks in our area.,Electricity,electricity_11,Electricity,True
+NLP000507,Residents have complained that the transformer is producing sparks for the past three days.,Electricity,electricity_11,Electricity,True
+NLP001125,Residents have complained that the public hospital has insufficient beds for the past three days.,Healthcare,healthcare_12,Healthcare,True
+NLP000084,Please investigate because the public water tank is damaged in our area.,Water Supply,water_supply_05,Water Supply,True
+NLP002166,Please investigate because the public toilet is not clean This problem is affecting residents.,Sanitation,sanitation_04,Transport,False
+NLP002171,Residents have complained that the public toilet is not clean This problem is affecting residents.,Sanitation,sanitation_04,Transport,False
+NLP001526,Residents have complained that the scholarship payment is delayed Kindly take appropriate action.,Education,education_02,Education,True
+NLP001965,Residents have complained that the property tax assessment is incorrect,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000863,We need assistance because the public market building needs repairs in our area.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP001916,We need assistance because the residence certificate is delayed in our area.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP001134,The public hospital has insufficient beds Please resolve this issue.,Healthcare,healthcare_12,Healthcare,True
+NLP000586,I would like to report that there is unusually low voltage Kindly take appropriate action.,Electricity,electricity_15,Electricity,True
+NLP000295,We need assistance because the public drinking water tap is broken Kindly take appropriate action.,Water Supply,water_supply_15,Water Supply,True
+NLP000589,There is unusually low voltage and requires immediate attention.,Electricity,electricity_15,Electricity,True
+NLP001877,Residents have complained that the land ownership records are incorrect Please resolve this issue.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP000803,I would like to report that the public garden requires maintenance and requires immediate attention.,Municipal Services,municipal_services_11,Transport,False
+NLP001911,Residents have complained that the residence certificate is delayed and requires immediate attention.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP001147,The health centre lacks essential medicines,Healthcare,healthcare_13,Healthcare,True
+NLP000557,The electric cable is damaged for the past three days.,Electricity,electricity_13,Electricity,True
+NLP001288,Please investigate because the transport permit is delayed This problem is affecting residents.,Transport,transport_05,Transport,True
+NLP002290,Residents have complained that the public dustbins are overflowing Please resolve this issue.,Sanitation,sanitation_10,Municipal Services,False
+NLP000092,I am raising a complaint because the public water tank is damaged for the past three days.,Water Supply,water_supply_05,Water Supply,True
+NLP000868,We need assistance because the public market building needs repairs Please resolve this issue.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP000818,I am raising a complaint because the public garden requires maintenance in our area.,Municipal Services,municipal_services_11,Transport,False
+NLP001901,Please investigate because the residence certificate is delayed since yesterday.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP001294,Residents have complained that the transport permit is delayed Please resolve this issue.,Transport,transport_05,Transport,True
+NLP002324,I am raising a complaint because the waste disposal facility is not functioning This problem is affecting residents.,Sanitation,sanitation_12,Sanitation,True
+NLP001904,I am raising a complaint because the residence certificate is delayed in our area.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP000124,I would like to report that the borewell is not functioning since yesterday.,Water Supply,water_supply_07,Healthcare,False
+NLP000892,We need assistance because the street signboards are missing Kindly take appropriate action.,Municipal Services,municipal_services_15,Sanitation,False
+NLP002335,I would like to report that the waste disposal facility is not functioning,Sanitation,sanitation_12,Sanitation,True
+NLP002282,We need assistance because the public dustbins are overflowing for the past three days.,Sanitation,sanitation_10,Municipal Services,False
+NLP001533,We need assistance because the scholarship payment is delayed,Education,education_02,Education,True
+NLP000962,I would like to report that the primary health centre is closed since yesterday.,Healthcare,healthcare_04,Healthcare,True
+NLP001978,I would like to report that the property tax assessment is incorrect since yesterday.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP002174,The public toilet is not clean,Sanitation,sanitation_04,Transport,False
+NLP001122,Please investigate because the public hospital has insufficient beds since yesterday.,Healthcare,healthcare_12,Healthcare,True
+NLP001132,I would like to report that the public hospital has insufficient beds since yesterday.,Healthcare,healthcare_12,Healthcare,True
+NLP000506,I would like to report that the transformer is producing sparks Please resolve this issue.,Electricity,electricity_11,Electricity,True
+NLP001286,We need assistance because the transport permit is delayed since yesterday.,Transport,transport_05,Transport,True
+NLP001524,The scholarship payment is delayed Kindly take appropriate action.,Education,education_02,Education,True
+NLP000979,Residents have complained that the primary health centre is closed for the past three days.,Healthcare,healthcare_04,Healthcare,True
+NLP001961,I would like to report that the property tax assessment is incorrect Kindly take appropriate action.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP001869,The land ownership records are incorrect This problem is affecting residents.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP000584,Residents have complained that there is unusually low voltage Kindly take appropriate action.,Electricity,electricity_15,Electricity,True
+NLP001919,We need assistance because the residence certificate is delayed This problem is affecting residents.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP001289,The transport permit is delayed for the past three days.,Transport,transport_05,Transport,True
+NLP001971,I am raising a complaint because the property tax assessment is incorrect and requires immediate attention.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP002332,We need assistance because the waste disposal facility is not functioning since yesterday.,Sanitation,sanitation_12,Sanitation,True
+NLP000889,Please investigate because the street signboards are missing since yesterday.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000585,I am raising a complaint because there is unusually low voltage Kindly take appropriate action.,Electricity,electricity_15,Electricity,True
+NLP000293,I would like to report that the public drinking water tap is broken since yesterday.,Water Supply,water_supply_15,Water Supply,True
+NLP001623,I am raising a complaint because the school laboratory lacks equipment in our area.,Education,education_07,Education,True
+NLP001527,Residents have complained that the scholarship payment is delayed for the past three days.,Education,education_02,Education,True
+NLP001863,The land ownership records are incorrect in our area.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP000894,Residents have complained that the street signboards are missing Please resolve this issue.,Municipal Services,municipal_services_15,Sanitation,False
+NLP002328,Please investigate because the waste disposal facility is not functioning,Sanitation,sanitation_12,Sanitation,True
+NLP002167,The public toilet is not clean for the past three days.,Sanitation,sanitation_04,Transport,False
+NLP001980,We need assistance because the property tax assessment is incorrect in our area.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000813,Please investigate because the public garden requires maintenance since yesterday.,Municipal Services,municipal_services_11,Transport,False
+NLP001667,I am raising a complaint because the student certificate has not been issued Kindly take appropriate action.,Education,education_09,Revenue Services,False
+NLP001963,Please investigate because the property tax assessment is incorrect Kindly take appropriate action.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000594,Please investigate because there is unusually low voltage and requires immediate attention.,Electricity,electricity_15,Electricity,True
+NLP001673,Please investigate because the student certificate has not been issued since yesterday.,Education,education_09,Revenue Services,False
+NLP001498,Residents have complained that the bus conductor is refusing to issue tickets,Transport,transport_15,Transport,True
+NLP000137,Please investigate because the borewell is not functioning Please resolve this issue.,Water Supply,water_supply_07,Healthcare,False
+NLP002323,The waste disposal facility is not functioning since yesterday.,Sanitation,sanitation_12,Sanitation,True
+NLP002281,I would like to report that the public dustbins are overflowing Please resolve this issue.,Sanitation,sanitation_10,Municipal Services,False
+NLP001968,We need assistance because the property tax assessment is incorrect This problem is affecting residents.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000817,I would like to report that the public garden requires maintenance This problem is affecting residents.,Municipal Services,municipal_services_11,Transport,False
+NLP001538,I would like to report that the scholarship payment is delayed Please resolve this issue.,Education,education_02,Education,True
+NLP000866,I am raising a complaint because the public market building needs repairs for the past three days.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP001633,Residents have complained that the school laboratory lacks equipment and requires immediate attention.,Education,education_07,Education,True
+NLP001284,I am raising a complaint because the transport permit is delayed for the past three days.,Transport,transport_05,Transport,True
+NLP001299,We need assistance because the transport permit is delayed This problem is affecting residents.,Transport,transport_05,Transport,True
+NLP000807,I would like to report that the public garden requires maintenance for the past three days.,Municipal Services,municipal_services_11,Transport,False
+NLP001492,Residents have complained that the bus conductor is refusing to issue tickets for the past three days.,Transport,transport_15,Transport,True
+NLP001300,I would like to report that the transport permit is delayed since yesterday.,Transport,transport_05,Transport,True
+NLP000819,The public garden requires maintenance Please resolve this issue.,Municipal Services,municipal_services_11,Transport,False
+NLP001879,I am raising a complaint because the land ownership records are incorrect in our area.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP001135,Residents have complained that the public hospital has insufficient beds,Healthcare,healthcare_12,Healthcare,True
+NLP001914,I would like to report that the residence certificate is delayed for the past three days.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP001126,I would like to report that the public hospital has insufficient beds in our area.,Healthcare,healthcare_12,Healthcare,True
+NLP001136,I am raising a complaint because the public hospital has insufficient beds in our area.,Healthcare,healthcare_12,Healthcare,True
+NLP001430,We need assistance because the bus shelter is damaged,Transport,transport_12,Transport,True
+NLP000552,Residents have complained that the electric cable is damaged for the past three days.,Electricity,electricity_13,Electricity,True
+NLP001670,The student certificate has not been issued This problem is affecting residents.,Education,education_09,Revenue Services,False
+NLP000593,Please investigate because there is unusually low voltage Please resolve this issue.,Electricity,electricity_15,Electricity,True
+NLP001287,I am raising a complaint because the transport permit is delayed in our area.,Transport,transport_05,Transport,True
+NLP001291,Please investigate because the transport permit is delayed in our area.,Transport,transport_05,Transport,True
+NLP000514,I am raising a complaint because the transformer is producing sparks since yesterday.,Electricity,electricity_11,Electricity,True
+NLP000082,Residents have complained that the public water tank is damaged Please resolve this issue.,Water Supply,water_supply_05,Water Supply,True
+NLP002180,Please investigate because the public toilet is not clean Kindly take appropriate action.,Sanitation,sanitation_04,Transport,False
+NLP001876,I would like to report that the land ownership records are incorrect for the past three days.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP001144,Please investigate because the health centre lacks essential medicines,Healthcare,healthcare_13,Healthcare,True
+NLP001534,Please investigate because the scholarship payment is delayed This problem is affecting residents.,Education,education_02,Education,True
+NLP000087,I would like to report that the public water tank is damaged This problem is affecting residents.,Water Supply,water_supply_05,Water Supply,True
+NLP001423,The bus shelter is damaged for the past three days.,Transport,transport_12,Transport,True
+NLP000590,Please investigate because there is unusually low voltage since yesterday.,Electricity,electricity_15,Electricity,True
+NLP000286,Please investigate because the public drinking water tap is broken and requires immediate attention.,Water Supply,water_supply_15,Water Supply,True
+NLP001622,The school laboratory lacks equipment and requires immediate attention.,Education,education_07,Education,True
+NLP001661,Please investigate because the student certificate has not been issued Please resolve this issue.,Education,education_09,Revenue Services,False
+NLP001671,We need assistance because the student certificate has not been issued for the past three days.,Education,education_09,Revenue Services,False
+NLP000967,Residents have complained that the primary health centre is closed in our area.,Healthcare,healthcare_04,Healthcare,True
+NLP001675,I would like to report that the student certificate has not been issued in our area.,Education,education_09,Revenue Services,False
+NLP001678,We need assistance because the student certificate has not been issued Please resolve this issue.,Education,education_09,Revenue Services,False
+NLP002283,Please investigate because the public dustbins are overflowing and requires immediate attention.,Sanitation,sanitation_10,Municipal Services,False
+NLP001621,Please investigate because the school laboratory lacks equipment since yesterday.,Education,education_07,Education,True
+NLP001431,I would like to report that the bus shelter is damaged Please resolve this issue.,Transport,transport_12,Transport,True
+NLP000969,The primary health centre is closed since yesterday.,Healthcare,healthcare_04,Healthcare,True
+NLP000814,The public garden requires maintenance This problem is affecting residents.,Municipal Services,municipal_services_11,Transport,False
+NLP001910,Residents have complained that the residence certificate is delayed in our area.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP001874,I am raising a complaint because the land ownership records are incorrect since yesterday.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP000127,We need assistance because the borewell is not functioning This problem is affecting residents.,Water Supply,water_supply_07,Electricity,False
+NLP000888,Residents have complained that the street signboards are missing This problem is affecting residents.,Municipal Services,municipal_services_15,Sanitation,False
+NLP001862,Please investigate because the land ownership records are incorrect,Revenue Services,revenue_services_04,Revenue Services,True
+NLP001158,I am raising a complaint because the health centre lacks essential medicines Kindly take appropriate action.,Healthcare,healthcare_13,Healthcare,True
+NLP000872,The public market building needs repairs for the past three days.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP001669,I am raising a complaint because the student certificate has not been issued since yesterday.,Education,education_09,Revenue Services,False
+NLP000130,We need assistance because the borewell is not functioning Kindly take appropriate action.,Water Supply,water_supply_07,Healthcare,False
+NLP001872,I would like to report that the land ownership records are incorrect,Revenue Services,revenue_services_04,Revenue Services,True
+NLP001285,I am raising a complaint because the transport permit is delayed This problem is affecting residents.,Transport,transport_05,Transport,True
+NLP002327,Residents have complained that the waste disposal facility is not functioning and requires immediate attention.,Sanitation,sanitation_12,Sanitation,True
+NLP001491,Residents have complained that the bus conductor is refusing to issue tickets and requires immediate attention.,Transport,transport_15,Transport,True
+NLP000865,Residents have complained that the public market building needs repairs and requires immediate attention.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP000517,I would like to report that the transformer is producing sparks since yesterday.,Electricity,electricity_11,Electricity,True
+NLP000598,There is unusually low voltage Kindly take appropriate action.,Electricity,electricity_15,Electricity,True
+NLP000289,I am raising a complaint because the public drinking water tap is broken Please resolve this issue.,Water Supply,water_supply_15,Water Supply,True
+NLP001121,The public hospital has insufficient beds for the past three days.,Healthcare,healthcare_12,Healthcare,True
+NLP000550,The electric cable is damaged,Electricity,electricity_13,Electricity,True
+NLP001489,I am raising a complaint because the bus conductor is refusing to issue tickets Please resolve this issue.,Transport,transport_15,Transport,True
+NLP000554,I would like to report that the electric cable is damaged for the past three days.,Electricity,electricity_13,Electricity,True
+NLP001484,The bus conductor is refusing to issue tickets for the past three days.,Transport,transport_15,Transport,True
+NLP002177,I would like to report that the public toilet is not clean,Sanitation,sanitation_04,Transport,False
+NLP002298,We need assistance because the public dustbins are overflowing,Sanitation,sanitation_10,Municipal Services,False
+NLP000296,The public drinking water tap is broken Please resolve this issue.,Water Supply,water_supply_15,Water Supply,True
+NLP000089,The public water tank is damaged for the past three days.,Water Supply,water_supply_05,Water Supply,True
+NLP000132,We need assistance because the borewell is not functioning in our area.,Water Supply,water_supply_07,Electricity,False
+NLP001424,Please investigate because the bus shelter is damaged since yesterday.,Transport,transport_12,Transport,True
+NLP001873,The land ownership records are incorrect since yesterday.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP001878,We need assistance because the land ownership records are incorrect since yesterday.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP001624,The school laboratory lacks equipment Please resolve this issue.,Education,education_07,Education,True
+NLP000898,Residents have complained that the street signboards are missing in our area.,Municipal Services,municipal_services_15,Sanitation,False
+NLP001973,I am raising a complaint because the property tax assessment is incorrect,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000139,I am raising a complaint because the borewell is not functioning This problem is affecting residents.,Water Supply,water_supply_07,Electricity,False
+NLP000559,The electric cable is damaged Kindly take appropriate action.,Electricity,electricity_13,Electricity,True
+NLP000140,I would like to report that the borewell is not functioning Please resolve this issue.,Water Supply,water_supply_07,Healthcare,False
+NLP000504,Please investigate because the transformer is producing sparks for the past three days.,Electricity,electricity_11,Electricity,True
+NLP001640,I would like to report that the school laboratory lacks equipment This problem is affecting residents.,Education,education_07,Education,True
+NLP001629,Residents have complained that the school laboratory lacks equipment Please resolve this issue.,Education,education_07,Education,True
+NLP001917,I am raising a complaint because the residence certificate is delayed,Revenue Services,revenue_services_06,Revenue Services,True
+NLP000548,I would like to report that the electric cable is damaged Kindly take appropriate action.,Electricity,electricity_13,Electricity,True
+NLP000543,I am raising a complaint because the electric cable is damaged Please resolve this issue.,Electricity,electricity_13,Electricity,True
+NLP000899,I am raising a complaint because the street signboards are missing,Municipal Services,municipal_services_15,Sanitation,False
+NLP001663,We need assistance because the student certificate has not been issued This problem is affecting residents.,Education,education_09,Revenue Services,False
+NLP001974,The property tax assessment is incorrect and requires immediate attention.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP001676,We need assistance because the student certificate has not been issued Kindly take appropriate action.,Education,education_09,Revenue Services,False
+NLP000595,There is unusually low voltage Please resolve this issue.,Electricity,electricity_15,Electricity,True
+NLP001638,I am raising a complaint because the school laboratory lacks equipment Please resolve this issue.,Education,education_07,Education,True
+NLP001539,I am raising a complaint because the scholarship payment is delayed for the past three days.,Education,education_02,Education,True
+NLP000812,We need assistance because the public garden requires maintenance in our area.,Municipal Services,municipal_services_11,Transport,False
+NLP000086,We need assistance because the public water tank is damaged for the past three days.,Water Supply,water_supply_05,Water Supply,True
+NLP002293,We need assistance because the public dustbins are overflowing Please resolve this issue.,Sanitation,sanitation_10,Municipal Services,False
+NLP001915,Residents have complained that the residence certificate is delayed Kindly take appropriate action.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP001972,We need assistance because the property tax assessment is incorrect Please resolve this issue.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP001281,I would like to report that the transport permit is delayed Kindly take appropriate action.,Transport,transport_05,Transport,True
+NLP000804,Please investigate because the public garden requires maintenance and requires immediate attention.,Municipal Services,municipal_services_11,Transport,False
+NLP001145,I am raising a complaint because the health centre lacks essential medicines This problem is affecting residents.,Healthcare,healthcare_13,Healthcare,True
+NLP001429,We need assistance because the bus shelter is damaged and requires immediate attention.,Transport,transport_12,Transport,True
+NLP001490,Please investigate because the bus conductor is refusing to issue tickets in our area.,Transport,transport_15,Transport,True
+NLP001427,Please investigate because the bus shelter is damaged This problem is affecting residents.,Transport,transport_12,Transport,True
+NLP000093,Residents have complained that the public water tank is damaged in our area.,Water Supply,water_supply_05,Water Supply,True
+NLP000281,I would like to report that the public drinking water tap is broken Please resolve this issue.,Water Supply,water_supply_15,Water Supply,True
+NLP002173,We need assistance because the public toilet is not clean since yesterday.,Sanitation,sanitation_04,Transport,False
+NLP000126,Residents have complained that the borewell is not functioning for the past three days.,Water Supply,water_supply_07,Electricity,False
+NLP000546,Residents have complained that the electric cable is damaged Kindly take appropriate action.,Electricity,electricity_13,Electricity,True
+NLP001425,We need assistance because the bus shelter is damaged This problem is affecting residents.,Transport,transport_12,Transport,True
+NLP000138,The borewell is not functioning for the past three days.,Water Supply,water_supply_07,Electricity,False
+NLP000900,Please investigate because the street signboards are missing and requires immediate attention.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000133,Please investigate because the borewell is not functioning,Water Supply,water_supply_07,Healthcare,False
+NLP000081,I would like to report that the public water tank is damaged since yesterday.,Water Supply,water_supply_05,Water Supply,True
+NLP000542,I would like to report that the electric cable is damaged and requires immediate attention.,Electricity,electricity_13,Electricity,True
+NLP001962,I am raising a complaint because the property tax assessment is incorrect in our area.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000098,The public water tank is damaged This problem is affecting residents.,Water Supply,water_supply_05,Water Supply,True
+NLP001627,We need assistance because the school laboratory lacks equipment,Education,education_07,Education,True
+NLP000806,We need assistance because the public garden requires maintenance since yesterday.,Municipal Services,municipal_services_11,Transport,False
+NLP000095,The public water tank is damaged and requires immediate attention.,Water Supply,water_supply_05,Water Supply,True
+NLP002284,I am raising a complaint because the public dustbins are overflowing since yesterday.,Sanitation,sanitation_10,Municipal Services,False
+NLP001918,Residents have complained that the residence certificate is delayed Please resolve this issue.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP000083,Residents have complained that the public water tank is damaged,Water Supply,water_supply_05,Water Supply,True
+NLP001482,We need assistance because the bus conductor is refusing to issue tickets This problem is affecting residents.,Transport,transport_15,Transport,True
+NLP000518,Please investigate because the transformer is producing sparks Please resolve this issue.,Electricity,electricity_11,Electricity,True
+NLP001867,I would like to report that the land ownership records are incorrect Kindly take appropriate action.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP001634,I would like to report that the school laboratory lacks equipment and requires immediate attention.,Education,education_07,Education,True
+NLP002291,We need assistance because the public dustbins are overflowing since yesterday.,Sanitation,sanitation_10,Municipal Services,False
+NLP001143,I am raising a complaint because the health centre lacks essential medicines,Healthcare,healthcare_13,Healthcare,True
+NLP002299,The public dustbins are overflowing Kindly take appropriate action.,Sanitation,sanitation_10,Municipal Services,False
+NLP000883,I would like to report that the street signboards are missing since yesterday.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000502,We need assistance because the transformer is producing sparks for the past three days.,Electricity,electricity_11,Electricity,True
+NLP000869,Residents have complained that the public market building needs repairs for the past three days.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP001146,I am raising a complaint because the health centre lacks essential medicines and requires immediate attention.,Healthcare,healthcare_13,Healthcare,True
+NLP001432,I would like to report that the bus shelter is damaged in our area.,Transport,transport_12,Transport,True
+NLP000968,We need assistance because the primary health centre is closed for the past three days.,Healthcare,healthcare_04,Healthcare,True
+NLP000971,The primary health centre is closed Please resolve this issue.,Healthcare,healthcare_04,Healthcare,True
+NLP001537,The scholarship payment is delayed since yesterday.,Education,education_02,Education,True
+NLP001903,The residence certificate is delayed for the past three days.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP002292,Please investigate because the public dustbins are overflowing Please resolve this issue.,Sanitation,sanitation_10,Municipal Services,False
+NLP001426,Please investigate because the bus shelter is damaged for the past three days.,Transport,transport_12,Transport,True
+NLP002331,I would like to report that the waste disposal facility is not functioning and requires immediate attention.,Sanitation,sanitation_12,Sanitation,True
+NLP000886,Residents have complained that the street signboards are missing and requires immediate attention.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000815,I am raising a complaint because the public garden requires maintenance,Municipal Services,municipal_services_11,Transport,False
+NLP000134,The borewell is not functioning,Water Supply,water_supply_07,Healthcare,False
+NLP001141,I would like to report that the health centre lacks essential medicines This problem is affecting residents.,Healthcare,healthcare_13,Healthcare,True
+NLP001433,Residents have complained that the bus shelter is damaged This problem is affecting residents.,Transport,transport_12,Transport,True
+NLP001902,Please investigate because the residence certificate is delayed This problem is affecting residents.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP001532,I would like to report that the scholarship payment is delayed This problem is affecting residents.,Education,education_02,Education,True
+NLP000505,Please investigate because the transformer is producing sparks since yesterday.,Electricity,electricity_11,Electricity,True
+NLP000895,I am raising a complaint because the street signboards are missing This problem is affecting residents.,Municipal Services,municipal_services_15,Sanitation,False
+NLP002339,The waste disposal facility is not functioning in our area.,Sanitation,sanitation_12,Sanitation,True
+NLP001150,We need assistance because the health centre lacks essential medicines since yesterday.,Healthcare,healthcare_13,Healthcare,True
+NLP000091,The public water tank is damaged since yesterday.,Water Supply,water_supply_05,Water Supply,True
+NLP000876,Please investigate because the public market building needs repairs,Municipal Services,municipal_services_14,Municipal Services,True
+NLP002338,The waste disposal facility is not functioning Kindly take appropriate action.,Sanitation,sanitation_12,Sanitation,True
+NLP001156,Residents have complained that the health centre lacks essential medicines for the past three days.,Healthcare,healthcare_13,Healthcare,True
+NLP000511,Residents have complained that the transformer is producing sparks Please resolve this issue.,Electricity,electricity_11,Electricity,True
+NLP001672,Residents have complained that the student certificate has not been issued,Education,education_09,Revenue Services,False
+NLP002178,Residents have complained that the public toilet is not clean and requires immediate attention.,Sanitation,sanitation_04,Transport,False
+NLP001677,The student certificate has not been issued Please resolve this issue.,Education,education_09,Revenue Services,False
+NLP000588,Residents have complained that there is unusually low voltage and requires immediate attention.,Electricity,electricity_15,Electricity,True
+NLP001157,I am raising a complaint because the health centre lacks essential medicines since yesterday.,Healthcare,healthcare_13,Healthcare,True
+NLP002165,We need assistance because the public toilet is not clean Please resolve this issue.,Sanitation,sanitation_04,Transport,False
+NLP001493,Residents have complained that the bus conductor is refusing to issue tickets Kindly take appropriate action.,Transport,transport_15,Transport,True
+NLP000891,I would like to report that the street signboards are missing This problem is affecting residents.,Municipal Services,municipal_services_15,Sanitation,False
+NLP001913,I am raising a complaint because the residence certificate is delayed for the past three days.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP000885,Residents have complained that the street signboards are missing since yesterday.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000596,I would like to report that there is unusually low voltage,Electricity,electricity_15,Electricity,True
+NLP001297,The transport permit is delayed in our area.,Transport,transport_05,Transport,True
+NLP000873,The public market building needs repairs This problem is affecting residents.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP000867,Please investigate because the public market building needs repairs for the past three days.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP002330,I would like to report that the waste disposal facility is not functioning Please resolve this issue.,Sanitation,sanitation_12,Sanitation,True
+NLP002326,Please investigate because the waste disposal facility is not functioning This problem is affecting residents.,Sanitation,sanitation_12,Sanitation,True
+NLP002287,Residents have complained that the public dustbins are overflowing,Sanitation,sanitation_10,Municipal Services,False
+NLP000978,I am raising a complaint because the primary health centre is closed Please resolve this issue.,Healthcare,healthcare_04,Healthcare,True
+NLP001123,Please investigate because the public hospital has insufficient beds This problem is affecting residents.,Healthcare,healthcare_12,Healthcare,True
+NLP002288,I am raising a complaint because the public dustbins are overflowing Please resolve this issue.,Sanitation,sanitation_10,Municipal Services,False
+NLP002164,I would like to report that the public toilet is not clean Please resolve this issue.,Sanitation,sanitation_04,Transport,False
+NLP002179,We need assistance because the public toilet is not clean This problem is affecting residents.,Sanitation,sanitation_04,Transport,False
+NLP001525,The scholarship payment is delayed,Education,education_02,Education,True
+NLP001626,We need assistance because the school laboratory lacks equipment This problem is affecting residents.,Education,education_07,Education,True
+NLP000970,Residents have complained that the primary health centre is closed Please resolve this issue.,Healthcare,healthcare_04,Healthcare,True
+NLP000090,I am raising a complaint because the public water tank is damaged in our area.,Water Supply,water_supply_05,Water Supply,True
+NLP001631,We need assistance because the school laboratory lacks equipment for the past three days.,Education,education_07,Education,True
+NLP000285,I am raising a complaint because the public drinking water tap is broken This problem is affecting residents.,Water Supply,water_supply_15,Water Supply,True
+NLP001866,I am raising a complaint because the land ownership records are incorrect and requires immediate attention.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP002169,Please investigate because the public toilet is not clean since yesterday.,Sanitation,sanitation_04,Transport,False
+NLP002329,Residents have complained that the waste disposal facility is not functioning This problem is affecting residents.,Sanitation,sanitation_12,Sanitation,True
+NLP001499,Please investigate because the bus conductor is refusing to issue tickets,Transport,transport_15,Transport,True
+NLP000896,We need assistance because the street signboards are missing Please resolve this issue.,Municipal Services,municipal_services_15,Sanitation,False
+NLP002333,Please investigate because the waste disposal facility is not functioning in our area.,Sanitation,sanitation_12,Sanitation,True
+NLP000516,Residents have complained that the transformer is producing sparks This problem is affecting residents.,Electricity,electricity_11,Electricity,True
+NLP000802,I am raising a complaint because the public garden requires maintenance This problem is affecting residents.,Municipal Services,municipal_services_11,Transport,False
+NLP001124,Please investigate because the public hospital has insufficient beds Kindly take appropriate action.,Healthcare,healthcare_12,Healthcare,True
+NLP001861,Please investigate because the land ownership records are incorrect Kindly take appropriate action.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP002285,Residents have complained that the public dustbins are overflowing This problem is affecting residents.,Sanitation,sanitation_10,Municipal Services,False
+NLP001636,Residents have complained that the school laboratory lacks equipment This problem is affecting residents.,Education,education_07,Education,True
+NLP000551,The electric cable is damaged This problem is affecting residents.,Electricity,electricity_13,Electricity,True
+NLP000094,I am raising a complaint because the public water tank is damaged and requires immediate attention.,Water Supply,water_supply_05,Water Supply,True
+NLP001680,I am raising a complaint because the student certificate has not been issued This problem is affecting residents.,Education,education_09,Revenue Services,False
+NLP000581,I am raising a complaint because there is unusually low voltage,Electricity,electricity_15,Electricity,True
+NLP001296,I would like to report that the transport permit is delayed Please resolve this issue.,Transport,transport_05,Transport,True
+NLP000897,Please investigate because the street signboards are missing,Municipal Services,municipal_services_15,Sanitation,False
+NLP001909,Residents have complained that the residence certificate is delayed for the past three days.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP001625,We need assistance because the school laboratory lacks equipment Kindly take appropriate action.,Education,education_07,Education,True
+NLP000560,I am raising a complaint because the electric cable is damaged Kindly take appropriate action.,Electricity,electricity_13,Electricity,True
+NLP001142,Residents have complained that the health centre lacks essential medicines Please resolve this issue.,Healthcare,healthcare_13,Healthcare,True
+NLP000513,We need assistance because the transformer is producing sparks and requires immediate attention.,Electricity,electricity_11,Electricity,True
+NLP001665,I am raising a complaint because the student certificate has not been issued,Education,education_09,Revenue Services,False
+NLP001151,I would like to report that the health centre lacks essential medicines since yesterday.,Healthcare,healthcare_13,Healthcare,True
+NLP001975,I would like to report that the property tax assessment is incorrect,Revenue Services,revenue_services_09,Revenue Services,True
+NLP000877,The public market building needs repairs Please resolve this issue.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP001127,I would like to report that the public hospital has insufficient beds Kindly take appropriate action.,Healthcare,healthcare_12,Healthcare,True
+NLP001149,Please investigate because the health centre lacks essential medicines since yesterday.,Healthcare,healthcare_13,Healthcare,True
+NLP001907,The residence certificate is delayed Kindly take appropriate action.,Revenue Services,revenue_services_06,Revenue Services,True
+NLP000972,Please investigate because the primary health centre is closed and requires immediate attention.,Healthcare,healthcare_04,Healthcare,True
+NLP000128,The borewell is not functioning and requires immediate attention.,Water Supply,water_supply_07,Healthcare,False
+NLP001140,The public hospital has insufficient beds and requires immediate attention.,Healthcare,healthcare_12,Healthcare,True
+NLP000547,Residents have complained that the electric cable is damaged in our area.,Electricity,electricity_13,Electricity,True
+NLP002163,I would like to report that the public toilet is not clean Kindly take appropriate action.,Sanitation,sanitation_04,Transport,False
+NLP001159,We need assistance because the health centre lacks essential medicines,Healthcare,healthcare_13,Healthcare,True
+NLP002172,We need assistance because the public toilet is not clean Kindly take appropriate action.,Sanitation,sanitation_04,Transport,False
+NLP001528,I would like to report that the scholarship payment is delayed for the past three days.,Education,education_02,Education,True
+NLP002340,Please investigate because the waste disposal facility is not functioning Please resolve this issue.,Sanitation,sanitation_12,Sanitation,True
+NLP002297,I would like to report that the public dustbins are overflowing and requires immediate attention.,Sanitation,sanitation_10,Municipal Services,False
+NLP002336,The waste disposal facility is not functioning This problem is affecting residents.,Sanitation,sanitation_12,Sanitation,True
+NLP000878,Residents have complained that the public market building needs repairs Kindly take appropriate action.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP001920,Please investigate because the residence certificate is delayed,Revenue Services,revenue_services_06,Revenue Services,True
+NLP000099,Residents have complained that the public water tank is damaged Kindly take appropriate action.,Water Supply,water_supply_05,Water Supply,True
+NLP000587,I am raising a complaint because there is unusually low voltage This problem is affecting residents.,Electricity,electricity_15,Electricity,True
+NLP001155,Please investigate because the health centre lacks essential medicines for the past three days.,Healthcare,healthcare_13,Healthcare,True
+NLP000881,We need assistance because the street signboards are missing for the past three days.,Municipal Services,municipal_services_15,Revenue Services,False
+NLP002337,I would like to report that the waste disposal facility is not functioning Kindly take appropriate action.,Sanitation,sanitation_12,Sanitation,True
+NLP001635,Please investigate because the school laboratory lacks equipment and requires immediate attention.,Education,education_07,Education,True
+NLP001439,Residents have complained that the bus shelter is damaged,Transport,transport_12,Transport,True
+NLP001970,Residents have complained that the property tax assessment is incorrect and requires immediate attention.,Revenue Services,revenue_services_09,Revenue Services,True
+NLP001535,The scholarship payment is delayed and requires immediate attention.,Education,education_02,Education,True
+NLP001148,I am raising a complaint because the health centre lacks essential medicines for the past three days.,Healthcare,healthcare_13,Healthcare,True
+NLP000294,I am raising a complaint because the public drinking water tap is broken,Water Supply,water_supply_15,Water Supply,True
+NLP000123,I am raising a complaint because the borewell is not functioning,Water Supply,water_supply_07,Healthcare,False
+NLP001440,I would like to report that the bus shelter is damaged,Transport,transport_12,Transport,True
+NLP002334,We need assistance because the waste disposal facility is not functioning for the past three days.,Sanitation,sanitation_12,Sanitation,True
+NLP001154,Please investigate because the health centre lacks essential medicines This problem is affecting residents.,Healthcare,healthcare_13,Healthcare,True
+NLP001662,I am raising a complaint because the student certificate has not been issued for the past three days.,Education,education_09,Revenue Services,False
+NLP002161,We need assistance because the public toilet is not clean,Sanitation,sanitation_04,Transport,False
+NLP001637,I would like to report that the school laboratory lacks equipment in our area.,Education,education_07,Education,True
+NLP001292,I would like to report that the transport permit is delayed and requires immediate attention.,Transport,transport_05,Transport,True
+NLP002289,I would like to report that the public dustbins are overflowing for the past three days.,Sanitation,sanitation_10,Municipal Services,False
+NLP001521,Please investigate because the scholarship payment is delayed,Education,education_02,Education,True
+NLP001137,Residents have complained that the public hospital has insufficient beds Kindly take appropriate action.,Healthcare,healthcare_12,Healthcare,True
+NLP002321,I would like to report that the waste disposal facility is not functioning in our area.,Sanitation,sanitation_12,Sanitation,True
+NLP001632,The school laboratory lacks equipment since yesterday.,Education,education_07,Education,True
+NLP001435,I am raising a complaint because the bus shelter is damaged,Transport,transport_12,Transport,True
+NLP001283,The transport permit is delayed This problem is affecting residents.,Transport,transport_05,Transport,True
+NLP000973,Please investigate because the primary health centre is closed,Healthcare,healthcare_04,Healthcare,True
+NLP001497,I would like to report that the bus conductor is refusing to issue tickets Please resolve this issue.,Transport,transport_15,Transport,True
+NLP001530,Residents have complained that the scholarship payment is delayed,Education,education_02,Education,True
+NLP001664,The student certificate has not been issued for the past three days.,Education,education_09,Revenue Services,False
+NLP000541,We need assistance because the electric cable is damaged and requires immediate attention.,Electricity,electricity_13,Electricity,True
+NLP001679,We need assistance because the student certificate has not been issued,Education,education_09,Revenue Services,False
+NLP000096,I would like to report that the public water tank is damaged Please resolve this issue.,Water Supply,water_supply_05,Water Supply,True
+NLP000864,Residents have complained that the public market building needs repairs,Municipal Services,municipal_services_14,Municipal Services,True
+NLP001485,I would like to report that the bus conductor is refusing to issue tickets in our area.,Transport,transport_15,Transport,True
+NLP000871,We need assistance because the public market building needs repairs and requires immediate attention.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP001486,I would like to report that the bus conductor is refusing to issue tickets since yesterday.,Transport,transport_15,Transport,True
+NLP000961,The primary health centre is closed This problem is affecting residents.,Healthcare,healthcare_04,Healthcare,True
+NLP000805,I am raising a complaint because the public garden requires maintenance Kindly take appropriate action.,Municipal Services,municipal_services_11,Transport,False
+NLP000503,The transformer is producing sparks,Electricity,electricity_11,Electricity,True
+NLP001864,Please investigate because the land ownership records are incorrect This problem is affecting residents.,Revenue Services,revenue_services_04,Revenue Services,True
+NLP001523,Please investigate because the scholarship payment is delayed and requires immediate attention.,Education,education_02,Education,True
+NLP001496,I am raising a complaint because the bus conductor is refusing to issue tickets This problem is affecting residents.,Transport,transport_15,Transport,True
+NLP001153,Residents have complained that the health centre lacks essential medicines and requires immediate attention.,Healthcare,healthcare_13,Healthcare,True
+NLP000879,The public market building needs repairs Kindly take appropriate action.,Municipal Services,municipal_services_14,Municipal Services,True
+NLP000816,We need assistance because the public garden requires maintenance for the past three days.,Municipal Services,municipal_services_11,Transport,False
+NLP001130,We need assistance because the public hospital has insufficient beds and requires immediate attention.,Healthcare,healthcare_12,Healthcare,True
+NLP001298,Residents have complained that the transport permit is delayed Kindly take appropriate action.,Transport,transport_05,Transport,True
+NLP001529,I would like to report that the scholarship payment is delayed,Education,education_02,Education,True
+NLP000976,I am raising a complaint because the primary health centre is closed in our area.,Healthcare,healthcare_04,Healthcare,True
+NLP002325,The waste disposal facility is not functioning Please resolve this issue.,Sanitation,sanitation_12,Sanitation,True
+NLP000131,Residents have complained that the borewell is not functioning Please resolve this issue.,Water Supply,water_supply_07,Healthcare,False
+NLP001483,The bus conductor is refusing to issue tickets Please resolve this issue.,Transport,transport_15,Transport,True
+NLP002170,Residents have complained that the public toilet is not clean Kindly take appropriate action.,Sanitation,sanitation_04,Transport,False
+NLP001639,The school laboratory lacks equipment in our area.,Education,education_07,Education,True
+NLP001131,I would like to report that the public hospital has insufficient beds for the past three days.,Healthcare,healthcare_12,Healthcare,True
+NLP001295,The transport permit is delayed Please resolve this issue.,Transport,transport_05,Transport,True
+NLP000861,We need assistance because the public market building needs repairs Kindly take appropriate action.,Municipal Services,municipal_services_14,Municipal Services,True

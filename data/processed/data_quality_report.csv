@@ -1,0 +1,8 @@
+Data_Quality_Check,Issues_Found,Result
+Duplicate Records,0,PASS
+Duplicate Grievance IDs,0,PASS
+Invalid Dates,0,PASS
+Invalid Resolved Complaints,0,PASS
+Invalid Unresolved Complaints,0,PASS
+Invalid Satisfaction Ratings,0,PASS
+Invalid Resolution Duration,0,PASS

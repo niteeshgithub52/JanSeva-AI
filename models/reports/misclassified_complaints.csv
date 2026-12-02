@@ -1,0 +1,121 @@
+Complaint_ID,Complaint,Department,Template_Group,Predicted_Department,Correct_Prediction
+NLP000135,I am raising a complaint because the borewell is not functioning Kindly take appropriate action.,Water Supply,water_supply_07,Healthcare,False
+NLP001674,Please investigate because the student certificate has not been issued,Education,education_09,Revenue Services,False
+NLP001666,I am raising a complaint because the student certificate has not been issued in our area.,Education,education_09,Revenue Services,False
+NLP000887,We need assistance because the street signboards are missing This problem is affecting residents.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000810,Residents have complained that the public garden requires maintenance This problem is affecting residents.,Municipal Services,municipal_services_11,Transport,False
+NLP001668,The student certificate has not been issued and requires immediate attention.,Education,education_09,Revenue Services,False
+NLP002286,We need assistance because the public dustbins are overflowing in our area.,Sanitation,sanitation_10,Municipal Services,False
+NLP000820,I would like to report that the public garden requires maintenance in our area.,Municipal Services,municipal_services_11,Transport,False
+NLP002176,Residents have complained that the public toilet is not clean for the past three days.,Sanitation,sanitation_04,Transport,False
+NLP000125,I am raising a complaint because the borewell is not functioning for the past three days.,Water Supply,water_supply_07,Electricity,False
+NLP000882,The street signboards are missing and requires immediate attention.,Municipal Services,municipal_services_15,Sanitation,False
+NLP002295,Please investigate because the public dustbins are overflowing,Sanitation,sanitation_10,Municipal Services,False
+NLP000801,The public garden requires maintenance Kindly take appropriate action.,Municipal Services,municipal_services_11,Transport,False
+NLP000136,Please investigate because the borewell is not functioning in our area.,Water Supply,water_supply_07,Electricity,False
+NLP000890,The street signboards are missing since yesterday.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000129,Residents have complained that the borewell is not functioning,Water Supply,water_supply_07,Healthcare,False
+NLP000811,Please investigate because the public garden requires maintenance in our area.,Municipal Services,municipal_services_11,Transport,False
+NLP002168,I am raising a complaint because the public toilet is not clean in our area.,Sanitation,sanitation_04,Transport,False
+NLP002175,The public toilet is not clean This problem is affecting residents.,Sanitation,sanitation_04,Transport,False
+NLP000893,We need assistance because the street signboards are missing and requires immediate attention.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000121,The borewell is not functioning Kindly take appropriate action.,Water Supply,water_supply_07,Electricity,False
+NLP002300,I would like to report that the public dustbins are overflowing,Sanitation,sanitation_10,Municipal Services,False
+NLP000884,The street signboards are missing,Municipal Services,municipal_services_15,Sanitation,False
+NLP000808,I am raising a complaint because the public garden requires maintenance Please resolve this issue.,Municipal Services,municipal_services_11,Transport,False
+NLP002294,Please investigate because the public dustbins are overflowing This problem is affecting residents.,Sanitation,sanitation_10,Municipal Services,False
+NLP000122,I would like to report that the borewell is not functioning in our area.,Water Supply,water_supply_07,Electricity,False
+NLP000809,I would like to report that the public garden requires maintenance Please resolve this issue.,Municipal Services,municipal_services_11,Transport,False
+NLP002296,I am raising a complaint because the public dustbins are overflowing for the past three days.,Sanitation,sanitation_10,Municipal Services,False
+NLP002162,Residents have complained that the public toilet is not clean Please resolve this issue.,Sanitation,sanitation_04,Transport,False
+NLP002166,Please investigate because the public toilet is not clean This problem is affecting residents.,Sanitation,sanitation_04,Transport,False
+NLP002171,Residents have complained that the public toilet is not clean This problem is affecting residents.,Sanitation,sanitation_04,Transport,False
+NLP000803,I would like to report that the public garden requires maintenance and requires immediate attention.,Municipal Services,municipal_services_11,Transport,False
+NLP002290,Residents have complained that the public dustbins are overflowing Please resolve this issue.,Sanitation,sanitation_10,Municipal Services,False
+NLP000818,I am raising a complaint because the public garden requires maintenance in our area.,Municipal Services,municipal_services_11,Transport,False
+NLP000124,I would like to report that the borewell is not functioning since yesterday.,Water Supply,water_supply_07,Healthcare,False
+NLP000892,We need assistance because the street signboards are missing Kindly take appropriate action.,Municipal Services,municipal_services_15,Sanitation,False
+NLP002282,We need assistance because the public dustbins are overflowing for the past three days.,Sanitation,sanitation_10,Municipal Services,False
+NLP002174,The public toilet is not clean,Sanitation,sanitation_04,Transport,False
+NLP000889,Please investigate because the street signboards are missing since yesterday.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000894,Residents have complained that the street signboards are missing Please resolve this issue.,Municipal Services,municipal_services_15,Sanitation,False
+NLP002167,The public toilet is not clean for the past three days.,Sanitation,sanitation_04,Transport,False
+NLP000813,Please investigate because the public garden requires maintenance since yesterday.,Municipal Services,municipal_services_11,Transport,False
+NLP001667,I am raising a complaint because the student certificate has not been issued Kindly take appropriate action.,Education,education_09,Revenue Services,False
+NLP001673,Please investigate because the student certificate has not been issued since yesterday.,Education,education_09,Revenue Services,False
+NLP000137,Please investigate because the borewell is not functioning Please resolve this issue.,Water Supply,water_supply_07,Healthcare,False
+NLP002281,I would like to report that the public dustbins are overflowing Please resolve this issue.,Sanitation,sanitation_10,Municipal Services,False
+NLP000817,I would like to report that the public garden requires maintenance This problem is affecting residents.,Municipal Services,municipal_services_11,Transport,False
+NLP000807,I would like to report that the public garden requires maintenance for the past three days.,Municipal Services,municipal_services_11,Transport,False
+NLP000819,The public garden requires maintenance Please resolve this issue.,Municipal Services,municipal_services_11,Transport,False
+NLP001670,The student certificate has not been issued This problem is affecting residents.,Education,education_09,Revenue Services,False
+NLP002180,Please investigate because the public toilet is not clean Kindly take appropriate action.,Sanitation,sanitation_04,Transport,False
+NLP001661,Please investigate because the student certificate has not been issued Please resolve this issue.,Education,education_09,Revenue Services,False
+NLP001671,We need assistance because the student certificate has not been issued for the past three days.,Education,education_09,Revenue Services,False
+NLP001675,I would like to report that the student certificate has not been issued in our area.,Education,education_09,Revenue Services,False
+NLP001678,We need assistance because the student certificate has not been issued Please resolve this issue.,Education,education_09,Revenue Services,False
+NLP002283,Please investigate because the public dustbins are overflowing and requires immediate attention.,Sanitation,sanitation_10,Municipal Services,False
+NLP000814,The public garden requires maintenance This problem is affecting residents.,Municipal Services,municipal_services_11,Transport,False
+NLP000127,We need assistance because the borewell is not functioning This problem is affecting residents.,Water Supply,water_supply_07,Electricity,False
+NLP000888,Residents have complained that the street signboards are missing This problem is affecting residents.,Municipal Services,municipal_services_15,Sanitation,False
+NLP001669,I am raising a complaint because the student certificate has not been issued since yesterday.,Education,education_09,Revenue Services,False
+NLP000130,We need assistance because the borewell is not functioning Kindly take appropriate action.,Water Supply,water_supply_07,Healthcare,False
+NLP002177,I would like to report that the public toilet is not clean,Sanitation,sanitation_04,Transport,False
+NLP002298,We need assistance because the public dustbins are overflowing,Sanitation,sanitation_10,Municipal Services,False
+NLP000132,We need assistance because the borewell is not functioning in our area.,Water Supply,water_supply_07,Electricity,False
+NLP000898,Residents have complained that the street signboards are missing in our area.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000139,I am raising a complaint because the borewell is not functioning This problem is affecting residents.,Water Supply,water_supply_07,Electricity,False
+NLP000140,I would like to report that the borewell is not functioning Please resolve this issue.,Water Supply,water_supply_07,Healthcare,False
+NLP000899,I am raising a complaint because the street signboards are missing,Municipal Services,municipal_services_15,Sanitation,False
+NLP001663,We need assistance because the student certificate has not been issued This problem is affecting residents.,Education,education_09,Revenue Services,False
+NLP001676,We need assistance because the student certificate has not been issued Kindly take appropriate action.,Education,education_09,Revenue Services,False
+NLP000812,We need assistance because the public garden requires maintenance in our area.,Municipal Services,municipal_services_11,Transport,False
+NLP002293,We need assistance because the public dustbins are overflowing Please resolve this issue.,Sanitation,sanitation_10,Municipal Services,False
+NLP000804,Please investigate because the public garden requires maintenance and requires immediate attention.,Municipal Services,municipal_services_11,Transport,False
+NLP002173,We need assistance because the public toilet is not clean since yesterday.,Sanitation,sanitation_04,Transport,False
+NLP000126,Residents have complained that the borewell is not functioning for the past three days.,Water Supply,water_supply_07,Electricity,False
+NLP000138,The borewell is not functioning for the past three days.,Water Supply,water_supply_07,Electricity,False
+NLP000900,Please investigate because the street signboards are missing and requires immediate attention.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000133,Please investigate because the borewell is not functioning,Water Supply,water_supply_07,Healthcare,False
+NLP000806,We need assistance because the public garden requires maintenance since yesterday.,Municipal Services,municipal_services_11,Transport,False
+NLP002284,I am raising a complaint because the public dustbins are overflowing since yesterday.,Sanitation,sanitation_10,Municipal Services,False
+NLP002291,We need assistance because the public dustbins are overflowing since yesterday.,Sanitation,sanitation_10,Municipal Services,False
+NLP002299,The public dustbins are overflowing Kindly take appropriate action.,Sanitation,sanitation_10,Municipal Services,False
+NLP000883,I would like to report that the street signboards are missing since yesterday.,Municipal Services,municipal_services_15,Sanitation,False
+NLP002292,Please investigate because the public dustbins are overflowing Please resolve this issue.,Sanitation,sanitation_10,Municipal Services,False
+NLP000886,Residents have complained that the street signboards are missing and requires immediate attention.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000815,I am raising a complaint because the public garden requires maintenance,Municipal Services,municipal_services_11,Transport,False
+NLP000134,The borewell is not functioning,Water Supply,water_supply_07,Healthcare,False
+NLP000895,I am raising a complaint because the street signboards are missing This problem is affecting residents.,Municipal Services,municipal_services_15,Sanitation,False
+NLP001672,Residents have complained that the student certificate has not been issued,Education,education_09,Revenue Services,False
+NLP002178,Residents have complained that the public toilet is not clean and requires immediate attention.,Sanitation,sanitation_04,Transport,False
+NLP001677,The student certificate has not been issued Please resolve this issue.,Education,education_09,Revenue Services,False
+NLP002165,We need assistance because the public toilet is not clean Please resolve this issue.,Sanitation,sanitation_04,Transport,False
+NLP000891,I would like to report that the street signboards are missing This problem is affecting residents.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000885,Residents have complained that the street signboards are missing since yesterday.,Municipal Services,municipal_services_15,Sanitation,False
+NLP002287,Residents have complained that the public dustbins are overflowing,Sanitation,sanitation_10,Municipal Services,False
+NLP002288,I am raising a complaint because the public dustbins are overflowing Please resolve this issue.,Sanitation,sanitation_10,Municipal Services,False
+NLP002164,I would like to report that the public toilet is not clean Please resolve this issue.,Sanitation,sanitation_04,Transport,False
+NLP002179,We need assistance because the public toilet is not clean This problem is affecting residents.,Sanitation,sanitation_04,Transport,False
+NLP002169,Please investigate because the public toilet is not clean since yesterday.,Sanitation,sanitation_04,Transport,False
+NLP000896,We need assistance because the street signboards are missing Please resolve this issue.,Municipal Services,municipal_services_15,Sanitation,False
+NLP000802,I am raising a complaint because the public garden requires maintenance This problem is affecting residents.,Municipal Services,municipal_services_11,Transport,False
+NLP002285,Residents have complained that the public dustbins are overflowing This problem is affecting residents.,Sanitation,sanitation_10,Municipal Services,False
+NLP001680,I am raising a complaint because the student certificate has not been issued This problem is affecting residents.,Education,education_09,Revenue Services,False
+NLP000897,Please investigate because the street signboards are missing,Municipal Services,municipal_services_15,Sanitation,False
+NLP001665,I am raising a complaint because the student certificate has not been issued,Education,education_09,Revenue Services,False
+NLP000128,The borewell is not functioning and requires immediate attention.,Water Supply,water_supply_07,Healthcare,False
+NLP002163,I would like to report that the public toilet is not clean Kindly take appropriate action.,Sanitation,sanitation_04,Transport,False
+NLP002172,We need assistance because the public toilet is not clean Kindly take appropriate action.,Sanitation,sanitation_04,Transport,False
+NLP002297,I would like to report that the public dustbins are overflowing and requires immediate attention.,Sanitation,sanitation_10,Municipal Services,False
+NLP000881,We need assistance because the street signboards are missing for the past three days.,Municipal Services,municipal_services_15,Revenue Services,False
+NLP000123,I am raising a complaint because the borewell is not functioning,Water Supply,water_supply_07,Healthcare,False
+NLP001662,I am raising a complaint because the student certificate has not been issued for the past three days.,Education,education_09,Revenue Services,False
+NLP002161,We need assistance because the public toilet is not clean,Sanitation,sanitation_04,Transport,False
+NLP002289,I would like to report that the public dustbins are overflowing for the past three days.,Sanitation,sanitation_10,Municipal Services,False
+NLP001664,The student certificate has not been issued for the past three days.,Education,education_09,Revenue Services,False
+NLP001679,We need assistance because the student certificate has not been issued,Education,education_09,Revenue Services,False
+NLP000805,I am raising a complaint because the public garden requires maintenance Kindly take appropriate action.,Municipal Services,municipal_services_11,Transport,False
+NLP000816,We need assistance because the public garden requires maintenance for the past three days.,Municipal Services,municipal_services_11,Transport,False
+NLP000131,Residents have complained that the borewell is not functioning Please resolve this issue.,Water Supply,water_supply_07,Healthcare,False
+NLP002170,Residents have complained that the public toilet is not clean Kindly take appropriate action.,Sanitation,sanitation_04,Transport,False

@@ -1,0 +1,85 @@
+
+name: JanSeva AI - Continuous Integration
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+
+  test:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip install pytest pytest-cov pytest-html
+
+      - name: Check Python syntax
+        run: |
+          python -m compileall -q src dashboard app.py
+
+      - name: Generate synthetic datasets
+        run: |
+          python src/generate_dataset.py
+          python src/generate_nlp_dataset.py
+
+      - name: Execute data cleaning notebook
+        run: |
+          python -m pip install nbconvert ipykernel
+          python -m ipykernel install --user --name python3
+          python -m jupyter nbconvert \
+            --to notebook \
+            --execute \
+            --ExecutePreprocessor.kernel_name=python3 \
+            --ExecutePreprocessor.timeout=600 \
+            --output /tmp/cleaned_notebook.ipynb \
+            notebooks/01_data_cleaning_eda.ipynb
+
+      - name: Rebuild demonstration database
+        run: |
+          rm -f database/janseva.db
+          python src/create_database.py
+          sqlite3 -bail database/janseva.db < database/analytics_queries.sql
+
+      - name: Train classification model
+        run: |
+          python src/train_model.py
+
+      - name: Run automated tests
+        run: |
+          mkdir -p reports/testing
+
+          python -m pytest \
+            --cov=src \
+            --cov=dashboard \
+            --cov-report=term-missing \
+            --cov-report=xml:reports/testing/coverage.xml \
+            --html=reports/testing/test_report.html \
+            --self-contained-html
+
+      - name: Upload testing reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: janseva-testing-reports
+          path: reports/testing/

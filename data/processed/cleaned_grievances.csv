@@ -1,0 +1,1001 @@
+Grievance_ID,Complaint,Department,State,District,Submitted_Date,Resolved_Date,Status,Priority,Resolution_Days,Satisfaction_Rating,Channel,Year,Month_Number,Month_Name,Quarter,Day_Name,Is_Resolved,Is_High_Priority
+GRV000001,Delay in new electricity connection,Electricity,Tamil Nadu,Chennai,2025-01-16,2025-01-17,Resolved,Low,1,5,Walk-in,2025,1,January,1,Thursday,1,0
+GRV000002,Poor facilities at government hospital,Healthcare,Tamil Nadu,Coimbatore,2025-08-18,2025-09-12,Resolved,High,25,2,Web Portal,2025,8,August,3,Monday,1,1
+GRV000003,Delay in issuing caste certificate,Revenue Services,Karnataka,Mysuru,2025-04-21,,In Progress,Medium,,,Web Portal,2025,4,April,2,Monday,0,0
+GRV000004,Delay in issuing income certificate,Revenue Services,Karnataka,Belagavi,2025-11-06,2025-11-24,Resolved,Low,18,1,Email,2025,11,November,4,Thursday,1,0
+GRV000005,Delay in issuing income certificate,Revenue Services,Maharashtra,Thane,2025-11-18,2025-11-25,Resolved,High,7,1,Walk-in,2025,11,November,4,Tuesday,1,1
+GRV000006,Water pipeline is leaking,Water Supply,Karnataka,Bengaluru Urban,2025-04-30,,Pending,Medium,,,Email,2025,4,April,2,Wednesday,0,0
+GRV000007,Teachers unavailable at government school,Education,Karnataka,Belagavi,2025-04-18,2025-05-08,Resolved,High,20,2,Web Portal,2025,4,April,2,Friday,1,1
+GRV000008,Long waiting time at public hospital,Healthcare,Tamil Nadu,Salem,2025-05-19,,In Progress,Medium,,,Walk-in,2025,5,May,2,Monday,0,0
+GRV000009,Doctors unavailable at health centre,Healthcare,Andhra Pradesh,Kurnool,2025-01-17,,Pending,Medium,,,Web Portal,2025,1,January,1,Friday,0,0
+GRV000010,Poor facilities at government hospital,Healthcare,Karnataka,Mysuru,2025-12-02,2025-12-07,Resolved,High,5,3,Email,2025,12,December,4,Tuesday,1,1
+GRV000011,Potholes are causing traffic problems,Municipal Services,Maharashtra,Mumbai Suburban,2025-05-15,,Pending,Medium,,,Walk-in,2025,5,May,2,Thursday,0,0
+GRV000012,Delay in issuing caste certificate,Revenue Services,Telangana,Warangal,2025-09-18,2025-09-23,Resolved,High,5,2,Web Portal,2025,9,September,3,Thursday,1,1
+GRV000013,Revenue application is not processed,Revenue Services,Andhra Pradesh,Visakhapatnam,2025-07-15,2025-08-02,Resolved,Medium,18,1,Helpline,2025,7,July,3,Tuesday,1,0
+GRV000014,Delay in new electricity connection,Electricity,Karnataka,Belagavi,2025-02-27,2025-03-23,Resolved,Low,24,3,Web Portal,2025,2,February,1,Thursday,1,0
+GRV000015,Drainage infrastructure is damaged,Municipal Services,Andhra Pradesh,Guntur,2025-11-24,2025-12-19,Resolved,Low,25,2,Helpline,2025,11,November,4,Monday,1,0
+GRV000016,Irregular drinking water supply,Water Supply,Karnataka,Dharwad,2025-01-10,2025-01-18,Resolved,Medium,8,1,Helpline,2025,1,January,1,Friday,1,0
+GRV000017,Poor facilities at government hospital,Healthcare,Andhra Pradesh,Anantapur,2025-09-06,,Pending,Critical,,,Walk-in,2025,9,September,3,Saturday,0,1
+GRV000018,Potholes are causing traffic problems,Municipal Services,Tamil Nadu,Tiruchirappalli,2025-03-26,2025-04-02,Resolved,High,7,5,Email,2025,3,March,1,Wednesday,1,1
+GRV000019,Doctors unavailable at health centre,Healthcare,Tamil Nadu,Madurai,2025-08-13,,Pending,Medium,,,Mobile App,2025,8,August,3,Wednesday,0,0
+GRV000020,Medicines unavailable at government hospital,Healthcare,Karnataka,Bengaluru Urban,2025-10-29,2025-11-01,Resolved,Medium,3,1,Web Portal,2025,10,October,4,Wednesday,1,0
+GRV000021,Medicines unavailable at government hospital,Healthcare,Andhra Pradesh,Guntur,2025-02-06,2025-02-13,Resolved,Medium,7,5,Email,2025,2,February,1,Thursday,1,0
+GRV000022,Drainage infrastructure is damaged,Municipal Services,Maharashtra,Nashik,2025-05-05,,Pending,High,,,Mobile App,2025,5,May,2,Monday,0,1
+GRV000023,Frequent power cuts in our area,Electricity,Tamil Nadu,Madurai,2025-08-05,2025-08-27,Resolved,High,22,1,Web Portal,2025,8,August,3,Tuesday,1,1
+GRV000024,Low water pressure in residential area,Water Supply,Karnataka,Bengaluru Urban,2025-05-08,2025-05-22,Resolved,Medium,14,2,Mobile App,2025,5,May,2,Thursday,1,0
+GRV000025,Bus stop requires maintenance,Transport,Telangana,Hyderabad,2025-08-15,,Pending,High,,,Web Portal,2025,8,August,3,Friday,0,1
+GRV000026,Irregular drinking water supply,Water Supply,Andhra Pradesh,Anantapur,2025-05-02,2025-05-30,Resolved,Medium,28,4,Mobile App,2025,5,May,2,Friday,1,0
+GRV000027,Water pipeline is leaking,Water Supply,Tamil Nadu,Chennai,2025-07-19,2025-07-29,Resolved,High,10,4,Email,2025,7,July,3,Saturday,1,1
+GRV000028,Public toilets are not maintained,Sanitation,Telangana,Karimnagar,2025-04-22,,In Progress,Medium,,,Walk-in,2025,4,April,2,Tuesday,0,0
+GRV000029,Contaminated water is being supplied,Water Supply,Andhra Pradesh,Anantapur,2025-10-27,2025-11-02,Resolved,High,6,1,Walk-in,2025,10,October,4,Monday,1,1
+GRV000030,Electricity transformer is damaged,Electricity,Andhra Pradesh,Chittoor,2025-02-04,2025-03-05,Resolved,Low,29,5,Web Portal,2025,2,February,1,Tuesday,1,0
+GRV000031,Poor facilities at government hospital,Healthcare,Maharashtra,Pune,2025-11-14,2025-12-01,Resolved,Medium,17,3,Walk-in,2025,11,November,4,Friday,1,0
+GRV000032,Bus service unavailable in rural area,Transport,Karnataka,Mysuru,2025-05-16,2025-05-31,Resolved,Medium,15,3,Helpline,2025,5,May,2,Friday,1,0
+GRV000033,Frequent power cuts in our area,Electricity,Tamil Nadu,Tiruchirappalli,2025-10-16,,In Progress,Low,,,Mobile App,2025,10,October,4,Thursday,0,0
+GRV000034,Bus service unavailable in rural area,Transport,Karnataka,Bengaluru Urban,2025-05-06,2025-05-29,Resolved,Low,23,3,Walk-in,2025,5,May,2,Tuesday,1,0
+GRV000035,Irregular drinking water supply,Water Supply,Karnataka,Bengaluru Urban,2025-03-10,2025-03-15,Resolved,High,5,3,Walk-in,2025,3,March,1,Monday,1,1
+GRV000036,Incorrect public transport fare charged,Transport,Telangana,Karimnagar,2025-04-15,2025-05-01,Resolved,High,16,3,Walk-in,2025,4,April,2,Tuesday,1,1
+GRV000037,Drinking water is not available in our area,Water Supply,Tamil Nadu,Madurai,2025-01-23,2025-01-29,Resolved,High,6,4,Helpline,2025,1,January,1,Thursday,1,1
+GRV000038,Revenue application is not processed,Revenue Services,Andhra Pradesh,Anantapur,2025-02-08,,In Progress,Medium,,,Mobile App,2025,2,February,1,Saturday,0,0
+GRV000039,Contaminated water is being supplied,Water Supply,Maharashtra,Mumbai Suburban,2025-03-17,2025-04-15,Resolved,Low,29,1,Helpline,2025,3,March,1,Monday,1,0
+GRV000040,Teachers unavailable at government school,Education,Telangana,Hyderabad,2025-07-01,,Pending,High,,,Email,2025,7,July,3,Tuesday,0,1
+GRV000041,Potholes are causing traffic problems,Municipal Services,Telangana,Warangal,2025-07-31,2025-08-26,Resolved,High,26,4,Helpline,2025,7,July,3,Thursday,1,1
+GRV000042,Doctors unavailable at health centre,Healthcare,Telangana,Hyderabad,2025-07-15,,Pending,High,,,Mobile App,2025,7,July,3,Tuesday,0,1
+GRV000043,Medical equipment is not functioning,Healthcare,Karnataka,Belagavi,2025-04-27,2025-05-08,Resolved,Medium,11,3,Email,2025,4,April,2,Sunday,1,0
+GRV000044,Incorrect electricity bill received,Electricity,Karnataka,Shivamogga,2025-07-24,2025-07-25,Resolved,High,1,1,Helpline,2025,7,July,3,Thursday,1,1
+GRV000045,Bus service unavailable in rural area,Transport,Maharashtra,Thane,2025-01-20,2025-02-03,Resolved,Medium,14,5,Helpline,2025,1,January,1,Monday,1,0
+GRV000046,Street lights are not working,Electricity,Maharashtra,Nagpur,2025-05-11,2025-06-10,Resolved,Medium,30,5,Walk-in,2025,5,May,2,Sunday,1,0
+GRV000047,Doctors unavailable at health centre,Healthcare,Tamil Nadu,Chennai,2025-12-07,,In Progress,Medium,,,Web Portal,2025,12,December,4,Sunday,0,0
+GRV000048,Incorrect public transport fare charged,Transport,Karnataka,Dharwad,2025-06-17,2025-06-24,Resolved,Medium,7,4,Mobile App,2025,6,June,2,Tuesday,1,0
+GRV000049,Land records require correction,Revenue Services,Maharashtra,Mumbai Suburban,2025-06-04,2025-06-14,Resolved,High,10,2,Helpline,2025,6,June,2,Wednesday,1,1
+GRV000050,Revenue application is not processed,Revenue Services,Maharashtra,Thane,2025-08-27,2025-09-12,Resolved,Medium,16,2,Walk-in,2025,8,August,3,Wednesday,1,0
+GRV000051,Incorrect electricity bill received,Electricity,Maharashtra,Mumbai Suburban,2025-06-21,2025-07-13,Resolved,Critical,22,3,Mobile App,2025,6,June,2,Saturday,1,1
+GRV000052,Long waiting time at public hospital,Healthcare,Telangana,Hyderabad,2025-01-24,2025-02-08,Resolved,Medium,15,4,Web Portal,2025,1,January,1,Friday,1,0
+GRV000053,Medical equipment is not functioning,Healthcare,Tamil Nadu,Salem,2025-05-05,2025-05-30,Resolved,Medium,25,4,Web Portal,2025,5,May,2,Monday,1,0
+GRV000054,Long waiting time at public hospital,Healthcare,Maharashtra,Nashik,2025-01-26,2025-02-10,Resolved,High,15,2,Web Portal,2025,1,January,1,Sunday,1,1
+GRV000055,Street cleaning is not performed,Sanitation,Maharashtra,Mumbai Suburban,2025-06-12,,In Progress,High,,,Walk-in,2025,6,June,2,Thursday,0,1
+GRV000056,Revenue application is not processed,Revenue Services,Tamil Nadu,Coimbatore,2025-09-01,2025-09-26,Resolved,High,25,5,Helpline,2025,9,September,3,Monday,1,1
+GRV000057,Public toilets are not maintained,Sanitation,Karnataka,Dharwad,2025-02-09,,Pending,Low,,,Helpline,2025,2,February,1,Sunday,0,0
+GRV000058,Classroom facilities are inadequate,Education,Andhra Pradesh,Kurnool,2025-03-19,2025-03-22,Resolved,Medium,3,4,Mobile App,2025,3,March,1,Wednesday,1,0
+GRV000059,Delay in issuing caste certificate,Revenue Services,Maharashtra,Nashik,2025-08-01,2025-08-30,Resolved,High,29,5,Email,2025,8,August,3,Friday,1,1
+GRV000060,Irregular drinking water supply,Water Supply,Tamil Nadu,Salem,2025-01-04,,In Progress,Medium,,,Email,2025,1,January,1,Saturday,0,0
+GRV000061,Revenue application is not processed,Revenue Services,Maharashtra,Mumbai Suburban,2025-04-23,2025-04-24,Resolved,Medium,1,4,Email,2025,4,April,2,Wednesday,1,0
+GRV000062,Textbooks have not been distributed,Education,Telangana,Nizamabad,2025-03-07,,In Progress,Medium,,,Email,2025,3,March,1,Friday,0,0
+GRV000063,Drinking water is not available in our area,Water Supply,Tamil Nadu,Coimbatore,2025-08-25,2025-09-01,Resolved,Medium,7,4,Helpline,2025,8,August,3,Monday,1,0
+GRV000064,Delay in scholarship payment,Education,Tamil Nadu,Madurai,2025-08-04,2025-08-28,Resolved,Low,24,5,Web Portal,2025,8,August,3,Monday,1,0
+GRV000065,Contaminated water is being supplied,Water Supply,Telangana,Hyderabad,2025-11-30,2025-12-07,Resolved,Low,7,1,Mobile App,2025,11,November,4,Sunday,1,0
+GRV000066,Potholes are causing traffic problems,Municipal Services,Telangana,Nizamabad,2025-12-09,2025-12-18,Resolved,High,9,3,Email,2025,12,December,4,Tuesday,1,1
+GRV000067,Drainage infrastructure is damaged,Municipal Services,Maharashtra,Pune,2025-03-25,,In Progress,Low,,,Web Portal,2025,3,March,1,Tuesday,0,0
+GRV000068,Incorrect public transport fare charged,Transport,Tamil Nadu,Salem,2025-04-12,2025-04-16,Resolved,Medium,4,3,Mobile App,2025,4,April,2,Saturday,1,0
+GRV000069,Delay in new electricity connection,Electricity,Andhra Pradesh,Guntur,2025-09-30,2025-10-21,Resolved,Medium,21,3,Walk-in,2025,9,September,3,Tuesday,1,0
+GRV000070,Low water pressure in residential area,Water Supply,Tamil Nadu,Chennai,2025-08-10,,In Progress,Medium,,,Email,2025,8,August,3,Sunday,0,0
+GRV000071,Public park requires maintenance,Municipal Services,Telangana,Khammam,2025-11-30,2025-12-25,Resolved,High,25,4,Walk-in,2025,11,November,4,Sunday,1,1
+GRV000072,Waste is dumped in residential area,Sanitation,Maharashtra,Thane,2025-06-15,,Pending,High,,,Web Portal,2025,6,June,2,Sunday,0,1
+GRV000073,Bus stop requires maintenance,Transport,Telangana,Nizamabad,2025-10-19,2025-11-04,Resolved,Medium,16,3,Web Portal,2025,10,October,4,Sunday,1,0
+GRV000074,Public park requires maintenance,Municipal Services,Telangana,Karimnagar,2025-05-13,2025-05-31,Resolved,High,18,1,Helpline,2025,5,May,2,Tuesday,1,1
+GRV000075,Medicines unavailable at government hospital,Healthcare,Telangana,Nizamabad,2025-09-08,2025-09-29,Resolved,Low,21,4,Email,2025,9,September,3,Monday,1,0
+GRV000076,Garbage is not collected regularly,Sanitation,Andhra Pradesh,Guntur,2025-04-24,2025-05-06,Resolved,Low,12,4,Walk-in,2025,4,April,2,Thursday,1,0
+GRV000077,Textbooks have not been distributed,Education,Maharashtra,Thane,2025-06-30,,Pending,Medium,,,Helpline,2025,6,June,2,Monday,0,0
+GRV000078,Medicines unavailable at government hospital,Healthcare,Telangana,Karimnagar,2025-03-03,,Pending,Critical,,,Mobile App,2025,3,March,1,Monday,0,1
+GRV000079,Long waiting time at public hospital,Healthcare,Tamil Nadu,Madurai,2025-10-29,,In Progress,Medium,,,Helpline,2025,10,October,4,Wednesday,0,0
+GRV000080,Electricity transformer is damaged,Electricity,Karnataka,Mysuru,2025-07-04,2025-07-09,Resolved,Low,5,3,Walk-in,2025,7,July,3,Friday,1,0
+GRV000081,Drinking water is not available in our area,Water Supply,Maharashtra,Thane,2025-12-24,,In Progress,Medium,,,Email,2025,12,December,4,Wednesday,0,0
+GRV000082,Frequent power cuts in our area,Electricity,Maharashtra,Thane,2025-08-29,2025-09-07,Resolved,Medium,9,4,Web Portal,2025,8,August,3,Friday,1,0
+GRV000083,Frequent power cuts in our area,Electricity,Tamil Nadu,Salem,2025-02-07,2025-02-12,Resolved,Medium,5,5,Mobile App,2025,2,February,1,Friday,1,0
+GRV000084,Public buses are frequently delayed,Transport,Telangana,Hyderabad,2025-10-13,,Pending,Medium,,,Walk-in,2025,10,October,4,Monday,0,0
+GRV000085,Poor facilities at government hospital,Healthcare,Tamil Nadu,Salem,2025-08-15,2025-08-25,Resolved,Medium,10,5,Email,2025,8,August,3,Friday,1,0
+GRV000086,Irregular drinking water supply,Water Supply,Andhra Pradesh,Kurnool,2025-11-17,2025-11-25,Resolved,Medium,8,2,Mobile App,2025,11,November,4,Monday,1,0
+GRV000087,Electricity transformer is damaged,Electricity,Andhra Pradesh,Visakhapatnam,2025-08-19,2025-08-27,Resolved,Medium,8,3,Web Portal,2025,8,August,3,Tuesday,1,0
+GRV000088,Bus stop requires maintenance,Transport,Andhra Pradesh,Kurnool,2025-05-16,,Pending,Medium,,,Mobile App,2025,5,May,2,Friday,0,0
+GRV000089,Delay in issuing income certificate,Revenue Services,Maharashtra,Nagpur,2025-11-28,2025-12-01,Resolved,Medium,3,1,Mobile App,2025,11,November,4,Friday,1,0
+GRV000090,Illegal construction in residential area,Municipal Services,Maharashtra,Mumbai Suburban,2025-05-28,2025-06-20,Resolved,Medium,23,4,Helpline,2025,5,May,2,Wednesday,1,0
+GRV000091,Incorrect public transport fare charged,Transport,Maharashtra,Nashik,2025-08-13,2025-09-06,Resolved,Low,24,3,Email,2025,8,August,3,Wednesday,1,0
+GRV000092,Public buses are frequently delayed,Transport,Andhra Pradesh,Kurnool,2025-12-12,,Pending,Medium,,,Web Portal,2025,12,December,4,Friday,0,0
+GRV000093,Incorrect public transport fare charged,Transport,Andhra Pradesh,Kurnool,2025-08-29,2025-09-04,Resolved,Medium,6,5,Helpline,2025,8,August,3,Friday,1,0
+GRV000094,Property records are incorrect,Revenue Services,Andhra Pradesh,Visakhapatnam,2025-06-28,2025-07-26,Resolved,Medium,28,2,Web Portal,2025,6,June,2,Saturday,1,0
+GRV000095,Textbooks have not been distributed,Education,Tamil Nadu,Madurai,2025-12-06,,In Progress,High,,,Walk-in,2025,12,December,4,Saturday,0,1
+GRV000096,Low water pressure in residential area,Water Supply,Andhra Pradesh,Guntur,2025-05-10,2025-06-07,Resolved,Critical,28,5,Email,2025,5,May,2,Saturday,1,1
+GRV000097,Irregular drinking water supply,Water Supply,Tamil Nadu,Salem,2025-01-28,2025-02-18,Resolved,Medium,21,4,Email,2025,1,January,1,Tuesday,1,0
+GRV000098,Water pipeline is leaking,Water Supply,Karnataka,Shivamogga,2025-03-09,,In Progress,Medium,,,Email,2025,3,March,1,Sunday,0,0
+GRV000099,Frequent power cuts in our area,Electricity,Maharashtra,Nagpur,2025-12-30,2025-12-31,Resolved,Medium,1,1,Walk-in,2025,12,December,4,Tuesday,1,0
+GRV000100,Medicines unavailable at government hospital,Healthcare,Tamil Nadu,Chennai,2025-11-28,,Pending,Medium,,,Helpline,2025,11,November,4,Friday,0,0
+GRV000101,Bus stop requires maintenance,Transport,Tamil Nadu,Salem,2025-05-05,2025-06-04,Resolved,Low,30,5,Mobile App,2025,5,May,2,Monday,1,0
+GRV000102,Road is damaged and needs repair,Municipal Services,Karnataka,Dharwad,2025-06-24,,In Progress,Medium,,,Web Portal,2025,6,June,2,Tuesday,0,0
+GRV000103,Poor condition of public buses,Transport,Maharashtra,Mumbai Suburban,2025-12-04,2025-12-20,Resolved,Low,16,3,Walk-in,2025,12,December,4,Thursday,1,0
+GRV000104,Classroom facilities are inadequate,Education,Maharashtra,Nashik,2025-08-22,,In Progress,High,,,Mobile App,2025,8,August,3,Friday,0,1
+GRV000105,Land records require correction,Revenue Services,Tamil Nadu,Chennai,2025-06-12,,Pending,High,,,Email,2025,6,June,2,Thursday,0,1
+GRV000106,Land records require correction,Revenue Services,Tamil Nadu,Chennai,2025-03-06,2025-04-03,Resolved,Medium,28,4,Web Portal,2025,3,March,1,Thursday,1,0
+GRV000107,Delay in new electricity connection,Electricity,Tamil Nadu,Chennai,2025-03-15,2025-03-18,Resolved,Medium,3,4,Mobile App,2025,3,March,1,Saturday,1,0
+GRV000108,Poor condition of public buses,Transport,Maharashtra,Nashik,2025-11-29,2025-12-12,Resolved,Medium,13,3,Walk-in,2025,11,November,4,Saturday,1,0
+GRV000109,Street cleaning is not performed,Sanitation,Andhra Pradesh,Chittoor,2025-02-05,2025-02-13,Resolved,Medium,8,1,Helpline,2025,2,February,1,Wednesday,1,0
+GRV000110,Delay in issuing income certificate,Revenue Services,Andhra Pradesh,Visakhapatnam,2025-03-27,2025-04-07,Resolved,High,11,1,Web Portal,2025,3,March,1,Thursday,1,1
+GRV000111,Poor condition of public buses,Transport,Karnataka,Dharwad,2025-03-16,2025-03-22,Resolved,Medium,6,2,Mobile App,2025,3,March,1,Sunday,1,0
+GRV000112,Delay in new electricity connection,Electricity,Tamil Nadu,Tiruchirappalli,2025-12-16,2025-12-20,Resolved,High,4,4,Mobile App,2025,12,December,4,Tuesday,1,1
+GRV000113,Bus stop requires maintenance,Transport,Karnataka,Bengaluru Urban,2025-08-27,,In Progress,Medium,,,Mobile App,2025,8,August,3,Wednesday,0,0
+GRV000114,Street lights are not working,Electricity,Karnataka,Shivamogga,2025-06-03,2025-06-18,Resolved,Medium,15,3,Helpline,2025,6,June,2,Tuesday,1,0
+GRV000115,Medical equipment is not functioning,Healthcare,Tamil Nadu,Chennai,2025-05-02,2025-05-25,Resolved,Medium,23,3,Helpline,2025,5,May,2,Friday,1,0
+GRV000116,Low water pressure in residential area,Water Supply,Karnataka,Bengaluru Urban,2025-10-17,,Pending,High,,,Web Portal,2025,10,October,4,Friday,0,1
+GRV000117,Drainage system is blocked,Sanitation,Telangana,Khammam,2025-06-30,2025-07-22,Resolved,Low,22,2,Helpline,2025,6,June,2,Monday,1,0
+GRV000118,Frequent power cuts in our area,Electricity,Karnataka,Dharwad,2025-01-18,2025-02-17,Resolved,High,30,3,Web Portal,2025,1,January,1,Saturday,1,1
+GRV000119,Textbooks have not been distributed,Education,Telangana,Warangal,2025-03-09,,Pending,High,,,Helpline,2025,3,March,1,Sunday,0,1
+GRV000120,Bus service unavailable in rural area,Transport,Karnataka,Dharwad,2025-06-01,,Pending,Medium,,,Web Portal,2025,6,June,2,Sunday,0,0
+GRV000121,Garbage is not collected regularly,Sanitation,Telangana,Warangal,2025-12-13,,Pending,Critical,,,Walk-in,2025,12,December,4,Saturday,0,1
+GRV000122,School infrastructure requires repair,Education,Tamil Nadu,Chennai,2025-05-16,2025-06-04,Resolved,Medium,19,4,Helpline,2025,5,May,2,Friday,1,0
+GRV000123,School infrastructure requires repair,Education,Telangana,Nizamabad,2025-01-13,2025-02-12,Resolved,High,30,5,Helpline,2025,1,January,1,Monday,1,1
+GRV000124,Medicines unavailable at government hospital,Healthcare,Tamil Nadu,Madurai,2025-11-29,2025-12-09,Resolved,Low,10,4,Web Portal,2025,11,November,4,Saturday,1,0
+GRV000125,Frequent power cuts in our area,Electricity,Telangana,Khammam,2025-03-11,2025-03-25,Resolved,Medium,14,5,Walk-in,2025,3,March,1,Tuesday,1,0
+GRV000126,Public park requires maintenance,Municipal Services,Andhra Pradesh,Visakhapatnam,2025-11-12,2025-12-05,Resolved,Critical,23,3,Web Portal,2025,11,November,4,Wednesday,1,1
+GRV000127,Medical equipment is not functioning,Healthcare,Tamil Nadu,Coimbatore,2025-07-05,2025-08-03,Resolved,Medium,29,3,Walk-in,2025,7,July,3,Saturday,1,0
+GRV000128,Low water pressure in residential area,Water Supply,Karnataka,Mysuru,2025-03-04,,In Progress,High,,,Web Portal,2025,3,March,1,Tuesday,0,1
+GRV000129,Poor facilities at government hospital,Healthcare,Andhra Pradesh,Anantapur,2025-06-20,2025-06-27,Resolved,Low,7,1,Walk-in,2025,6,June,2,Friday,1,0
+GRV000130,Poor facilities at government hospital,Healthcare,Telangana,Warangal,2025-06-18,,Pending,High,,,Walk-in,2025,6,June,2,Wednesday,0,1
+GRV000131,Contaminated water is being supplied,Water Supply,Telangana,Warangal,2025-10-04,2025-10-09,Resolved,Low,5,1,Web Portal,2025,10,October,4,Saturday,1,0
+GRV000132,Teachers unavailable at government school,Education,Maharashtra,Thane,2025-01-09,2025-01-26,Resolved,Low,17,1,Email,2025,1,January,1,Thursday,1,0
+GRV000133,Street lights are not working,Electricity,Tamil Nadu,Madurai,2025-09-20,2025-10-10,Resolved,Medium,20,1,Mobile App,2025,9,September,3,Saturday,1,0
+GRV000134,Bus stop requires maintenance,Transport,Andhra Pradesh,Anantapur,2025-09-03,,Pending,Medium,,,Web Portal,2025,9,September,3,Wednesday,0,0
+GRV000135,Waste is dumped in residential area,Sanitation,Andhra Pradesh,Anantapur,2025-06-14,2025-07-04,Resolved,Low,20,5,Helpline,2025,6,June,2,Saturday,1,0
+GRV000136,Textbooks have not been distributed,Education,Maharashtra,Mumbai Suburban,2025-05-31,2025-06-26,Resolved,Medium,26,1,Web Portal,2025,5,May,2,Saturday,1,0
+GRV000137,Medical equipment is not functioning,Healthcare,Tamil Nadu,Coimbatore,2025-07-31,2025-08-24,Resolved,Medium,24,1,Email,2025,7,July,3,Thursday,1,0
+GRV000138,Textbooks have not been distributed,Education,Karnataka,Belagavi,2025-07-11,,In Progress,Medium,,,Email,2025,7,July,3,Friday,0,0
+GRV000139,Frequent power cuts in our area,Electricity,Andhra Pradesh,Anantapur,2025-08-10,2025-08-28,Resolved,High,18,1,Mobile App,2025,8,August,3,Sunday,1,1
+GRV000140,School infrastructure requires repair,Education,Tamil Nadu,Madurai,2025-12-07,,In Progress,Medium,,,Web Portal,2025,12,December,4,Sunday,0,0
+GRV000141,Incorrect public transport fare charged,Transport,Karnataka,Belagavi,2025-02-23,2025-03-03,Resolved,Low,8,1,Email,2025,2,February,1,Sunday,1,0
+GRV000142,Classroom facilities are inadequate,Education,Karnataka,Bengaluru Urban,2025-05-23,2025-06-17,Resolved,High,25,5,Walk-in,2025,5,May,2,Friday,1,1
+GRV000143,Irregular drinking water supply,Water Supply,Karnataka,Bengaluru Urban,2025-04-03,2025-04-15,Resolved,High,12,1,Helpline,2025,4,April,2,Thursday,1,1
+GRV000144,Potholes are causing traffic problems,Municipal Services,Maharashtra,Nashik,2025-02-05,2025-02-08,Resolved,Medium,3,5,Web Portal,2025,2,February,1,Wednesday,1,0
+GRV000145,Medical equipment is not functioning,Healthcare,Tamil Nadu,Salem,2025-06-24,2025-07-19,Resolved,Medium,25,5,Helpline,2025,6,June,2,Tuesday,1,0
+GRV000146,Frequent power cuts in our area,Electricity,Telangana,Warangal,2025-11-13,2025-12-05,Resolved,Low,22,4,Email,2025,11,November,4,Thursday,1,0
+GRV000147,Street cleaning is not performed,Sanitation,Tamil Nadu,Salem,2025-05-20,2025-06-03,Resolved,Medium,14,1,Helpline,2025,5,May,2,Tuesday,1,0
+GRV000148,Incorrect public transport fare charged,Transport,Tamil Nadu,Tiruchirappalli,2025-12-08,2025-12-10,Resolved,Low,2,1,Walk-in,2025,12,December,4,Monday,1,0
+GRV000149,Doctors unavailable at health centre,Healthcare,Telangana,Warangal,2025-05-11,2025-06-04,Resolved,Low,24,4,Email,2025,5,May,2,Sunday,1,0
+GRV000150,Potholes are causing traffic problems,Municipal Services,Tamil Nadu,Tiruchirappalli,2025-12-27,2025-12-28,Resolved,Medium,1,4,Helpline,2025,12,December,4,Saturday,1,0
+GRV000151,Low water pressure in residential area,Water Supply,Andhra Pradesh,Visakhapatnam,2025-02-09,,Pending,Medium,,,Walk-in,2025,2,February,1,Sunday,0,0
+GRV000152,Property records are incorrect,Revenue Services,Karnataka,Bengaluru Urban,2025-07-27,2025-08-11,Resolved,Medium,15,3,Walk-in,2025,7,July,3,Sunday,1,0
+GRV000153,Street lights are not working,Electricity,Andhra Pradesh,Kurnool,2025-08-12,2025-09-09,Resolved,Medium,28,3,Email,2025,8,August,3,Tuesday,1,0
+GRV000154,Teachers unavailable at government school,Education,Karnataka,Mysuru,2025-02-09,2025-02-16,Resolved,Low,7,3,Walk-in,2025,2,February,1,Sunday,1,0
+GRV000155,Teachers unavailable at government school,Education,Telangana,Hyderabad,2025-03-16,2025-04-10,Resolved,Low,25,1,Mobile App,2025,3,March,1,Sunday,1,0
+GRV000156,Public park requires maintenance,Municipal Services,Tamil Nadu,Tiruchirappalli,2025-10-24,2025-11-14,Resolved,High,21,5,Walk-in,2025,10,October,4,Friday,1,1
+GRV000157,Delay in scholarship payment,Education,Telangana,Nizamabad,2025-02-04,2025-02-23,Resolved,Medium,19,1,Helpline,2025,2,February,1,Tuesday,1,0
+GRV000158,Classroom facilities are inadequate,Education,Andhra Pradesh,Guntur,2025-08-25,2025-08-28,Resolved,Low,3,1,Helpline,2025,8,August,3,Monday,1,0
+GRV000159,Property records are incorrect,Revenue Services,Maharashtra,Mumbai Suburban,2025-01-22,2025-02-02,Resolved,High,11,5,Mobile App,2025,1,January,1,Wednesday,1,1
+GRV000160,Street cleaning is not performed,Sanitation,Telangana,Hyderabad,2025-08-19,2025-09-11,Resolved,High,23,1,Helpline,2025,8,August,3,Tuesday,1,1
+GRV000161,Road is damaged and needs repair,Municipal Services,Telangana,Nizamabad,2025-08-13,2025-08-25,Resolved,Medium,12,3,Helpline,2025,8,August,3,Wednesday,1,0
+GRV000162,Property records are incorrect,Revenue Services,Karnataka,Shivamogga,2025-01-27,,Pending,Medium,,,Web Portal,2025,1,January,1,Monday,0,0
+GRV000163,School infrastructure requires repair,Education,Maharashtra,Nashik,2025-05-26,2025-06-23,Resolved,High,28,2,Walk-in,2025,5,May,2,Monday,1,1
+GRV000164,School infrastructure requires repair,Education,Maharashtra,Nagpur,2025-06-29,2025-07-04,Resolved,Medium,5,5,Email,2025,6,June,2,Sunday,1,0
+GRV000165,Incorrect electricity bill received,Electricity,Maharashtra,Nashik,2025-11-26,,Pending,High,,,Walk-in,2025,11,November,4,Wednesday,0,1
+GRV000166,Street lights are not working,Electricity,Maharashtra,Thane,2025-01-10,2025-01-21,Resolved,Low,11,4,Mobile App,2025,1,January,1,Friday,1,0
+GRV000167,Long waiting time at public hospital,Healthcare,Telangana,Warangal,2025-02-09,2025-03-06,Resolved,High,25,5,Walk-in,2025,2,February,1,Sunday,1,1
+GRV000168,Contaminated water is being supplied,Water Supply,Maharashtra,Nagpur,2025-11-02,2025-11-28,Resolved,Low,26,2,Walk-in,2025,11,November,4,Sunday,1,0
+GRV000169,Garbage is not collected regularly,Sanitation,Tamil Nadu,Madurai,2025-12-13,,Pending,Critical,,,Walk-in,2025,12,December,4,Saturday,0,1
+GRV000170,Bus stop requires maintenance,Transport,Telangana,Khammam,2025-05-03,2025-06-01,Resolved,High,29,2,Email,2025,5,May,2,Saturday,1,1
+GRV000171,Classroom facilities are inadequate,Education,Tamil Nadu,Salem,2025-05-25,,Pending,Medium,,,Email,2025,5,May,2,Sunday,0,0
+GRV000172,Potholes are causing traffic problems,Municipal Services,Maharashtra,Nagpur,2025-05-09,2025-05-27,Resolved,Medium,18,1,Helpline,2025,5,May,2,Friday,1,0
+GRV000173,Incorrect electricity bill received,Electricity,Andhra Pradesh,Kurnool,2025-05-20,2025-05-23,Resolved,Medium,3,2,Email,2025,5,May,2,Tuesday,1,0
+GRV000174,Drainage system is blocked,Sanitation,Andhra Pradesh,Visakhapatnam,2025-01-28,2025-01-31,Resolved,Medium,3,3,Email,2025,1,January,1,Tuesday,1,0
+GRV000175,Medicines unavailable at government hospital,Healthcare,Karnataka,Bengaluru Urban,2025-11-29,2025-12-09,Resolved,Low,10,4,Web Portal,2025,11,November,4,Saturday,1,0
+GRV000176,Public park requires maintenance,Municipal Services,Tamil Nadu,Tiruchirappalli,2025-01-03,,In Progress,Low,,,Mobile App,2025,1,January,1,Friday,0,0
+GRV000177,Drainage infrastructure is damaged,Municipal Services,Maharashtra,Mumbai Suburban,2025-08-05,2025-08-09,Resolved,Medium,4,1,Helpline,2025,8,August,3,Tuesday,1,0
+GRV000178,Medical equipment is not functioning,Healthcare,Maharashtra,Nashik,2025-02-02,2025-02-20,Resolved,High,18,1,Walk-in,2025,2,February,1,Sunday,1,1
+GRV000179,Long waiting time at public hospital,Healthcare,Karnataka,Dharwad,2025-01-01,2025-01-07,Resolved,Low,6,1,Email,2025,1,January,1,Wednesday,1,0
+GRV000180,School infrastructure requires repair,Education,Maharashtra,Mumbai Suburban,2025-09-17,,Pending,Medium,,,Web Portal,2025,9,September,3,Wednesday,0,0
+GRV000181,Property records are incorrect,Revenue Services,Andhra Pradesh,Visakhapatnam,2025-07-11,2025-07-23,Resolved,Low,12,2,Web Portal,2025,7,July,3,Friday,1,0
+GRV000182,Delay in new electricity connection,Electricity,Karnataka,Mysuru,2025-01-23,2025-02-19,Resolved,Medium,27,4,Mobile App,2025,1,January,1,Thursday,1,0
+GRV000183,Public toilets are not maintained,Sanitation,Telangana,Hyderabad,2025-08-23,2025-09-21,Resolved,Low,29,1,Mobile App,2025,8,August,3,Saturday,1,0
+GRV000184,Delay in scholarship payment,Education,Maharashtra,Nashik,2025-10-06,2025-10-16,Resolved,Low,10,3,Mobile App,2025,10,October,4,Monday,1,0
+GRV000185,Contaminated water is being supplied,Water Supply,Karnataka,Bengaluru Urban,2025-07-08,2025-08-06,Resolved,Medium,29,4,Email,2025,7,July,3,Tuesday,1,0
+GRV000186,Teachers unavailable at government school,Education,Tamil Nadu,Salem,2025-07-08,,In Progress,Medium,,,Web Portal,2025,7,July,3,Tuesday,0,0
+GRV000187,Delay in issuing income certificate,Revenue Services,Tamil Nadu,Tiruchirappalli,2025-04-03,2025-04-14,Resolved,Medium,11,3,Web Portal,2025,4,April,2,Thursday,1,0
+GRV000188,Bus stop requires maintenance,Transport,Maharashtra,Nashik,2025-03-27,2025-04-20,Resolved,Medium,24,3,Web Portal,2025,3,March,1,Thursday,1,0
+GRV000189,Delay in issuing caste certificate,Revenue Services,Andhra Pradesh,Anantapur,2025-12-10,2025-12-11,Resolved,Medium,1,2,Mobile App,2025,12,December,4,Wednesday,1,0
+GRV000190,Garbage is not collected regularly,Sanitation,Telangana,Hyderabad,2025-05-01,,Pending,Medium,,,Email,2025,5,May,2,Thursday,0,0
+GRV000191,Irregular drinking water supply,Water Supply,Telangana,Nizamabad,2025-07-09,2025-07-14,Resolved,High,5,5,Walk-in,2025,7,July,3,Wednesday,1,1
+GRV000192,Textbooks have not been distributed,Education,Karnataka,Belagavi,2025-05-08,,In Progress,Low,,,Mobile App,2025,5,May,2,Thursday,0,0
+GRV000193,Street cleaning is not performed,Sanitation,Tamil Nadu,Tiruchirappalli,2025-03-02,2025-03-09,Resolved,Medium,7,5,Email,2025,3,March,1,Sunday,1,0
+GRV000194,Bus stop requires maintenance,Transport,Telangana,Hyderabad,2025-03-11,,Pending,Medium,,,Email,2025,3,March,1,Tuesday,0,0
+GRV000195,Incorrect electricity bill received,Electricity,Karnataka,Bengaluru Urban,2025-10-09,2025-11-01,Resolved,High,23,2,Mobile App,2025,10,October,4,Thursday,1,1
+GRV000196,Classroom facilities are inadequate,Education,Telangana,Hyderabad,2025-04-13,,Pending,Low,,,Email,2025,4,April,2,Sunday,0,0
+GRV000197,Contaminated water is being supplied,Water Supply,Maharashtra,Mumbai Suburban,2025-07-08,2025-07-28,Resolved,Critical,20,1,Mobile App,2025,7,July,3,Tuesday,1,1
+GRV000198,Incorrect electricity bill received,Electricity,Tamil Nadu,Salem,2025-09-27,2025-09-30,Resolved,Medium,3,2,Walk-in,2025,9,September,3,Saturday,1,0
+GRV000199,School infrastructure requires repair,Education,Tamil Nadu,Salem,2025-12-15,2025-12-21,Resolved,Low,6,2,Walk-in,2025,12,December,4,Monday,1,0
+GRV000200,Revenue application is not processed,Revenue Services,Andhra Pradesh,Anantapur,2025-09-23,2025-10-23,Resolved,Low,30,2,Helpline,2025,9,September,3,Tuesday,1,0
+GRV000201,Classroom facilities are inadequate,Education,Karnataka,Bengaluru Urban,2025-05-09,2025-05-14,Resolved,Critical,5,3,Helpline,2025,5,May,2,Friday,1,1
+GRV000202,Delay in new electricity connection,Electricity,Telangana,Khammam,2025-10-25,2025-11-05,Resolved,Medium,11,5,Walk-in,2025,10,October,4,Saturday,1,0
+GRV000203,Drinking water is not available in our area,Water Supply,Andhra Pradesh,Anantapur,2025-11-25,,Pending,Medium,,,Mobile App,2025,11,November,4,Tuesday,0,0
+GRV000204,Revenue application is not processed,Revenue Services,Andhra Pradesh,Visakhapatnam,2025-11-18,2025-12-04,Resolved,Medium,16,2,Helpline,2025,11,November,4,Tuesday,1,0
+GRV000205,Delay in issuing caste certificate,Revenue Services,Tamil Nadu,Chennai,2025-12-19,2025-12-27,Resolved,Medium,8,2,Email,2025,12,December,4,Friday,1,0
+GRV000206,Classroom facilities are inadequate,Education,Telangana,Karimnagar,2025-06-13,,Pending,High,,,Email,2025,6,June,2,Friday,0,1
+GRV000207,Illegal construction in residential area,Municipal Services,Maharashtra,Mumbai Suburban,2025-02-24,2025-03-11,Resolved,Medium,15,2,Helpline,2025,2,February,1,Monday,1,0
+GRV000208,Road is damaged and needs repair,Municipal Services,Andhra Pradesh,Guntur,2025-07-16,,Pending,Medium,,,Mobile App,2025,7,July,3,Wednesday,0,0
+GRV000209,Classroom facilities are inadequate,Education,Karnataka,Mysuru,2025-03-23,2025-04-21,Resolved,Medium,29,3,Email,2025,3,March,1,Sunday,1,0
+GRV000210,Garbage is not collected regularly,Sanitation,Andhra Pradesh,Visakhapatnam,2025-09-16,2025-09-28,Resolved,Low,12,1,Walk-in,2025,9,September,3,Tuesday,1,0
+GRV000211,Contaminated water is being supplied,Water Supply,Tamil Nadu,Tiruchirappalli,2025-12-01,2025-12-29,Resolved,Medium,28,1,Web Portal,2025,12,December,4,Monday,1,0
+GRV000212,Land records require correction,Revenue Services,Karnataka,Belagavi,2025-07-26,2025-08-13,Resolved,Medium,18,2,Walk-in,2025,7,July,3,Saturday,1,0
+GRV000213,Classroom facilities are inadequate,Education,Karnataka,Bengaluru Urban,2025-07-17,2025-08-13,Resolved,High,27,5,Helpline,2025,7,July,3,Thursday,1,1
+GRV000214,Electricity transformer is damaged,Electricity,Andhra Pradesh,Visakhapatnam,2025-07-11,,Pending,Medium,,,Helpline,2025,7,July,3,Friday,0,0
+GRV000215,Potholes are causing traffic problems,Municipal Services,Maharashtra,Mumbai Suburban,2025-07-25,2025-08-17,Resolved,Low,23,3,Mobile App,2025,7,July,3,Friday,1,0
+GRV000216,Street cleaning is not performed,Sanitation,Tamil Nadu,Coimbatore,2025-11-07,,Pending,Low,,,Walk-in,2025,11,November,4,Friday,0,0
+GRV000217,Teachers unavailable at government school,Education,Tamil Nadu,Tiruchirappalli,2025-06-03,2025-06-21,Resolved,Medium,18,4,Walk-in,2025,6,June,2,Tuesday,1,0
+GRV000218,Bus stop requires maintenance,Transport,Andhra Pradesh,Guntur,2025-06-19,2025-06-29,Resolved,Critical,10,1,Walk-in,2025,6,June,2,Thursday,1,1
+GRV000219,Drainage system is blocked,Sanitation,Maharashtra,Mumbai Suburban,2025-04-27,,Pending,Medium,,,Mobile App,2025,4,April,2,Sunday,0,0
+GRV000220,Land records require correction,Revenue Services,Telangana,Hyderabad,2025-10-21,,In Progress,Low,,,Web Portal,2025,10,October,4,Tuesday,0,0
+GRV000221,Drainage system is blocked,Sanitation,Tamil Nadu,Coimbatore,2025-07-31,2025-08-30,Resolved,Medium,30,4,Walk-in,2025,7,July,3,Thursday,1,0
+GRV000222,Water pipeline is leaking,Water Supply,Maharashtra,Nagpur,2025-10-15,2025-10-28,Resolved,Medium,13,3,Walk-in,2025,10,October,4,Wednesday,1,0
+GRV000223,Public park requires maintenance,Municipal Services,Maharashtra,Thane,2025-10-07,2025-10-27,Resolved,High,20,4,Helpline,2025,10,October,4,Tuesday,1,1
+GRV000224,Long waiting time at public hospital,Healthcare,Karnataka,Shivamogga,2025-06-02,2025-06-27,Resolved,Critical,25,3,Helpline,2025,6,June,2,Monday,1,1
+GRV000225,Medical equipment is not functioning,Healthcare,Karnataka,Dharwad,2025-06-28,2025-07-08,Resolved,High,10,1,Helpline,2025,6,June,2,Saturday,1,1
+GRV000226,Property records are incorrect,Revenue Services,Karnataka,Mysuru,2025-05-29,2025-06-10,Resolved,Critical,12,4,Web Portal,2025,5,May,2,Thursday,1,1
+GRV000227,Bus stop requires maintenance,Transport,Telangana,Warangal,2025-10-03,2025-10-08,Resolved,Medium,5,1,Helpline,2025,10,October,4,Friday,1,0
+GRV000228,Long waiting time at public hospital,Healthcare,Andhra Pradesh,Chittoor,2025-04-26,2025-05-07,Resolved,Low,11,4,Email,2025,4,April,2,Saturday,1,0
+GRV000229,Electricity transformer is damaged,Electricity,Andhra Pradesh,Chittoor,2025-03-22,2025-04-07,Resolved,High,16,2,Email,2025,3,March,1,Saturday,1,1
+GRV000230,Poor condition of public buses,Transport,Karnataka,Bengaluru Urban,2025-02-15,2025-03-17,Resolved,Low,30,2,Web Portal,2025,2,February,1,Saturday,1,0
+GRV000231,Land records require correction,Revenue Services,Andhra Pradesh,Visakhapatnam,2025-09-11,2025-10-10,Resolved,High,29,1,Helpline,2025,9,September,3,Thursday,1,1
+GRV000232,Contaminated water is being supplied,Water Supply,Maharashtra,Mumbai Suburban,2025-02-24,,In Progress,Medium,,,Email,2025,2,February,1,Monday,0,0
+GRV000233,Public toilets are not maintained,Sanitation,Maharashtra,Nashik,2025-05-20,2025-06-13,Resolved,Low,24,4,Mobile App,2025,5,May,2,Tuesday,1,0
+GRV000234,Bus service unavailable in rural area,Transport,Andhra Pradesh,Guntur,2025-06-01,2025-06-21,Resolved,High,20,4,Mobile App,2025,6,June,2,Sunday,1,1
+GRV000235,Revenue application is not processed,Revenue Services,Karnataka,Bengaluru Urban,2025-07-25,2025-08-10,Resolved,Low,16,3,Mobile App,2025,7,July,3,Friday,1,0
+GRV000236,Medicines unavailable at government hospital,Healthcare,Karnataka,Dharwad,2025-05-01,2025-05-11,Resolved,Medium,10,5,Helpline,2025,5,May,2,Thursday,1,0
+GRV000237,Contaminated water is being supplied,Water Supply,Karnataka,Mysuru,2025-02-01,2025-02-14,Resolved,Medium,13,5,Mobile App,2025,2,February,1,Saturday,1,0
+GRV000238,Public buses are frequently delayed,Transport,Karnataka,Belagavi,2025-11-11,2025-11-16,Resolved,Critical,5,4,Email,2025,11,November,4,Tuesday,1,1
+GRV000239,Textbooks have not been distributed,Education,Maharashtra,Nashik,2025-10-03,,Pending,High,,,Mobile App,2025,10,October,4,Friday,0,1
+GRV000240,Delay in new electricity connection,Electricity,Tamil Nadu,Tiruchirappalli,2025-12-27,2025-12-28,Resolved,High,1,5,Web Portal,2025,12,December,4,Saturday,1,1
+GRV000241,Poor facilities at government hospital,Healthcare,Maharashtra,Nagpur,2025-03-26,2025-04-17,Resolved,Medium,22,2,Web Portal,2025,3,March,1,Wednesday,1,0
+GRV000242,Garbage is not collected regularly,Sanitation,Maharashtra,Nashik,2025-01-29,2025-02-17,Resolved,Medium,19,1,Email,2025,1,January,1,Wednesday,1,0
+GRV000243,Drainage system is blocked,Sanitation,Andhra Pradesh,Visakhapatnam,2025-05-11,,Pending,High,,,Walk-in,2025,5,May,2,Sunday,0,1
+GRV000244,Frequent power cuts in our area,Electricity,Tamil Nadu,Madurai,2025-12-25,2025-12-29,Resolved,Critical,4,1,Web Portal,2025,12,December,4,Thursday,1,1
+GRV000245,Bus stop requires maintenance,Transport,Telangana,Warangal,2025-11-25,,In Progress,Medium,,,Email,2025,11,November,4,Tuesday,0,0
+GRV000246,Textbooks have not been distributed,Education,Tamil Nadu,Salem,2025-07-12,2025-07-17,Resolved,Critical,5,3,Walk-in,2025,7,July,3,Saturday,1,1
+GRV000247,Electricity transformer is damaged,Electricity,Maharashtra,Nashik,2025-09-28,2025-10-23,Resolved,Critical,25,1,Web Portal,2025,9,September,3,Sunday,1,1
+GRV000248,Bus stop requires maintenance,Transport,Maharashtra,Nashik,2025-09-30,2025-10-12,Resolved,Low,12,2,Email,2025,9,September,3,Tuesday,1,0
+GRV000249,Bus service unavailable in rural area,Transport,Andhra Pradesh,Anantapur,2025-12-05,2025-12-13,Resolved,High,8,2,Web Portal,2025,12,December,4,Friday,1,1
+GRV000250,Frequent power cuts in our area,Electricity,Maharashtra,Pune,2025-08-17,2025-08-25,Resolved,High,8,1,Web Portal,2025,8,August,3,Sunday,1,1
+GRV000251,Property records are incorrect,Revenue Services,Telangana,Khammam,2025-04-22,,Pending,High,,,Mobile App,2025,4,April,2,Tuesday,0,1
+GRV000252,Bus service unavailable in rural area,Transport,Maharashtra,Thane,2025-10-23,2025-10-31,Resolved,Medium,8,3,Helpline,2025,10,October,4,Thursday,1,0
+GRV000253,Drainage infrastructure is damaged,Municipal Services,Telangana,Nizamabad,2025-06-03,2025-07-02,Resolved,Medium,29,2,Walk-in,2025,6,June,2,Tuesday,1,0
+GRV000254,Revenue application is not processed,Revenue Services,Tamil Nadu,Chennai,2025-06-26,,In Progress,Medium,,,Walk-in,2025,6,June,2,Thursday,0,0
+GRV000255,Textbooks have not been distributed,Education,Tamil Nadu,Coimbatore,2025-06-03,2025-06-11,Resolved,High,8,2,Email,2025,6,June,2,Tuesday,1,1
+GRV000256,Bus service unavailable in rural area,Transport,Tamil Nadu,Chennai,2025-10-15,2025-10-20,Resolved,Medium,5,4,Walk-in,2025,10,October,4,Wednesday,1,0
+GRV000257,Doctors unavailable at health centre,Healthcare,Telangana,Karimnagar,2025-11-28,2025-12-01,Resolved,Medium,3,5,Helpline,2025,11,November,4,Friday,1,0
+GRV000258,Medicines unavailable at government hospital,Healthcare,Karnataka,Dharwad,2025-12-11,2025-12-18,Resolved,Low,7,5,Web Portal,2025,12,December,4,Thursday,1,0
+GRV000259,Medical equipment is not functioning,Healthcare,Telangana,Karimnagar,2025-06-05,,In Progress,Low,,,Mobile App,2025,6,June,2,Thursday,0,0
+GRV000260,Street lights are not working,Electricity,Telangana,Khammam,2025-12-27,2025-12-30,Resolved,High,3,3,Walk-in,2025,12,December,4,Saturday,1,1
+GRV000261,Property records are incorrect,Revenue Services,Maharashtra,Thane,2025-06-07,2025-06-22,Resolved,Medium,15,1,Email,2025,6,June,2,Saturday,1,0
+GRV000262,Drainage system is blocked,Sanitation,Telangana,Karimnagar,2025-06-10,2025-07-04,Resolved,Medium,24,2,Mobile App,2025,6,June,2,Tuesday,1,0
+GRV000263,Contaminated water is being supplied,Water Supply,Maharashtra,Mumbai Suburban,2025-10-24,,Pending,Medium,,,Mobile App,2025,10,October,4,Friday,0,0
+GRV000264,Teachers unavailable at government school,Education,Tamil Nadu,Tiruchirappalli,2025-05-06,2025-05-15,Resolved,Medium,9,4,Helpline,2025,5,May,2,Tuesday,1,0
+GRV000265,Waste is dumped in residential area,Sanitation,Telangana,Karimnagar,2025-03-28,2025-04-27,Resolved,Medium,30,5,Mobile App,2025,3,March,1,Friday,1,0
+GRV000266,Irregular drinking water supply,Water Supply,Andhra Pradesh,Anantapur,2025-12-09,2025-12-30,Resolved,Low,21,2,Mobile App,2025,12,December,4,Tuesday,1,0
+GRV000267,Electricity transformer is damaged,Electricity,Andhra Pradesh,Kurnool,2025-09-16,2025-10-16,Resolved,Low,30,4,Walk-in,2025,9,September,3,Tuesday,1,0
+GRV000268,Garbage is not collected regularly,Sanitation,Andhra Pradesh,Chittoor,2025-10-10,2025-10-28,Resolved,Low,18,3,Helpline,2025,10,October,4,Friday,1,0
+GRV000269,Irregular drinking water supply,Water Supply,Tamil Nadu,Coimbatore,2025-02-24,,In Progress,Medium,,,Mobile App,2025,2,February,1,Monday,0,0
+GRV000270,Poor facilities at government hospital,Healthcare,Maharashtra,Thane,2025-07-01,2025-07-14,Resolved,Medium,13,4,Helpline,2025,7,July,3,Tuesday,1,0
+GRV000271,Long waiting time at public hospital,Healthcare,Karnataka,Bengaluru Urban,2025-12-01,,In Progress,Medium,,,Web Portal,2025,12,December,4,Monday,0,0
+GRV000272,Street lights are not working,Electricity,Tamil Nadu,Salem,2025-10-10,2025-10-13,Resolved,Medium,3,4,Mobile App,2025,10,October,4,Friday,1,0
+GRV000273,Delay in issuing caste certificate,Revenue Services,Maharashtra,Pune,2025-09-28,,In Progress,Low,,,Walk-in,2025,9,September,3,Sunday,0,0
+GRV000274,Drainage system is blocked,Sanitation,Andhra Pradesh,Anantapur,2025-12-17,,In Progress,High,,,Walk-in,2025,12,December,4,Wednesday,0,1
+GRV000275,Water pipeline is leaking,Water Supply,Karnataka,Bengaluru Urban,2025-04-17,2025-05-17,Resolved,High,30,1,Email,2025,4,April,2,Thursday,1,1
+GRV000276,Bus service unavailable in rural area,Transport,Maharashtra,Nagpur,2025-10-18,,Pending,Medium,,,Walk-in,2025,10,October,4,Saturday,0,0
+GRV000277,Textbooks have not been distributed,Education,Telangana,Hyderabad,2025-09-14,,Pending,Medium,,,Web Portal,2025,9,September,3,Sunday,0,0
+GRV000278,Land records require correction,Revenue Services,Andhra Pradesh,Guntur,2025-11-06,,Pending,Critical,,,Email,2025,11,November,4,Thursday,0,1
+GRV000279,School infrastructure requires repair,Education,Karnataka,Dharwad,2025-09-09,2025-09-23,Resolved,Medium,14,2,Email,2025,9,September,3,Tuesday,1,0
+GRV000280,Delay in issuing income certificate,Revenue Services,Maharashtra,Thane,2025-05-07,,Pending,Low,,,Mobile App,2025,5,May,2,Wednesday,0,0
+GRV000281,Land records require correction,Revenue Services,Tamil Nadu,Madurai,2025-07-04,2025-07-19,Resolved,Low,15,3,Helpline,2025,7,July,3,Friday,1,0
+GRV000282,Public buses are frequently delayed,Transport,Telangana,Hyderabad,2025-04-06,2025-04-20,Resolved,Medium,14,1,Walk-in,2025,4,April,2,Sunday,1,0
+GRV000283,Drinking water is not available in our area,Water Supply,Karnataka,Shivamogga,2025-02-17,2025-02-18,Resolved,High,1,3,Email,2025,2,February,1,Monday,1,1
+GRV000284,Property records are incorrect,Revenue Services,Andhra Pradesh,Chittoor,2025-05-05,2025-05-11,Resolved,Low,6,2,Email,2025,5,May,2,Monday,1,0
+GRV000285,Poor condition of public buses,Transport,Karnataka,Dharwad,2025-03-16,2025-03-26,Resolved,Medium,10,4,Email,2025,3,March,1,Sunday,1,0
+GRV000286,Incorrect electricity bill received,Electricity,Karnataka,Mysuru,2025-11-17,2025-11-21,Resolved,Medium,4,2,Email,2025,11,November,4,Monday,1,0
+GRV000287,Public buses are frequently delayed,Transport,Tamil Nadu,Madurai,2025-11-14,2025-11-25,Resolved,High,11,4,Email,2025,11,November,4,Friday,1,1
+GRV000288,Illegal construction in residential area,Municipal Services,Karnataka,Shivamogga,2025-12-22,2025-12-28,Resolved,Medium,6,3,Email,2025,12,December,4,Monday,1,0
+GRV000289,Street cleaning is not performed,Sanitation,Telangana,Karimnagar,2025-07-12,2025-07-16,Resolved,High,4,5,Helpline,2025,7,July,3,Saturday,1,1
+GRV000290,Poor facilities at government hospital,Healthcare,Maharashtra,Nagpur,2025-12-16,,Pending,Low,,,Email,2025,12,December,4,Tuesday,0,0
+GRV000291,Medical equipment is not functioning,Healthcare,Karnataka,Bengaluru Urban,2025-07-29,2025-08-06,Resolved,Low,8,3,Helpline,2025,7,July,3,Tuesday,1,0
+GRV000292,Public park requires maintenance,Municipal Services,Tamil Nadu,Chennai,2025-08-18,,In Progress,Medium,,,Email,2025,8,August,3,Monday,0,0
+GRV000293,Revenue application is not processed,Revenue Services,Andhra Pradesh,Guntur,2025-12-26,,Pending,Medium,,,Web Portal,2025,12,December,4,Friday,0,0
+GRV000294,Electricity transformer is damaged,Electricity,Karnataka,Mysuru,2025-11-28,2025-12-23,Resolved,Medium,25,3,Email,2025,11,November,4,Friday,1,0
+GRV000295,Delay in issuing income certificate,Revenue Services,Andhra Pradesh,Anantapur,2025-05-13,2025-06-01,Resolved,High,19,5,Walk-in,2025,5,May,2,Tuesday,1,1
+GRV000296,Medical equipment is not functioning,Healthcare,Karnataka,Dharwad,2025-08-26,,Pending,Medium,,,Walk-in,2025,8,August,3,Tuesday,0,0
+GRV000297,Illegal construction in residential area,Municipal Services,Andhra Pradesh,Visakhapatnam,2025-02-23,2025-02-27,Resolved,High,4,2,Web Portal,2025,2,February,1,Sunday,1,1
+GRV000298,Delay in scholarship payment,Education,Karnataka,Dharwad,2025-04-16,2025-05-01,Resolved,Medium,15,4,Web Portal,2025,4,April,2,Wednesday,1,0
+GRV000299,School infrastructure requires repair,Education,Karnataka,Bengaluru Urban,2025-12-30,2025-12-31,Resolved,High,1,2,Web Portal,2025,12,December,4,Tuesday,1,1
+GRV000300,Drainage infrastructure is damaged,Municipal Services,Telangana,Karimnagar,2025-10-14,2025-11-04,Resolved,Medium,21,2,Email,2025,10,October,4,Tuesday,1,0
+GRV000301,Public park requires maintenance,Municipal Services,Tamil Nadu,Chennai,2025-11-11,,Pending,Medium,,,Email,2025,11,November,4,Tuesday,0,0
+GRV000302,Delay in issuing income certificate,Revenue Services,Telangana,Warangal,2025-05-23,,Pending,High,,,Web Portal,2025,5,May,2,Friday,0,1
+GRV000303,Delay in new electricity connection,Electricity,Telangana,Karimnagar,2025-06-16,2025-07-03,Resolved,Low,17,3,Email,2025,6,June,2,Monday,1,0
+GRV000304,Revenue application is not processed,Revenue Services,Tamil Nadu,Tiruchirappalli,2025-02-28,2025-03-06,Resolved,High,6,3,Walk-in,2025,2,February,1,Friday,1,1
+GRV000305,Electricity transformer is damaged,Electricity,Karnataka,Bengaluru Urban,2025-05-03,2025-05-20,Resolved,Low,17,4,Mobile App,2025,5,May,2,Saturday,1,0
+GRV000306,Revenue application is not processed,Revenue Services,Telangana,Khammam,2025-07-16,2025-08-08,Resolved,Medium,23,2,Walk-in,2025,7,July,3,Wednesday,1,0
+GRV000307,Public park requires maintenance,Municipal Services,Karnataka,Mysuru,2025-04-06,2025-05-04,Resolved,Medium,28,3,Web Portal,2025,4,April,2,Sunday,1,0
+GRV000308,Low water pressure in residential area,Water Supply,Telangana,Warangal,2025-07-16,,In Progress,Medium,,,Email,2025,7,July,3,Wednesday,0,0
+GRV000309,Property records are incorrect,Revenue Services,Tamil Nadu,Salem,2025-09-08,2025-09-18,Resolved,Medium,10,1,Mobile App,2025,9,September,3,Monday,1,0
+GRV000310,Bus service unavailable in rural area,Transport,Maharashtra,Thane,2025-03-28,,Pending,Medium,,,Email,2025,3,March,1,Friday,0,0
+GRV000311,Delay in new electricity connection,Electricity,Andhra Pradesh,Guntur,2025-10-06,,Pending,Medium,,,Web Portal,2025,10,October,4,Monday,0,0
+GRV000312,Street cleaning is not performed,Sanitation,Telangana,Nizamabad,2025-02-22,,Pending,Medium,,,Mobile App,2025,2,February,1,Saturday,0,0
+GRV000313,Public buses are frequently delayed,Transport,Tamil Nadu,Madurai,2025-06-28,,Pending,Low,,,Web Portal,2025,6,June,2,Saturday,0,0
+GRV000314,Long waiting time at public hospital,Healthcare,Maharashtra,Thane,2025-12-30,2025-12-31,Resolved,Medium,1,2,Walk-in,2025,12,December,4,Tuesday,1,0
+GRV000315,Medicines unavailable at government hospital,Healthcare,Maharashtra,Thane,2025-09-30,2025-10-23,Resolved,Medium,23,3,Helpline,2025,9,September,3,Tuesday,1,0
+GRV000316,Incorrect public transport fare charged,Transport,Karnataka,Shivamogga,2025-12-14,,Pending,Low,,,Email,2025,12,December,4,Sunday,0,0
+GRV000317,Contaminated water is being supplied,Water Supply,Telangana,Warangal,2025-05-08,2025-06-02,Resolved,Medium,25,4,Mobile App,2025,5,May,2,Thursday,1,0
+GRV000318,Public toilets are not maintained,Sanitation,Maharashtra,Thane,2025-11-18,2025-12-01,Resolved,Medium,13,5,Web Portal,2025,11,November,4,Tuesday,1,0
+GRV000319,Poor condition of public buses,Transport,Tamil Nadu,Salem,2025-06-17,2025-07-11,Resolved,High,24,4,Web Portal,2025,6,June,2,Tuesday,1,1
+GRV000320,School infrastructure requires repair,Education,Maharashtra,Nashik,2025-04-22,,In Progress,High,,,Email,2025,4,April,2,Tuesday,0,1
+GRV000321,Poor condition of public buses,Transport,Karnataka,Belagavi,2025-10-08,2025-11-03,Resolved,Medium,26,3,Email,2025,10,October,4,Wednesday,1,0
+GRV000322,Drinking water is not available in our area,Water Supply,Andhra Pradesh,Visakhapatnam,2025-01-09,2025-01-24,Resolved,High,15,1,Email,2025,1,January,1,Thursday,1,1
+GRV000323,Land records require correction,Revenue Services,Telangana,Karimnagar,2025-03-23,,Pending,High,,,Web Portal,2025,3,March,1,Sunday,0,1
+GRV000324,Delay in scholarship payment,Education,Andhra Pradesh,Guntur,2025-12-07,,In Progress,Low,,,Email,2025,12,December,4,Sunday,0,0
+GRV000325,Bus service unavailable in rural area,Transport,Tamil Nadu,Chennai,2025-12-27,2025-12-29,Resolved,Low,2,5,Web Portal,2025,12,December,4,Saturday,1,0
+GRV000326,Poor facilities at government hospital,Healthcare,Tamil Nadu,Chennai,2025-01-05,2025-01-28,Resolved,High,23,2,Email,2025,1,January,1,Sunday,1,1
+GRV000327,Garbage is not collected regularly,Sanitation,Telangana,Nizamabad,2025-02-15,,Pending,Low,,,Helpline,2025,2,February,1,Saturday,0,0
+GRV000328,Delay in scholarship payment,Education,Telangana,Nizamabad,2025-03-10,2025-03-27,Resolved,Medium,17,5,Web Portal,2025,3,March,1,Monday,1,0
+GRV000329,Irregular drinking water supply,Water Supply,Telangana,Nizamabad,2025-06-29,,Pending,Medium,,,Mobile App,2025,6,June,2,Sunday,0,0
+GRV000330,Revenue application is not processed,Revenue Services,Tamil Nadu,Coimbatore,2025-02-14,,Pending,Low,,,Web Portal,2025,2,February,1,Friday,0,0
+GRV000331,Delay in issuing caste certificate,Revenue Services,Tamil Nadu,Madurai,2025-03-13,2025-03-31,Resolved,Medium,18,5,Mobile App,2025,3,March,1,Thursday,1,0
+GRV000332,Public buses are frequently delayed,Transport,Karnataka,Mysuru,2025-09-23,2025-10-03,Resolved,Low,10,1,Email,2025,9,September,3,Tuesday,1,0
+GRV000333,Medical equipment is not functioning,Healthcare,Tamil Nadu,Chennai,2025-05-04,2025-06-02,Resolved,Medium,29,1,Walk-in,2025,5,May,2,Sunday,1,0
+GRV000334,Delay in scholarship payment,Education,Telangana,Nizamabad,2025-10-19,2025-11-13,Resolved,Medium,25,4,Mobile App,2025,10,October,4,Sunday,1,0
+GRV000335,Frequent power cuts in our area,Electricity,Maharashtra,Pune,2025-01-08,2025-02-03,Resolved,Low,26,4,Web Portal,2025,1,January,1,Wednesday,1,0
+GRV000336,Incorrect public transport fare charged,Transport,Tamil Nadu,Salem,2025-12-26,2025-12-31,Resolved,Medium,5,2,Walk-in,2025,12,December,4,Friday,1,0
+GRV000337,Public buses are frequently delayed,Transport,Karnataka,Bengaluru Urban,2025-09-19,,In Progress,Critical,,,Mobile App,2025,9,September,3,Friday,0,1
+GRV000338,Textbooks have not been distributed,Education,Maharashtra,Pune,2025-06-08,2025-06-10,Resolved,High,2,2,Mobile App,2025,6,June,2,Sunday,1,1
+GRV000339,Street lights are not working,Electricity,Andhra Pradesh,Visakhapatnam,2025-11-10,2025-11-14,Resolved,Medium,4,1,Mobile App,2025,11,November,4,Monday,1,0
+GRV000340,Road is damaged and needs repair,Municipal Services,Telangana,Nizamabad,2025-06-27,2025-07-03,Resolved,High,6,3,Helpline,2025,6,June,2,Friday,1,1
+GRV000341,Illegal construction in residential area,Municipal Services,Andhra Pradesh,Anantapur,2025-06-21,,Pending,Medium,,,Web Portal,2025,6,June,2,Saturday,0,0
+GRV000342,Incorrect public transport fare charged,Transport,Andhra Pradesh,Visakhapatnam,2025-08-22,2025-08-28,Resolved,Low,6,3,Walk-in,2025,8,August,3,Friday,1,0
+GRV000343,Illegal construction in residential area,Municipal Services,Andhra Pradesh,Chittoor,2025-12-12,,Pending,Low,,,Walk-in,2025,12,December,4,Friday,0,0
+GRV000344,Drinking water is not available in our area,Water Supply,Andhra Pradesh,Kurnool,2025-01-24,2025-01-30,Resolved,Medium,6,1,Mobile App,2025,1,January,1,Friday,1,0
+GRV000345,Land records require correction,Revenue Services,Karnataka,Mysuru,2025-08-02,,In Progress,Medium,,,Web Portal,2025,8,August,3,Saturday,0,0
+GRV000346,School infrastructure requires repair,Education,Maharashtra,Pune,2025-04-02,2025-04-15,Resolved,Medium,13,1,Web Portal,2025,4,April,2,Wednesday,1,0
+GRV000347,Drainage system is blocked,Sanitation,Karnataka,Belagavi,2025-02-14,2025-02-24,Resolved,Low,10,5,Mobile App,2025,2,February,1,Friday,1,0
+GRV000348,Incorrect public transport fare charged,Transport,Telangana,Nizamabad,2025-07-08,2025-08-01,Resolved,Medium,24,5,Mobile App,2025,7,July,3,Tuesday,1,0
+GRV000349,Long waiting time at public hospital,Healthcare,Andhra Pradesh,Visakhapatnam,2025-01-13,2025-01-24,Resolved,Medium,11,1,Web Portal,2025,1,January,1,Monday,1,0
+GRV000350,Delay in issuing caste certificate,Revenue Services,Andhra Pradesh,Kurnool,2025-09-29,,In Progress,Medium,,,Web Portal,2025,9,September,3,Monday,0,0
+GRV000351,Illegal construction in residential area,Municipal Services,Andhra Pradesh,Anantapur,2025-04-29,,Pending,Medium,,,Helpline,2025,4,April,2,Tuesday,0,0
+GRV000352,Garbage is not collected regularly,Sanitation,Maharashtra,Pune,2025-09-16,2025-10-05,Resolved,High,19,5,Web Portal,2025,9,September,3,Tuesday,1,1
+GRV000353,Low water pressure in residential area,Water Supply,Telangana,Warangal,2025-05-30,2025-06-22,Resolved,Medium,23,3,Email,2025,5,May,2,Friday,1,0
+GRV000354,Textbooks have not been distributed,Education,Karnataka,Mysuru,2025-02-08,,In Progress,Low,,,Walk-in,2025,2,February,1,Saturday,0,0
+GRV000355,Electricity transformer is damaged,Electricity,Andhra Pradesh,Kurnool,2025-08-19,2025-08-31,Resolved,Medium,12,2,Walk-in,2025,8,August,3,Tuesday,1,0
+GRV000356,Drainage system is blocked,Sanitation,Tamil Nadu,Madurai,2025-03-03,2025-03-30,Resolved,High,27,5,Helpline,2025,3,March,1,Monday,1,1
+GRV000357,Water pipeline is leaking,Water Supply,Karnataka,Mysuru,2025-02-16,,Pending,Critical,,,Email,2025,2,February,1,Sunday,0,1
+GRV000358,Contaminated water is being supplied,Water Supply,Karnataka,Mysuru,2025-01-16,,In Progress,High,,,Walk-in,2025,1,January,1,Thursday,0,1
+GRV000359,Medicines unavailable at government hospital,Healthcare,Tamil Nadu,Chennai,2025-03-13,2025-03-18,Resolved,Low,5,2,Mobile App,2025,3,March,1,Thursday,1,0
+GRV000360,Delay in issuing caste certificate,Revenue Services,Andhra Pradesh,Chittoor,2025-10-28,2025-10-31,Resolved,High,3,2,Web Portal,2025,10,October,4,Tuesday,1,1
+GRV000361,Public toilets are not maintained,Sanitation,Andhra Pradesh,Guntur,2025-03-04,2025-04-03,Resolved,Medium,30,5,Mobile App,2025,3,March,1,Tuesday,1,0
+GRV000362,Property records are incorrect,Revenue Services,Tamil Nadu,Chennai,2025-07-15,2025-08-14,Resolved,Low,30,2,Mobile App,2025,7,July,3,Tuesday,1,0
+GRV000363,Poor condition of public buses,Transport,Tamil Nadu,Coimbatore,2025-01-18,2025-02-03,Resolved,Medium,16,4,Helpline,2025,1,January,1,Saturday,1,0
+GRV000364,Garbage is not collected regularly,Sanitation,Andhra Pradesh,Guntur,2025-07-16,2025-07-24,Resolved,Low,8,5,Walk-in,2025,7,July,3,Wednesday,1,0
+GRV000365,Low water pressure in residential area,Water Supply,Karnataka,Dharwad,2025-10-06,,Pending,Medium,,,Walk-in,2025,10,October,4,Monday,0,0
+GRV000366,Textbooks have not been distributed,Education,Karnataka,Mysuru,2025-01-14,2025-01-16,Resolved,Low,2,4,Helpline,2025,1,January,1,Tuesday,1,0
+GRV000367,Classroom facilities are inadequate,Education,Telangana,Warangal,2025-02-21,2025-03-20,Resolved,Low,27,1,Walk-in,2025,2,February,1,Friday,1,0
+GRV000368,Poor facilities at government hospital,Healthcare,Tamil Nadu,Madurai,2025-03-30,2025-04-29,Resolved,Medium,30,5,Helpline,2025,3,March,1,Sunday,1,0
+GRV000369,Contaminated water is being supplied,Water Supply,Maharashtra,Mumbai Suburban,2025-03-14,2025-04-01,Resolved,Low,18,3,Email,2025,3,March,1,Friday,1,0
+GRV000370,Public park requires maintenance,Municipal Services,Andhra Pradesh,Anantapur,2025-01-29,2025-02-14,Resolved,Low,16,1,Walk-in,2025,1,January,1,Wednesday,1,0
+GRV000371,Classroom facilities are inadequate,Education,Telangana,Warangal,2025-06-24,,Pending,High,,,Helpline,2025,6,June,2,Tuesday,0,1
+GRV000372,Drinking water is not available in our area,Water Supply,Telangana,Khammam,2025-12-27,,In Progress,High,,,Walk-in,2025,12,December,4,Saturday,0,1
+GRV000373,School infrastructure requires repair,Education,Karnataka,Dharwad,2025-10-28,2025-11-03,Resolved,Medium,6,4,Mobile App,2025,10,October,4,Tuesday,1,0
+GRV000374,Drainage system is blocked,Sanitation,Telangana,Khammam,2025-12-22,,Pending,Medium,,,Helpline,2025,12,December,4,Monday,0,0
+GRV000375,Poor facilities at government hospital,Healthcare,Telangana,Nizamabad,2025-06-07,,Pending,Medium,,,Mobile App,2025,6,June,2,Saturday,0,0
+GRV000376,Irregular drinking water supply,Water Supply,Tamil Nadu,Tiruchirappalli,2025-01-17,2025-01-25,Resolved,Medium,8,5,Walk-in,2025,1,January,1,Friday,1,0
+GRV000377,Street lights are not working,Electricity,Telangana,Karimnagar,2025-02-09,2025-03-02,Resolved,Critical,21,1,Mobile App,2025,2,February,1,Sunday,1,1
+GRV000378,Textbooks have not been distributed,Education,Andhra Pradesh,Guntur,2025-04-18,2025-05-14,Resolved,Low,26,1,Helpline,2025,4,April,2,Friday,1,0
+GRV000379,Drinking water is not available in our area,Water Supply,Tamil Nadu,Salem,2025-08-03,,In Progress,High,,,Email,2025,8,August,3,Sunday,0,1
+GRV000380,Delay in issuing caste certificate,Revenue Services,Maharashtra,Nashik,2025-02-21,,Pending,High,,,Walk-in,2025,2,February,1,Friday,0,1
+GRV000381,Long waiting time at public hospital,Healthcare,Tamil Nadu,Chennai,2025-01-18,2025-01-21,Resolved,Medium,3,3,Web Portal,2025,1,January,1,Saturday,1,0
+GRV000382,Public park requires maintenance,Municipal Services,Telangana,Hyderabad,2025-10-08,,In Progress,Critical,,,Helpline,2025,10,October,4,Wednesday,0,1
+GRV000383,Garbage is not collected regularly,Sanitation,Tamil Nadu,Coimbatore,2025-11-07,,Pending,Low,,,Web Portal,2025,11,November,4,Friday,0,0
+GRV000384,Teachers unavailable at government school,Education,Telangana,Nizamabad,2025-12-23,2025-12-28,Resolved,High,5,3,Walk-in,2025,12,December,4,Tuesday,1,1
+GRV000385,Bus service unavailable in rural area,Transport,Andhra Pradesh,Anantapur,2025-07-21,2025-07-23,Resolved,High,2,3,Mobile App,2025,7,July,3,Monday,1,1
+GRV000386,Low water pressure in residential area,Water Supply,Andhra Pradesh,Guntur,2025-12-05,2025-12-06,Resolved,Medium,1,2,Web Portal,2025,12,December,4,Friday,1,0
+GRV000387,Illegal construction in residential area,Municipal Services,Andhra Pradesh,Visakhapatnam,2025-03-01,2025-03-30,Resolved,Medium,29,3,Email,2025,3,March,1,Saturday,1,0
+GRV000388,Delay in new electricity connection,Electricity,Tamil Nadu,Coimbatore,2025-07-09,,Pending,Medium,,,Email,2025,7,July,3,Wednesday,0,0
+GRV000389,Contaminated water is being supplied,Water Supply,Tamil Nadu,Salem,2025-05-15,2025-05-20,Resolved,Medium,5,1,Web Portal,2025,5,May,2,Thursday,1,0
+GRV000390,Incorrect electricity bill received,Electricity,Maharashtra,Nashik,2025-10-29,2025-11-25,Resolved,Low,27,5,Email,2025,10,October,4,Wednesday,1,0
+GRV000391,Revenue application is not processed,Revenue Services,Tamil Nadu,Tiruchirappalli,2025-05-01,2025-05-18,Resolved,Low,17,5,Web Portal,2025,5,May,2,Thursday,1,0
+GRV000392,Road is damaged and needs repair,Municipal Services,Tamil Nadu,Coimbatore,2025-03-27,,In Progress,High,,,Mobile App,2025,3,March,1,Thursday,0,1
+GRV000393,Low water pressure in residential area,Water Supply,Andhra Pradesh,Visakhapatnam,2025-04-14,,In Progress,Medium,,,Walk-in,2025,4,April,2,Monday,0,0
+GRV000394,Poor condition of public buses,Transport,Andhra Pradesh,Anantapur,2025-07-18,2025-08-04,Resolved,Medium,17,4,Helpline,2025,7,July,3,Friday,1,0
+GRV000395,Irregular drinking water supply,Water Supply,Maharashtra,Mumbai Suburban,2025-08-03,2025-08-22,Resolved,Low,19,5,Walk-in,2025,8,August,3,Sunday,1,0
+GRV000396,Frequent power cuts in our area,Electricity,Maharashtra,Pune,2025-05-27,,Pending,High,,,Email,2025,5,May,2,Tuesday,0,1
+GRV000397,Bus stop requires maintenance,Transport,Tamil Nadu,Tiruchirappalli,2025-11-08,2025-11-13,Resolved,Low,5,5,Email,2025,11,November,4,Saturday,1,0
+GRV000398,Delay in issuing income certificate,Revenue Services,Tamil Nadu,Madurai,2025-12-20,2025-12-26,Resolved,High,6,1,Helpline,2025,12,December,4,Saturday,1,1
+GRV000399,Delay in scholarship payment,Education,Karnataka,Belagavi,2025-09-09,,Pending,Medium,,,Mobile App,2025,9,September,3,Tuesday,0,0
+GRV000400,Illegal construction in residential area,Municipal Services,Tamil Nadu,Madurai,2025-05-18,,Pending,Medium,,,Web Portal,2025,5,May,2,Sunday,0,0
+GRV000401,Medical equipment is not functioning,Healthcare,Telangana,Nizamabad,2025-09-06,,Pending,High,,,Web Portal,2025,9,September,3,Saturday,0,1
+GRV000402,Road is damaged and needs repair,Municipal Services,Karnataka,Shivamogga,2025-07-26,2025-07-27,Resolved,High,1,2,Walk-in,2025,7,July,3,Saturday,1,1
+GRV000403,Long waiting time at public hospital,Healthcare,Andhra Pradesh,Kurnool,2025-01-17,2025-01-26,Resolved,High,9,3,Mobile App,2025,1,January,1,Friday,1,1
+GRV000404,Street cleaning is not performed,Sanitation,Tamil Nadu,Chennai,2025-12-15,2025-12-30,Resolved,Medium,15,2,Walk-in,2025,12,December,4,Monday,1,0
+GRV000405,Street cleaning is not performed,Sanitation,Maharashtra,Thane,2025-06-26,2025-07-06,Resolved,High,10,1,Web Portal,2025,6,June,2,Thursday,1,1
+GRV000406,Delay in issuing income certificate,Revenue Services,Telangana,Khammam,2025-04-20,,Pending,Medium,,,Mobile App,2025,4,April,2,Sunday,0,0
+GRV000407,Bus stop requires maintenance,Transport,Maharashtra,Pune,2025-12-16,2025-12-26,Resolved,High,10,1,Mobile App,2025,12,December,4,Tuesday,1,1
+GRV000408,Doctors unavailable at health centre,Healthcare,Maharashtra,Thane,2025-12-31,,In Progress,Medium,,,Email,2025,12,December,4,Wednesday,0,0
+GRV000409,Delay in issuing caste certificate,Revenue Services,Tamil Nadu,Madurai,2025-04-22,2025-05-05,Resolved,Medium,13,5,Walk-in,2025,4,April,2,Tuesday,1,0
+GRV000410,Frequent power cuts in our area,Electricity,Maharashtra,Thane,2025-10-15,2025-11-06,Resolved,Medium,22,1,Helpline,2025,10,October,4,Wednesday,1,0
+GRV000411,Garbage is not collected regularly,Sanitation,Karnataka,Belagavi,2025-11-24,2025-12-01,Resolved,Medium,7,2,Helpline,2025,11,November,4,Monday,1,0
+GRV000412,Medicines unavailable at government hospital,Healthcare,Maharashtra,Nashik,2025-12-05,2025-12-26,Resolved,Low,21,4,Web Portal,2025,12,December,4,Friday,1,0
+GRV000413,Poor condition of public buses,Transport,Tamil Nadu,Salem,2025-07-18,,Pending,Medium,,,Walk-in,2025,7,July,3,Friday,0,0
+GRV000414,Doctors unavailable at health centre,Healthcare,Telangana,Khammam,2025-11-23,,Pending,High,,,Helpline,2025,11,November,4,Sunday,0,1
+GRV000415,Bus service unavailable in rural area,Transport,Maharashtra,Nagpur,2025-05-31,2025-06-24,Resolved,Low,24,5,Helpline,2025,5,May,2,Saturday,1,0
+GRV000416,Illegal construction in residential area,Municipal Services,Andhra Pradesh,Kurnool,2025-07-01,2025-07-27,Resolved,High,26,3,Email,2025,7,July,3,Tuesday,1,1
+GRV000417,Delay in scholarship payment,Education,Maharashtra,Thane,2025-08-26,,Pending,Medium,,,Walk-in,2025,8,August,3,Tuesday,0,0
+GRV000418,Street lights are not working,Electricity,Telangana,Khammam,2025-03-03,,Pending,Medium,,,Helpline,2025,3,March,1,Monday,0,0
+GRV000419,Delay in issuing income certificate,Revenue Services,Telangana,Warangal,2025-04-13,2025-04-18,Resolved,Critical,5,3,Email,2025,4,April,2,Sunday,1,1
+GRV000420,Road is damaged and needs repair,Municipal Services,Tamil Nadu,Madurai,2025-11-20,,In Progress,Medium,,,Web Portal,2025,11,November,4,Thursday,0,0
+GRV000421,Low water pressure in residential area,Water Supply,Karnataka,Mysuru,2025-03-28,2025-04-02,Resolved,Low,5,5,Web Portal,2025,3,March,1,Friday,1,0
+GRV000422,Property records are incorrect,Revenue Services,Tamil Nadu,Salem,2025-09-02,2025-09-26,Resolved,Low,24,3,Mobile App,2025,9,September,3,Tuesday,1,0
+GRV000423,Contaminated water is being supplied,Water Supply,Maharashtra,Nagpur,2025-01-10,2025-01-18,Resolved,Medium,8,3,Mobile App,2025,1,January,1,Friday,1,0
+GRV000424,Bus service unavailable in rural area,Transport,Andhra Pradesh,Visakhapatnam,2025-09-15,2025-09-25,Resolved,Low,10,3,Web Portal,2025,9,September,3,Monday,1,0
+GRV000425,Street cleaning is not performed,Sanitation,Maharashtra,Mumbai Suburban,2025-06-22,2025-07-03,Resolved,Medium,11,4,Mobile App,2025,6,June,2,Sunday,1,0
+GRV000426,Teachers unavailable at government school,Education,Telangana,Nizamabad,2025-01-10,2025-01-17,Resolved,High,7,1,Mobile App,2025,1,January,1,Friday,1,1
+GRV000427,Road is damaged and needs repair,Municipal Services,Karnataka,Bengaluru Urban,2025-07-12,,Pending,Medium,,,Walk-in,2025,7,July,3,Saturday,0,0
+GRV000428,Irregular drinking water supply,Water Supply,Andhra Pradesh,Anantapur,2025-12-01,,Pending,Low,,,Web Portal,2025,12,December,4,Monday,0,0
+GRV000429,Property records are incorrect,Revenue Services,Tamil Nadu,Chennai,2025-10-08,2025-10-31,Resolved,High,23,1,Mobile App,2025,10,October,4,Wednesday,1,1
+GRV000430,Bus stop requires maintenance,Transport,Andhra Pradesh,Chittoor,2025-05-19,2025-06-15,Resolved,High,27,1,Email,2025,5,May,2,Monday,1,1
+GRV000431,Incorrect electricity bill received,Electricity,Andhra Pradesh,Anantapur,2025-09-12,2025-10-09,Resolved,Low,27,5,Helpline,2025,9,September,3,Friday,1,0
+GRV000432,Doctors unavailable at health centre,Healthcare,Tamil Nadu,Madurai,2025-03-24,2025-04-16,Resolved,Medium,23,4,Mobile App,2025,3,March,1,Monday,1,0
+GRV000433,Teachers unavailable at government school,Education,Andhra Pradesh,Anantapur,2025-12-10,2025-12-26,Resolved,Low,16,2,Walk-in,2025,12,December,4,Wednesday,1,0
+GRV000434,Delay in new electricity connection,Electricity,Andhra Pradesh,Anantapur,2025-05-12,2025-05-21,Resolved,Medium,9,4,Helpline,2025,5,May,2,Monday,1,0
+GRV000435,Drinking water is not available in our area,Water Supply,Telangana,Hyderabad,2025-05-29,2025-06-22,Resolved,Medium,24,1,Email,2025,5,May,2,Thursday,1,0
+GRV000436,Frequent power cuts in our area,Electricity,Andhra Pradesh,Kurnool,2025-12-06,2025-12-26,Resolved,Medium,20,3,Email,2025,12,December,4,Saturday,1,0
+GRV000437,Incorrect electricity bill received,Electricity,Karnataka,Mysuru,2025-02-28,2025-03-27,Resolved,Critical,27,4,Helpline,2025,2,February,1,Friday,1,1
+GRV000438,Waste is dumped in residential area,Sanitation,Telangana,Hyderabad,2025-03-09,2025-03-13,Resolved,Low,4,4,Mobile App,2025,3,March,1,Sunday,1,0
+GRV000439,Street cleaning is not performed,Sanitation,Tamil Nadu,Coimbatore,2025-11-09,2025-12-07,Resolved,Medium,28,2,Web Portal,2025,11,November,4,Sunday,1,0
+GRV000440,Waste is dumped in residential area,Sanitation,Andhra Pradesh,Visakhapatnam,2025-08-14,2025-08-15,Resolved,Medium,1,5,Helpline,2025,8,August,3,Thursday,1,0
+GRV000441,Doctors unavailable at health centre,Healthcare,Maharashtra,Mumbai Suburban,2025-12-19,,Pending,Low,,,Mobile App,2025,12,December,4,Friday,0,0
+GRV000442,Drainage system is blocked,Sanitation,Tamil Nadu,Coimbatore,2025-10-13,,Pending,Medium,,,Web Portal,2025,10,October,4,Monday,0,0
+GRV000443,Drainage infrastructure is damaged,Municipal Services,Tamil Nadu,Salem,2025-03-26,2025-04-06,Resolved,Medium,11,3,Mobile App,2025,3,March,1,Wednesday,1,0
+GRV000444,Irregular drinking water supply,Water Supply,Telangana,Khammam,2025-11-26,2025-12-11,Resolved,High,15,4,Web Portal,2025,11,November,4,Wednesday,1,1
+GRV000445,Garbage is not collected regularly,Sanitation,Tamil Nadu,Salem,2025-06-11,2025-06-15,Resolved,Medium,4,4,Web Portal,2025,6,June,2,Wednesday,1,0
+GRV000446,Delay in issuing income certificate,Revenue Services,Maharashtra,Mumbai Suburban,2025-01-01,,Pending,High,,,Walk-in,2025,1,January,1,Wednesday,0,1
+GRV000447,Incorrect public transport fare charged,Transport,Maharashtra,Nagpur,2025-12-02,2025-12-29,Resolved,Critical,27,1,Helpline,2025,12,December,4,Tuesday,1,1
+GRV000448,Medical equipment is not functioning,Healthcare,Karnataka,Shivamogga,2025-11-14,2025-12-07,Resolved,High,23,4,Helpline,2025,11,November,4,Friday,1,1
+GRV000449,Frequent power cuts in our area,Electricity,Telangana,Hyderabad,2025-06-24,2025-07-12,Resolved,Medium,18,5,Helpline,2025,6,June,2,Tuesday,1,0
+GRV000450,School infrastructure requires repair,Education,Andhra Pradesh,Kurnool,2025-09-10,2025-09-14,Resolved,High,4,3,Email,2025,9,September,3,Wednesday,1,1
+GRV000451,Long waiting time at public hospital,Healthcare,Andhra Pradesh,Visakhapatnam,2025-04-21,2025-04-25,Resolved,High,4,4,Helpline,2025,4,April,2,Monday,1,1
+GRV000452,Irregular drinking water supply,Water Supply,Andhra Pradesh,Visakhapatnam,2025-08-23,2025-09-08,Resolved,Critical,16,1,Mobile App,2025,8,August,3,Saturday,1,1
+GRV000453,Irregular drinking water supply,Water Supply,Tamil Nadu,Tiruchirappalli,2025-09-05,,In Progress,High,,,Mobile App,2025,9,September,3,Friday,0,1
+GRV000454,Potholes are causing traffic problems,Municipal Services,Andhra Pradesh,Visakhapatnam,2025-12-03,2025-12-16,Resolved,High,13,4,Walk-in,2025,12,December,4,Wednesday,1,1
+GRV000455,Doctors unavailable at health centre,Healthcare,Tamil Nadu,Madurai,2025-05-31,2025-06-20,Resolved,Low,20,5,Email,2025,5,May,2,Saturday,1,0
+GRV000456,Incorrect public transport fare charged,Transport,Karnataka,Shivamogga,2025-11-20,2025-12-12,Resolved,Low,22,3,Helpline,2025,11,November,4,Thursday,1,0
+GRV000457,Potholes are causing traffic problems,Municipal Services,Maharashtra,Mumbai Suburban,2025-12-22,2025-12-31,Resolved,High,9,4,Helpline,2025,12,December,4,Monday,1,1
+GRV000458,Revenue application is not processed,Revenue Services,Karnataka,Dharwad,2025-01-07,2025-01-09,Resolved,Low,2,1,Mobile App,2025,1,January,1,Tuesday,1,0
+GRV000459,Doctors unavailable at health centre,Healthcare,Telangana,Karimnagar,2025-12-16,2025-12-20,Resolved,High,4,5,Helpline,2025,12,December,4,Tuesday,1,1
+GRV000460,Contaminated water is being supplied,Water Supply,Tamil Nadu,Chennai,2025-11-12,,Pending,High,,,Mobile App,2025,11,November,4,Wednesday,0,1
+GRV000461,Land records require correction,Revenue Services,Maharashtra,Thane,2025-12-21,2025-12-28,Resolved,High,7,3,Email,2025,12,December,4,Sunday,1,1
+GRV000462,Drinking water is not available in our area,Water Supply,Karnataka,Mysuru,2025-11-14,,Pending,High,,,Email,2025,11,November,4,Friday,0,1
+GRV000463,Doctors unavailable at health centre,Healthcare,Maharashtra,Mumbai Suburban,2025-11-05,2025-11-15,Resolved,High,10,4,Mobile App,2025,11,November,4,Wednesday,1,1
+GRV000464,Road is damaged and needs repair,Municipal Services,Telangana,Warangal,2025-09-21,2025-10-09,Resolved,Low,18,3,Helpline,2025,9,September,3,Sunday,1,0
+GRV000465,Potholes are causing traffic problems,Municipal Services,Maharashtra,Thane,2025-01-03,2025-01-05,Resolved,High,2,2,Mobile App,2025,1,January,1,Friday,1,1
+GRV000466,Classroom facilities are inadequate,Education,Andhra Pradesh,Chittoor,2025-12-05,2025-12-17,Resolved,High,12,1,Walk-in,2025,12,December,4,Friday,1,1
+GRV000467,Classroom facilities are inadequate,Education,Telangana,Warangal,2025-09-24,2025-10-12,Resolved,Medium,18,5,Email,2025,9,September,3,Wednesday,1,0
+GRV000468,Delay in issuing income certificate,Revenue Services,Karnataka,Mysuru,2025-04-20,2025-04-27,Resolved,Medium,7,5,Helpline,2025,4,April,2,Sunday,1,0
+GRV000469,Street cleaning is not performed,Sanitation,Andhra Pradesh,Anantapur,2025-12-09,2025-12-29,Resolved,Low,20,2,Walk-in,2025,12,December,4,Tuesday,1,0
+GRV000470,Contaminated water is being supplied,Water Supply,Tamil Nadu,Chennai,2025-07-17,2025-08-16,Resolved,High,30,5,Web Portal,2025,7,July,3,Thursday,1,1
+GRV000471,Classroom facilities are inadequate,Education,Maharashtra,Nashik,2025-09-07,2025-09-18,Resolved,High,11,5,Mobile App,2025,9,September,3,Sunday,1,1
+GRV000472,Frequent power cuts in our area,Electricity,Telangana,Khammam,2025-10-01,2025-10-29,Resolved,Low,28,4,Mobile App,2025,10,October,4,Wednesday,1,0
+GRV000473,Electricity transformer is damaged,Electricity,Maharashtra,Nashik,2025-11-28,,Pending,Low,,,Mobile App,2025,11,November,4,Friday,0,0
+GRV000474,Low water pressure in residential area,Water Supply,Karnataka,Bengaluru Urban,2025-02-14,2025-03-04,Resolved,Low,18,1,Helpline,2025,2,February,1,Friday,1,0
+GRV000475,Doctors unavailable at health centre,Healthcare,Tamil Nadu,Salem,2025-08-19,2025-09-01,Resolved,Medium,13,1,Web Portal,2025,8,August,3,Tuesday,1,0
+GRV000476,Irregular drinking water supply,Water Supply,Andhra Pradesh,Chittoor,2025-01-24,,Pending,Low,,,Walk-in,2025,1,January,1,Friday,0,0
+GRV000477,Incorrect electricity bill received,Electricity,Karnataka,Shivamogga,2025-02-14,2025-02-27,Resolved,High,13,1,Email,2025,2,February,1,Friday,1,1
+GRV000478,Public toilets are not maintained,Sanitation,Maharashtra,Nagpur,2025-03-11,,Pending,High,,,Walk-in,2025,3,March,1,Tuesday,0,1
+GRV000479,Bus service unavailable in rural area,Transport,Karnataka,Belagavi,2025-01-06,2025-01-08,Resolved,Medium,2,1,Web Portal,2025,1,January,1,Monday,1,0
+GRV000480,Revenue application is not processed,Revenue Services,Maharashtra,Pune,2025-06-06,2025-06-13,Resolved,High,7,4,Helpline,2025,6,June,2,Friday,1,1
+GRV000481,Potholes are causing traffic problems,Municipal Services,Telangana,Warangal,2025-11-12,,Pending,Low,,,Mobile App,2025,11,November,4,Wednesday,0,0
+GRV000482,Irregular drinking water supply,Water Supply,Tamil Nadu,Tiruchirappalli,2025-02-07,2025-02-14,Resolved,Low,7,5,Web Portal,2025,2,February,1,Friday,1,0
+GRV000483,Drainage system is blocked,Sanitation,Karnataka,Mysuru,2025-12-10,2025-12-13,Resolved,Low,3,2,Walk-in,2025,12,December,4,Wednesday,1,0
+GRV000484,Textbooks have not been distributed,Education,Tamil Nadu,Madurai,2025-11-12,2025-12-01,Resolved,Medium,19,5,Mobile App,2025,11,November,4,Wednesday,1,0
+GRV000485,Delay in scholarship payment,Education,Tamil Nadu,Coimbatore,2025-01-03,2025-01-12,Resolved,High,9,3,Email,2025,1,January,1,Friday,1,1
+GRV000486,Illegal construction in residential area,Municipal Services,Tamil Nadu,Salem,2025-08-17,2025-08-21,Resolved,Medium,4,2,Walk-in,2025,8,August,3,Sunday,1,0
+GRV000487,Incorrect electricity bill received,Electricity,Telangana,Khammam,2025-04-11,2025-05-05,Resolved,High,24,1,Web Portal,2025,4,April,2,Friday,1,1
+GRV000488,Irregular drinking water supply,Water Supply,Andhra Pradesh,Chittoor,2025-10-24,2025-11-11,Resolved,Medium,18,3,Web Portal,2025,10,October,4,Friday,1,0
+GRV000489,Public toilets are not maintained,Sanitation,Karnataka,Dharwad,2025-04-25,,Pending,Medium,,,Helpline,2025,4,April,2,Friday,0,0
+GRV000490,Public park requires maintenance,Municipal Services,Maharashtra,Mumbai Suburban,2025-02-16,2025-03-16,Resolved,Medium,28,5,Mobile App,2025,2,February,1,Sunday,1,0
+GRV000491,Drainage infrastructure is damaged,Municipal Services,Telangana,Nizamabad,2025-03-23,2025-04-16,Resolved,High,24,4,Mobile App,2025,3,March,1,Sunday,1,1
+GRV000492,School infrastructure requires repair,Education,Telangana,Nizamabad,2025-04-29,2025-05-21,Resolved,Medium,22,2,Web Portal,2025,4,April,2,Tuesday,1,0
+GRV000493,Textbooks have not been distributed,Education,Tamil Nadu,Salem,2025-01-24,2025-02-16,Resolved,Medium,23,5,Web Portal,2025,1,January,1,Friday,1,0
+GRV000494,Poor condition of public buses,Transport,Maharashtra,Mumbai Suburban,2025-10-19,2025-11-07,Resolved,Medium,19,1,Helpline,2025,10,October,4,Sunday,1,0
+GRV000495,Bus stop requires maintenance,Transport,Telangana,Khammam,2025-07-27,2025-08-22,Resolved,High,26,4,Email,2025,7,July,3,Sunday,1,1
+GRV000496,Irregular drinking water supply,Water Supply,Telangana,Nizamabad,2025-03-26,2025-04-02,Resolved,Medium,7,2,Helpline,2025,3,March,1,Wednesday,1,0
+GRV000497,Potholes are causing traffic problems,Municipal Services,Karnataka,Shivamogga,2025-03-02,2025-03-26,Resolved,Medium,24,1,Helpline,2025,3,March,1,Sunday,1,0
+GRV000498,Waste is dumped in residential area,Sanitation,Tamil Nadu,Coimbatore,2025-10-30,2025-11-07,Resolved,High,8,1,Web Portal,2025,10,October,4,Thursday,1,1
+GRV000499,Drainage infrastructure is damaged,Municipal Services,Maharashtra,Nagpur,2025-03-10,2025-03-15,Resolved,Low,5,1,Walk-in,2025,3,March,1,Monday,1,0
+GRV000500,Illegal construction in residential area,Municipal Services,Telangana,Khammam,2025-07-27,2025-08-25,Resolved,Medium,29,3,Web Portal,2025,7,July,3,Sunday,1,0
+GRV000501,Electricity transformer is damaged,Electricity,Tamil Nadu,Tiruchirappalli,2025-08-30,,Pending,Low,,,Email,2025,8,August,3,Saturday,0,0
+GRV000502,Drainage infrastructure is damaged,Municipal Services,Telangana,Khammam,2025-12-04,2025-12-19,Resolved,Low,15,5,Helpline,2025,12,December,4,Thursday,1,0
+GRV000503,Electricity transformer is damaged,Electricity,Tamil Nadu,Salem,2025-03-09,2025-03-31,Resolved,Low,22,4,Walk-in,2025,3,March,1,Sunday,1,0
+GRV000504,Drainage infrastructure is damaged,Municipal Services,Andhra Pradesh,Kurnool,2025-09-01,,In Progress,Medium,,,Walk-in,2025,9,September,3,Monday,0,0
+GRV000505,Frequent power cuts in our area,Electricity,Tamil Nadu,Coimbatore,2025-11-05,2025-11-22,Resolved,Low,17,4,Email,2025,11,November,4,Wednesday,1,0
+GRV000506,School infrastructure requires repair,Education,Maharashtra,Nashik,2025-04-28,,In Progress,Medium,,,Email,2025,4,April,2,Monday,0,0
+GRV000507,Classroom facilities are inadequate,Education,Maharashtra,Pune,2025-08-06,2025-09-05,Resolved,Medium,30,1,Mobile App,2025,8,August,3,Wednesday,1,0
+GRV000508,Incorrect public transport fare charged,Transport,Maharashtra,Nashik,2025-05-12,2025-05-31,Resolved,High,19,5,Web Portal,2025,5,May,2,Monday,1,1
+GRV000509,Delay in new electricity connection,Electricity,Andhra Pradesh,Visakhapatnam,2025-12-02,2025-12-14,Resolved,High,12,1,Email,2025,12,December,4,Tuesday,1,1
+GRV000510,Public park requires maintenance,Municipal Services,Maharashtra,Thane,2025-05-14,,Pending,Medium,,,Helpline,2025,5,May,2,Wednesday,0,0
+GRV000511,Bus stop requires maintenance,Transport,Telangana,Nizamabad,2025-10-10,,Pending,Medium,,,Helpline,2025,10,October,4,Friday,0,0
+GRV000512,Drainage system is blocked,Sanitation,Karnataka,Shivamogga,2025-06-26,,Pending,Medium,,,Mobile App,2025,6,June,2,Thursday,0,0
+GRV000513,Electricity transformer is damaged,Electricity,Tamil Nadu,Coimbatore,2025-02-21,2025-03-19,Resolved,Medium,26,5,Helpline,2025,2,February,1,Friday,1,0
+GRV000514,Water pipeline is leaking,Water Supply,Tamil Nadu,Chennai,2025-02-16,,Pending,Medium,,,Walk-in,2025,2,February,1,Sunday,0,0
+GRV000515,Delay in issuing income certificate,Revenue Services,Andhra Pradesh,Guntur,2025-04-24,2025-05-24,Resolved,Medium,30,4,Email,2025,4,April,2,Thursday,1,0
+GRV000516,Incorrect public transport fare charged,Transport,Andhra Pradesh,Kurnool,2025-11-24,2025-12-04,Resolved,Low,10,2,Walk-in,2025,11,November,4,Monday,1,0
+GRV000517,Irregular drinking water supply,Water Supply,Maharashtra,Mumbai Suburban,2025-12-24,2025-12-27,Resolved,Low,3,2,Web Portal,2025,12,December,4,Wednesday,1,0
+GRV000518,Water pipeline is leaking,Water Supply,Andhra Pradesh,Guntur,2025-07-24,2025-07-31,Resolved,Medium,7,5,Walk-in,2025,7,July,3,Thursday,1,0
+GRV000519,Drinking water is not available in our area,Water Supply,Andhra Pradesh,Chittoor,2025-05-26,,Pending,Medium,,,Walk-in,2025,5,May,2,Monday,0,0
+GRV000520,Delay in scholarship payment,Education,Karnataka,Mysuru,2025-11-07,,In Progress,Medium,,,Email,2025,11,November,4,Friday,0,0
+GRV000521,Contaminated water is being supplied,Water Supply,Telangana,Nizamabad,2025-09-17,2025-09-28,Resolved,Low,11,1,Helpline,2025,9,September,3,Wednesday,1,0
+GRV000522,Incorrect public transport fare charged,Transport,Maharashtra,Thane,2025-12-22,2025-12-26,Resolved,Medium,4,3,Email,2025,12,December,4,Monday,1,0
+GRV000523,Waste is dumped in residential area,Sanitation,Maharashtra,Pune,2025-09-04,2025-09-26,Resolved,Low,22,2,Mobile App,2025,9,September,3,Thursday,1,0
+GRV000524,Textbooks have not been distributed,Education,Karnataka,Shivamogga,2025-10-02,2025-10-12,Resolved,High,10,1,Mobile App,2025,10,October,4,Thursday,1,1
+GRV000525,Delay in issuing caste certificate,Revenue Services,Andhra Pradesh,Chittoor,2025-04-02,2025-04-11,Resolved,Medium,9,2,Walk-in,2025,4,April,2,Wednesday,1,0
+GRV000526,Medical equipment is not functioning,Healthcare,Telangana,Warangal,2025-05-04,,Pending,Low,,,Mobile App,2025,5,May,2,Sunday,0,0
+GRV000527,Poor facilities at government hospital,Healthcare,Karnataka,Mysuru,2025-02-24,2025-03-16,Resolved,Low,20,1,Email,2025,2,February,1,Monday,1,0
+GRV000528,Low water pressure in residential area,Water Supply,Karnataka,Shivamogga,2025-06-11,2025-07-09,Resolved,Critical,28,3,Walk-in,2025,6,June,2,Wednesday,1,1
+GRV000529,Public toilets are not maintained,Sanitation,Maharashtra,Thane,2025-07-23,2025-08-09,Resolved,Medium,17,4,Web Portal,2025,7,July,3,Wednesday,1,0
+GRV000530,Street cleaning is not performed,Sanitation,Andhra Pradesh,Chittoor,2025-06-27,2025-07-12,Resolved,Medium,15,1,Mobile App,2025,6,June,2,Friday,1,0
+GRV000531,Drainage system is blocked,Sanitation,Andhra Pradesh,Anantapur,2025-12-12,2025-12-24,Resolved,Medium,12,5,Helpline,2025,12,December,4,Friday,1,0
+GRV000532,Bus service unavailable in rural area,Transport,Maharashtra,Thane,2025-05-02,2025-05-14,Resolved,Critical,12,2,Helpline,2025,5,May,2,Friday,1,1
+GRV000533,Waste is dumped in residential area,Sanitation,Telangana,Nizamabad,2025-12-25,,Pending,Medium,,,Email,2025,12,December,4,Thursday,0,0
+GRV000534,Bus stop requires maintenance,Transport,Telangana,Khammam,2025-03-09,,In Progress,Medium,,,Web Portal,2025,3,March,1,Sunday,0,0
+GRV000535,Bus service unavailable in rural area,Transport,Maharashtra,Nashik,2025-07-15,2025-07-31,Resolved,High,16,1,Mobile App,2025,7,July,3,Tuesday,1,1
+GRV000536,Public park requires maintenance,Municipal Services,Tamil Nadu,Coimbatore,2025-11-19,2025-11-29,Resolved,High,10,3,Email,2025,11,November,4,Wednesday,1,1
+GRV000537,Low water pressure in residential area,Water Supply,Andhra Pradesh,Kurnool,2025-01-31,2025-02-15,Resolved,Medium,15,3,Web Portal,2025,1,January,1,Friday,1,0
+GRV000538,Poor condition of public buses,Transport,Karnataka,Shivamogga,2025-10-13,,In Progress,Medium,,,Web Portal,2025,10,October,4,Monday,0,0
+GRV000539,Delay in issuing income certificate,Revenue Services,Karnataka,Shivamogga,2025-04-12,2025-04-18,Resolved,Medium,6,3,Walk-in,2025,4,April,2,Saturday,1,0
+GRV000540,Delay in scholarship payment,Education,Maharashtra,Nashik,2025-08-17,,Pending,Medium,,,Helpline,2025,8,August,3,Sunday,0,0
+GRV000541,Public toilets are not maintained,Sanitation,Telangana,Karimnagar,2025-08-04,2025-08-07,Resolved,Medium,3,2,Web Portal,2025,8,August,3,Monday,1,0
+GRV000542,Teachers unavailable at government school,Education,Karnataka,Belagavi,2025-12-01,2025-12-10,Resolved,Medium,9,4,Email,2025,12,December,4,Monday,1,0
+GRV000543,Classroom facilities are inadequate,Education,Maharashtra,Nashik,2025-07-31,2025-08-24,Resolved,High,24,2,Mobile App,2025,7,July,3,Thursday,1,1
+GRV000544,Public buses are frequently delayed,Transport,Telangana,Warangal,2025-07-23,2025-08-10,Resolved,Low,18,1,Email,2025,7,July,3,Wednesday,1,0
+GRV000545,Low water pressure in residential area,Water Supply,Maharashtra,Pune,2025-02-23,2025-03-05,Resolved,Low,10,2,Email,2025,2,February,1,Sunday,1,0
+GRV000546,Doctors unavailable at health centre,Healthcare,Tamil Nadu,Coimbatore,2025-03-09,2025-03-31,Resolved,Low,22,3,Web Portal,2025,3,March,1,Sunday,1,0
+GRV000547,Textbooks have not been distributed,Education,Tamil Nadu,Tiruchirappalli,2025-05-20,2025-05-26,Resolved,Low,6,5,Walk-in,2025,5,May,2,Tuesday,1,0
+GRV000548,Street cleaning is not performed,Sanitation,Tamil Nadu,Tiruchirappalli,2025-11-24,2025-12-10,Resolved,Medium,16,5,Helpline,2025,11,November,4,Monday,1,0
+GRV000549,Medicines unavailable at government hospital,Healthcare,Tamil Nadu,Madurai,2025-07-07,2025-07-08,Resolved,Low,1,5,Web Portal,2025,7,July,3,Monday,1,0
+GRV000550,Illegal construction in residential area,Municipal Services,Karnataka,Dharwad,2025-10-01,2025-10-11,Resolved,High,10,1,Email,2025,10,October,4,Wednesday,1,1
+GRV000551,Delay in issuing caste certificate,Revenue Services,Maharashtra,Nagpur,2025-01-04,2025-01-18,Resolved,Low,14,4,Walk-in,2025,1,January,1,Saturday,1,0
+GRV000552,Long waiting time at public hospital,Healthcare,Tamil Nadu,Salem,2025-04-23,2025-05-10,Resolved,Medium,17,5,Mobile App,2025,4,April,2,Wednesday,1,0
+GRV000553,Poor condition of public buses,Transport,Maharashtra,Thane,2025-07-31,2025-08-10,Resolved,Low,10,1,Mobile App,2025,7,July,3,Thursday,1,0
+GRV000554,Street cleaning is not performed,Sanitation,Tamil Nadu,Madurai,2025-12-25,2025-12-27,Resolved,Low,2,1,Web Portal,2025,12,December,4,Thursday,1,0
+GRV000555,Water pipeline is leaking,Water Supply,Andhra Pradesh,Guntur,2025-05-18,2025-05-26,Resolved,Medium,8,1,Web Portal,2025,5,May,2,Sunday,1,0
+GRV000556,Road is damaged and needs repair,Municipal Services,Tamil Nadu,Coimbatore,2025-06-25,2025-07-07,Resolved,High,12,4,Email,2025,6,June,2,Wednesday,1,1
+GRV000557,Contaminated water is being supplied,Water Supply,Andhra Pradesh,Kurnool,2025-01-29,2025-02-14,Resolved,Medium,16,2,Walk-in,2025,1,January,1,Wednesday,1,0
+GRV000558,Doctors unavailable at health centre,Healthcare,Tamil Nadu,Chennai,2025-03-04,,In Progress,High,,,Email,2025,3,March,1,Tuesday,0,1
+GRV000559,Public toilets are not maintained,Sanitation,Andhra Pradesh,Kurnool,2025-08-24,,Pending,Low,,,Mobile App,2025,8,August,3,Sunday,0,0
+GRV000560,Waste is dumped in residential area,Sanitation,Karnataka,Belagavi,2025-03-23,2025-04-09,Resolved,Low,17,1,Walk-in,2025,3,March,1,Sunday,1,0
+GRV000561,Bus stop requires maintenance,Transport,Karnataka,Mysuru,2025-07-04,,Pending,High,,,Mobile App,2025,7,July,3,Friday,0,1
+GRV000562,Electricity transformer is damaged,Electricity,Tamil Nadu,Madurai,2025-01-08,2025-01-21,Resolved,Medium,13,2,Web Portal,2025,1,January,1,Wednesday,1,0
+GRV000563,Drinking water is not available in our area,Water Supply,Maharashtra,Nashik,2025-12-19,2025-12-23,Resolved,Medium,4,2,Web Portal,2025,12,December,4,Friday,1,0
+GRV000564,Garbage is not collected regularly,Sanitation,Maharashtra,Thane,2025-11-17,2025-12-10,Resolved,Medium,23,5,Mobile App,2025,11,November,4,Monday,1,0
+GRV000565,Electricity transformer is damaged,Electricity,Tamil Nadu,Coimbatore,2025-06-12,,In Progress,High,,,Helpline,2025,6,June,2,Thursday,0,1
+GRV000566,Public toilets are not maintained,Sanitation,Andhra Pradesh,Visakhapatnam,2025-07-03,,Pending,Medium,,,Web Portal,2025,7,July,3,Thursday,0,0
+GRV000567,Waste is dumped in residential area,Sanitation,Maharashtra,Thane,2025-10-05,2025-10-23,Resolved,Low,18,3,Mobile App,2025,10,October,4,Sunday,1,0
+GRV000568,Textbooks have not been distributed,Education,Karnataka,Shivamogga,2025-10-11,2025-10-21,Resolved,Medium,10,3,Email,2025,10,October,4,Saturday,1,0
+GRV000569,Textbooks have not been distributed,Education,Andhra Pradesh,Chittoor,2025-07-14,,Pending,High,,,Walk-in,2025,7,July,3,Monday,0,1
+GRV000570,Classroom facilities are inadequate,Education,Telangana,Karimnagar,2025-02-02,2025-02-09,Resolved,Medium,7,5,Email,2025,2,February,1,Sunday,1,0
+GRV000571,Street cleaning is not performed,Sanitation,Telangana,Khammam,2025-05-25,2025-05-29,Resolved,Medium,4,5,Web Portal,2025,5,May,2,Sunday,1,0
+GRV000572,Frequent power cuts in our area,Electricity,Telangana,Warangal,2025-01-17,2025-01-19,Resolved,Medium,2,5,Web Portal,2025,1,January,1,Friday,1,0
+GRV000573,Property records are incorrect,Revenue Services,Maharashtra,Mumbai Suburban,2025-12-26,2025-12-31,Resolved,Low,5,1,Mobile App,2025,12,December,4,Friday,1,0
+GRV000574,Water pipeline is leaking,Water Supply,Tamil Nadu,Chennai,2025-08-28,,Pending,Low,,,Walk-in,2025,8,August,3,Thursday,0,0
+GRV000575,Delay in issuing caste certificate,Revenue Services,Andhra Pradesh,Chittoor,2025-05-17,2025-05-20,Resolved,High,3,2,Helpline,2025,5,May,2,Saturday,1,1
+GRV000576,Frequent power cuts in our area,Electricity,Telangana,Khammam,2025-07-17,2025-08-05,Resolved,Medium,19,2,Mobile App,2025,7,July,3,Thursday,1,0
+GRV000577,Delay in issuing income certificate,Revenue Services,Maharashtra,Thane,2025-12-12,2025-12-18,Resolved,Medium,6,2,Web Portal,2025,12,December,4,Friday,1,0
+GRV000578,Revenue application is not processed,Revenue Services,Karnataka,Mysuru,2025-10-01,,In Progress,Medium,,,Helpline,2025,10,October,4,Wednesday,0,0
+GRV000579,Classroom facilities are inadequate,Education,Karnataka,Belagavi,2025-07-31,,Pending,Medium,,,Helpline,2025,7,July,3,Thursday,0,0
+GRV000580,Poor facilities at government hospital,Healthcare,Maharashtra,Nagpur,2025-07-12,,Pending,High,,,Helpline,2025,7,July,3,Saturday,0,1
+GRV000581,Textbooks have not been distributed,Education,Tamil Nadu,Salem,2025-01-01,,Pending,Critical,,,Walk-in,2025,1,January,1,Wednesday,0,1
+GRV000582,Irregular drinking water supply,Water Supply,Telangana,Karimnagar,2025-01-04,2025-01-05,Resolved,Low,1,3,Helpline,2025,1,January,1,Saturday,1,0
+GRV000583,Road is damaged and needs repair,Municipal Services,Andhra Pradesh,Visakhapatnam,2025-07-02,2025-07-10,Resolved,Medium,8,2,Walk-in,2025,7,July,3,Wednesday,1,0
+GRV000584,Poor condition of public buses,Transport,Andhra Pradesh,Chittoor,2025-07-24,2025-08-17,Resolved,Low,24,3,Web Portal,2025,7,July,3,Thursday,1,0
+GRV000585,Public toilets are not maintained,Sanitation,Tamil Nadu,Tiruchirappalli,2025-02-18,2025-03-03,Resolved,Medium,13,1,Walk-in,2025,2,February,1,Tuesday,1,0
+GRV000586,Contaminated water is being supplied,Water Supply,Karnataka,Dharwad,2025-08-02,,In Progress,Low,,,Mobile App,2025,8,August,3,Saturday,0,0
+GRV000587,Low water pressure in residential area,Water Supply,Andhra Pradesh,Guntur,2025-09-26,2025-10-07,Resolved,Medium,11,5,Mobile App,2025,9,September,3,Friday,1,0
+GRV000588,Long waiting time at public hospital,Healthcare,Andhra Pradesh,Visakhapatnam,2025-08-17,,Pending,Medium,,,Web Portal,2025,8,August,3,Sunday,0,0
+GRV000589,Medical equipment is not functioning,Healthcare,Karnataka,Dharwad,2025-03-17,2025-04-10,Resolved,Low,24,1,Walk-in,2025,3,March,1,Monday,1,0
+GRV000590,Delay in issuing caste certificate,Revenue Services,Andhra Pradesh,Visakhapatnam,2025-09-14,2025-09-30,Resolved,Medium,16,5,Mobile App,2025,9,September,3,Sunday,1,0
+GRV000591,Medical equipment is not functioning,Healthcare,Tamil Nadu,Tiruchirappalli,2025-04-11,2025-04-19,Resolved,Critical,8,2,Walk-in,2025,4,April,2,Friday,1,1
+GRV000592,Incorrect electricity bill received,Electricity,Tamil Nadu,Madurai,2025-12-17,,In Progress,Low,,,Email,2025,12,December,4,Wednesday,0,0
+GRV000593,Delay in issuing caste certificate,Revenue Services,Karnataka,Mysuru,2025-06-14,2025-06-20,Resolved,Medium,6,3,Helpline,2025,6,June,2,Saturday,1,0
+GRV000594,Street cleaning is not performed,Sanitation,Telangana,Nizamabad,2025-01-23,,In Progress,Low,,,Helpline,2025,1,January,1,Thursday,0,0
+GRV000595,Road is damaged and needs repair,Municipal Services,Andhra Pradesh,Anantapur,2025-05-05,,In Progress,High,,,Helpline,2025,5,May,2,Monday,0,1
+GRV000596,Contaminated water is being supplied,Water Supply,Andhra Pradesh,Guntur,2025-08-19,2025-08-26,Resolved,Medium,7,2,Walk-in,2025,8,August,3,Tuesday,1,0
+GRV000597,Incorrect public transport fare charged,Transport,Tamil Nadu,Tiruchirappalli,2025-03-14,2025-04-02,Resolved,Medium,19,5,Email,2025,3,March,1,Friday,1,0
+GRV000598,Contaminated water is being supplied,Water Supply,Telangana,Hyderabad,2025-05-26,2025-05-28,Resolved,Medium,2,4,Helpline,2025,5,May,2,Monday,1,0
+GRV000599,Drinking water is not available in our area,Water Supply,Tamil Nadu,Madurai,2025-12-06,,Pending,Medium,,,Web Portal,2025,12,December,4,Saturday,0,0
+GRV000600,Contaminated water is being supplied,Water Supply,Tamil Nadu,Coimbatore,2025-07-14,2025-07-30,Resolved,High,16,5,Helpline,2025,7,July,3,Monday,1,1
+GRV000601,Electricity transformer is damaged,Electricity,Telangana,Khammam,2025-08-23,2025-08-31,Resolved,High,8,5,Web Portal,2025,8,August,3,Saturday,1,1
+GRV000602,Poor condition of public buses,Transport,Tamil Nadu,Salem,2025-03-22,2025-04-12,Resolved,Medium,21,3,Helpline,2025,3,March,1,Saturday,1,0
+GRV000603,Poor facilities at government hospital,Healthcare,Karnataka,Bengaluru Urban,2025-11-17,2025-12-05,Resolved,Medium,18,3,Web Portal,2025,11,November,4,Monday,1,0
+GRV000604,Long waiting time at public hospital,Healthcare,Karnataka,Dharwad,2025-12-03,2025-12-25,Resolved,High,22,5,Walk-in,2025,12,December,4,Wednesday,1,1
+GRV000605,Medical equipment is not functioning,Healthcare,Telangana,Khammam,2025-03-20,2025-03-31,Resolved,Medium,11,4,Walk-in,2025,3,March,1,Thursday,1,0
+GRV000606,Potholes are causing traffic problems,Municipal Services,Telangana,Khammam,2025-10-05,2025-10-15,Resolved,Low,10,5,Mobile App,2025,10,October,4,Sunday,1,0
+GRV000607,Public park requires maintenance,Municipal Services,Telangana,Khammam,2025-03-22,2025-03-28,Resolved,Medium,6,3,Web Portal,2025,3,March,1,Saturday,1,0
+GRV000608,Road is damaged and needs repair,Municipal Services,Karnataka,Dharwad,2025-07-30,2025-08-04,Resolved,High,5,2,Helpline,2025,7,July,3,Wednesday,1,1
+GRV000609,Electricity transformer is damaged,Electricity,Telangana,Hyderabad,2025-11-10,2025-11-18,Resolved,Medium,8,5,Walk-in,2025,11,November,4,Monday,1,0
+GRV000610,Long waiting time at public hospital,Healthcare,Andhra Pradesh,Guntur,2025-02-10,2025-03-10,Resolved,Medium,28,5,Walk-in,2025,2,February,1,Monday,1,0
+GRV000611,Drainage system is blocked,Sanitation,Telangana,Nizamabad,2025-09-09,2025-09-11,Resolved,Low,2,4,Mobile App,2025,9,September,3,Tuesday,1,0
+GRV000612,Contaminated water is being supplied,Water Supply,Tamil Nadu,Coimbatore,2025-12-10,,In Progress,High,,,Web Portal,2025,12,December,4,Wednesday,0,1
+GRV000613,Public park requires maintenance,Municipal Services,Maharashtra,Nashik,2025-12-19,2025-12-26,Resolved,Medium,7,4,Mobile App,2025,12,December,4,Friday,1,0
+GRV000614,Irregular drinking water supply,Water Supply,Tamil Nadu,Madurai,2025-07-21,2025-08-08,Resolved,High,18,5,Walk-in,2025,7,July,3,Monday,1,1
+GRV000615,Irregular drinking water supply,Water Supply,Andhra Pradesh,Visakhapatnam,2025-08-22,,Pending,Low,,,Mobile App,2025,8,August,3,Friday,0,0
+GRV000616,Delay in issuing income certificate,Revenue Services,Maharashtra,Nashik,2025-09-22,,Pending,Critical,,,Mobile App,2025,9,September,3,Monday,0,1
+GRV000617,Bus stop requires maintenance,Transport,Tamil Nadu,Madurai,2025-05-27,2025-06-26,Resolved,Medium,30,1,Walk-in,2025,5,May,2,Tuesday,1,0
+GRV000618,Public park requires maintenance,Municipal Services,Tamil Nadu,Chennai,2025-09-14,2025-09-19,Resolved,High,5,4,Walk-in,2025,9,September,3,Sunday,1,1
+GRV000619,Delay in issuing caste certificate,Revenue Services,Tamil Nadu,Chennai,2025-04-02,2025-05-01,Resolved,High,29,4,Mobile App,2025,4,April,2,Wednesday,1,1
+GRV000620,Incorrect electricity bill received,Electricity,Karnataka,Mysuru,2025-03-05,2025-03-08,Resolved,High,3,5,Helpline,2025,3,March,1,Wednesday,1,1
+GRV000621,Revenue application is not processed,Revenue Services,Maharashtra,Nagpur,2025-07-13,2025-08-12,Resolved,Low,30,3,Mobile App,2025,7,July,3,Sunday,1,0
+GRV000622,Potholes are causing traffic problems,Municipal Services,Telangana,Warangal,2025-12-31,,Pending,Medium,,,Email,2025,12,December,4,Wednesday,0,0
+GRV000623,Bus service unavailable in rural area,Transport,Andhra Pradesh,Kurnool,2025-04-14,2025-04-29,Resolved,High,15,4,Web Portal,2025,4,April,2,Monday,1,1
+GRV000624,Street cleaning is not performed,Sanitation,Andhra Pradesh,Chittoor,2025-09-10,2025-09-25,Resolved,Medium,15,4,Email,2025,9,September,3,Wednesday,1,0
+GRV000625,Garbage is not collected regularly,Sanitation,Maharashtra,Mumbai Suburban,2025-01-04,2025-01-25,Resolved,Medium,21,5,Walk-in,2025,1,January,1,Saturday,1,0
+GRV000626,Medicines unavailable at government hospital,Healthcare,Telangana,Warangal,2025-01-29,2025-02-20,Resolved,Low,22,5,Web Portal,2025,1,January,1,Wednesday,1,0
+GRV000627,Poor condition of public buses,Transport,Andhra Pradesh,Anantapur,2025-02-25,2025-03-17,Resolved,Low,20,5,Helpline,2025,2,February,1,Tuesday,1,0
+GRV000628,Public park requires maintenance,Municipal Services,Maharashtra,Thane,2025-01-19,2025-02-17,Resolved,Medium,29,4,Helpline,2025,1,January,1,Sunday,1,0
+GRV000629,Street lights are not working,Electricity,Maharashtra,Pune,2025-05-30,2025-06-10,Resolved,Low,11,5,Helpline,2025,5,May,2,Friday,1,0
+GRV000630,Revenue application is not processed,Revenue Services,Telangana,Warangal,2025-11-10,2025-11-13,Resolved,Medium,3,4,Walk-in,2025,11,November,4,Monday,1,0
+GRV000631,Bus stop requires maintenance,Transport,Maharashtra,Thane,2025-05-13,2025-06-12,Resolved,Critical,30,2,Helpline,2025,5,May,2,Tuesday,1,1
+GRV000632,Street cleaning is not performed,Sanitation,Tamil Nadu,Salem,2025-04-03,,Pending,Low,,,Helpline,2025,4,April,2,Thursday,0,0
+GRV000633,Medicines unavailable at government hospital,Healthcare,Andhra Pradesh,Anantapur,2025-08-27,2025-09-22,Resolved,Low,26,5,Mobile App,2025,8,August,3,Wednesday,1,0
+GRV000634,Property records are incorrect,Revenue Services,Andhra Pradesh,Guntur,2025-06-29,2025-07-20,Resolved,Medium,21,2,Web Portal,2025,6,June,2,Sunday,1,0
+GRV000635,Poor condition of public buses,Transport,Andhra Pradesh,Guntur,2025-06-03,2025-06-07,Resolved,Medium,4,3,Web Portal,2025,6,June,2,Tuesday,1,0
+GRV000636,Textbooks have not been distributed,Education,Maharashtra,Mumbai Suburban,2025-01-15,,Pending,Low,,,Helpline,2025,1,January,1,Wednesday,0,0
+GRV000637,Waste is dumped in residential area,Sanitation,Andhra Pradesh,Kurnool,2025-09-04,2025-10-03,Resolved,Medium,29,3,Walk-in,2025,9,September,3,Thursday,1,0
+GRV000638,Waste is dumped in residential area,Sanitation,Andhra Pradesh,Chittoor,2025-06-03,2025-06-21,Resolved,Medium,18,1,Walk-in,2025,6,June,2,Tuesday,1,0
+GRV000639,Poor facilities at government hospital,Healthcare,Karnataka,Belagavi,2025-02-03,,In Progress,Medium,,,Web Portal,2025,2,February,1,Monday,0,0
+GRV000640,Textbooks have not been distributed,Education,Maharashtra,Nagpur,2025-10-20,2025-11-17,Resolved,Low,28,3,Web Portal,2025,10,October,4,Monday,1,0
+GRV000641,School infrastructure requires repair,Education,Karnataka,Dharwad,2025-02-14,2025-03-13,Resolved,Low,27,3,Email,2025,2,February,1,Friday,1,0
+GRV000642,Poor facilities at government hospital,Healthcare,Karnataka,Mysuru,2025-02-27,2025-03-29,Resolved,Low,30,1,Mobile App,2025,2,February,1,Thursday,1,0
+GRV000643,Street cleaning is not performed,Sanitation,Andhra Pradesh,Visakhapatnam,2025-09-14,2025-10-08,Resolved,Medium,24,5,Email,2025,9,September,3,Sunday,1,0
+GRV000644,Poor condition of public buses,Transport,Telangana,Hyderabad,2025-09-22,2025-10-07,Resolved,Low,15,4,Web Portal,2025,9,September,3,Monday,1,0
+GRV000645,Frequent power cuts in our area,Electricity,Karnataka,Bengaluru Urban,2025-12-18,,Pending,High,,,Helpline,2025,12,December,4,Thursday,0,1
+GRV000646,Garbage is not collected regularly,Sanitation,Andhra Pradesh,Chittoor,2025-12-04,,Pending,Low,,,Helpline,2025,12,December,4,Thursday,0,0
+GRV000647,Doctors unavailable at health centre,Healthcare,Telangana,Warangal,2025-05-27,2025-06-18,Resolved,Medium,22,1,Email,2025,5,May,2,Tuesday,1,0
+GRV000648,Bus service unavailable in rural area,Transport,Telangana,Karimnagar,2025-02-28,2025-03-04,Resolved,Medium,4,2,Walk-in,2025,2,February,1,Friday,1,0
+GRV000649,Classroom facilities are inadequate,Education,Karnataka,Belagavi,2025-03-14,,In Progress,High,,,Walk-in,2025,3,March,1,Friday,0,1
+GRV000650,Long waiting time at public hospital,Healthcare,Andhra Pradesh,Guntur,2025-11-10,,Pending,Medium,,,Web Portal,2025,11,November,4,Monday,0,0
+GRV000651,Road is damaged and needs repair,Municipal Services,Tamil Nadu,Chennai,2025-02-24,2025-03-02,Resolved,Low,6,5,Email,2025,2,February,1,Monday,1,0
+GRV000652,Street cleaning is not performed,Sanitation,Karnataka,Belagavi,2025-06-20,,Pending,High,,,Walk-in,2025,6,June,2,Friday,0,1
+GRV000653,Street lights are not working,Electricity,Maharashtra,Nagpur,2025-02-17,,Pending,High,,,Email,2025,2,February,1,Monday,0,1
+GRV000654,Street lights are not working,Electricity,Karnataka,Dharwad,2025-08-29,2025-09-07,Resolved,Low,9,3,Walk-in,2025,8,August,3,Friday,1,0
+GRV000655,Land records require correction,Revenue Services,Karnataka,Belagavi,2025-08-21,2025-09-02,Resolved,Low,12,4,Web Portal,2025,8,August,3,Thursday,1,0
+GRV000656,Public toilets are not maintained,Sanitation,Karnataka,Belagavi,2025-11-06,2025-12-03,Resolved,Medium,27,1,Email,2025,11,November,4,Thursday,1,0
+GRV000657,Classroom facilities are inadequate,Education,Andhra Pradesh,Guntur,2025-09-30,2025-10-20,Resolved,Medium,20,2,Mobile App,2025,9,September,3,Tuesday,1,0
+GRV000658,Public park requires maintenance,Municipal Services,Tamil Nadu,Chennai,2025-06-24,2025-07-20,Resolved,Medium,26,4,Email,2025,6,June,2,Tuesday,1,0
+GRV000659,Classroom facilities are inadequate,Education,Telangana,Warangal,2025-12-06,2025-12-22,Resolved,High,16,1,Walk-in,2025,12,December,4,Saturday,1,1
+GRV000660,Drainage system is blocked,Sanitation,Maharashtra,Pune,2025-08-16,2025-09-05,Resolved,Critical,20,1,Web Portal,2025,8,August,3,Saturday,1,1
+GRV000661,Delay in issuing caste certificate,Revenue Services,Tamil Nadu,Chennai,2025-02-16,2025-03-17,Resolved,Low,29,1,Walk-in,2025,2,February,1,Sunday,1,0
+GRV000662,Potholes are causing traffic problems,Municipal Services,Tamil Nadu,Tiruchirappalli,2025-05-30,2025-06-06,Resolved,Medium,7,3,Mobile App,2025,5,May,2,Friday,1,0
+GRV000663,Incorrect public transport fare charged,Transport,Karnataka,Dharwad,2025-06-26,,In Progress,Medium,,,Walk-in,2025,6,June,2,Thursday,0,0
+GRV000664,Land records require correction,Revenue Services,Karnataka,Bengaluru Urban,2025-07-09,,In Progress,Critical,,,Web Portal,2025,7,July,3,Wednesday,0,1
+GRV000665,School infrastructure requires repair,Education,Karnataka,Bengaluru Urban,2025-05-01,2025-05-24,Resolved,Medium,23,4,Helpline,2025,5,May,2,Thursday,1,0
+GRV000666,Property records are incorrect,Revenue Services,Tamil Nadu,Tiruchirappalli,2025-04-19,2025-05-07,Resolved,Medium,18,4,Mobile App,2025,4,April,2,Saturday,1,0
+GRV000667,Textbooks have not been distributed,Education,Telangana,Karimnagar,2025-12-10,2025-12-15,Resolved,Low,5,4,Web Portal,2025,12,December,4,Wednesday,1,0
+GRV000668,Land records require correction,Revenue Services,Andhra Pradesh,Kurnool,2025-11-25,,Pending,High,,,Walk-in,2025,11,November,4,Tuesday,0,1
+GRV000669,Revenue application is not processed,Revenue Services,Telangana,Nizamabad,2025-09-18,2025-09-30,Resolved,High,12,2,Email,2025,9,September,3,Thursday,1,1
+GRV000670,Public park requires maintenance,Municipal Services,Maharashtra,Pune,2025-10-23,2025-11-01,Resolved,High,9,4,Walk-in,2025,10,October,4,Thursday,1,1
+GRV000671,School infrastructure requires repair,Education,Andhra Pradesh,Chittoor,2025-09-05,,Pending,Low,,,Email,2025,9,September,3,Friday,0,0
+GRV000672,Electricity transformer is damaged,Electricity,Maharashtra,Thane,2025-08-27,2025-08-30,Resolved,Medium,3,2,Walk-in,2025,8,August,3,Wednesday,1,0
+GRV000673,Garbage is not collected regularly,Sanitation,Maharashtra,Mumbai Suburban,2025-06-09,2025-07-04,Resolved,High,25,1,Walk-in,2025,6,June,2,Monday,1,1
+GRV000674,Waste is dumped in residential area,Sanitation,Maharashtra,Nashik,2025-10-21,,Pending,Medium,,,Helpline,2025,10,October,4,Tuesday,0,0
+GRV000675,Bus service unavailable in rural area,Transport,Andhra Pradesh,Chittoor,2025-06-05,,Pending,Medium,,,Web Portal,2025,6,June,2,Thursday,0,0
+GRV000676,Street cleaning is not performed,Sanitation,Telangana,Khammam,2025-01-27,2025-01-28,Resolved,Medium,1,3,Walk-in,2025,1,January,1,Monday,1,0
+GRV000677,Garbage is not collected regularly,Sanitation,Telangana,Khammam,2025-02-09,,Pending,Medium,,,Mobile App,2025,2,February,1,Sunday,0,0
+GRV000678,Poor condition of public buses,Transport,Karnataka,Bengaluru Urban,2025-02-27,2025-03-21,Resolved,High,22,4,Mobile App,2025,2,February,1,Thursday,1,1
+GRV000679,Teachers unavailable at government school,Education,Karnataka,Mysuru,2025-09-06,2025-09-17,Resolved,Medium,11,1,Web Portal,2025,9,September,3,Saturday,1,0
+GRV000680,Drainage infrastructure is damaged,Municipal Services,Telangana,Nizamabad,2025-07-31,,Pending,Low,,,Email,2025,7,July,3,Thursday,0,0
+GRV000681,Potholes are causing traffic problems,Municipal Services,Maharashtra,Thane,2025-01-28,2025-01-30,Resolved,High,2,2,Web Portal,2025,1,January,1,Tuesday,1,1
+GRV000682,Waste is dumped in residential area,Sanitation,Tamil Nadu,Madurai,2025-09-01,,Pending,High,,,Walk-in,2025,9,September,3,Monday,0,1
+GRV000683,Medical equipment is not functioning,Healthcare,Tamil Nadu,Salem,2025-05-15,2025-05-25,Resolved,High,10,4,Web Portal,2025,5,May,2,Thursday,1,1
+GRV000684,Delay in issuing caste certificate,Revenue Services,Maharashtra,Pune,2025-02-19,,In Progress,Medium,,,Email,2025,2,February,1,Wednesday,0,0
+GRV000685,Poor condition of public buses,Transport,Karnataka,Belagavi,2025-02-20,2025-03-17,Resolved,Medium,25,2,Email,2025,2,February,1,Thursday,1,0
+GRV000686,Poor facilities at government hospital,Healthcare,Karnataka,Mysuru,2025-06-10,2025-06-11,Resolved,Medium,1,4,Web Portal,2025,6,June,2,Tuesday,1,0
+GRV000687,Delay in new electricity connection,Electricity,Andhra Pradesh,Visakhapatnam,2025-06-29,2025-07-01,Resolved,Medium,2,1,Mobile App,2025,6,June,2,Sunday,1,0
+GRV000688,Frequent power cuts in our area,Electricity,Maharashtra,Nagpur,2025-11-03,2025-11-06,Resolved,High,3,5,Web Portal,2025,11,November,4,Monday,1,1
+GRV000689,Public park requires maintenance,Municipal Services,Maharashtra,Nagpur,2025-02-26,2025-03-20,Resolved,Medium,22,1,Email,2025,2,February,1,Wednesday,1,0
+GRV000690,Drainage system is blocked,Sanitation,Tamil Nadu,Madurai,2025-05-12,2025-05-25,Resolved,Low,13,4,Web Portal,2025,5,May,2,Monday,1,0
+GRV000691,School infrastructure requires repair,Education,Karnataka,Belagavi,2025-04-02,2025-04-22,Resolved,Medium,20,4,Mobile App,2025,4,April,2,Wednesday,1,0
+GRV000692,Public park requires maintenance,Municipal Services,Andhra Pradesh,Kurnool,2025-10-04,,Pending,Low,,,Web Portal,2025,10,October,4,Saturday,0,0
+GRV000693,Drainage system is blocked,Sanitation,Andhra Pradesh,Anantapur,2025-02-07,2025-02-08,Resolved,High,1,4,Email,2025,2,February,1,Friday,1,1
+GRV000694,Road is damaged and needs repair,Municipal Services,Andhra Pradesh,Visakhapatnam,2025-05-17,2025-06-05,Resolved,Medium,19,1,Email,2025,5,May,2,Saturday,1,0
+GRV000695,Waste is dumped in residential area,Sanitation,Tamil Nadu,Salem,2025-02-05,2025-02-09,Resolved,Low,4,5,Email,2025,2,February,1,Wednesday,1,0
+GRV000696,Delay in scholarship payment,Education,Karnataka,Dharwad,2025-01-29,2025-02-10,Resolved,Critical,12,5,Web Portal,2025,1,January,1,Wednesday,1,1
+GRV000697,School infrastructure requires repair,Education,Tamil Nadu,Madurai,2025-11-28,2025-12-20,Resolved,Medium,22,2,Email,2025,11,November,4,Friday,1,0
+GRV000698,Bus stop requires maintenance,Transport,Andhra Pradesh,Guntur,2025-09-07,2025-09-12,Resolved,Medium,5,1,Mobile App,2025,9,September,3,Sunday,1,0
+GRV000699,Medicines unavailable at government hospital,Healthcare,Maharashtra,Nagpur,2025-09-08,2025-09-24,Resolved,High,16,5,Helpline,2025,9,September,3,Monday,1,1
+GRV000700,Garbage is not collected regularly,Sanitation,Andhra Pradesh,Guntur,2025-01-29,2025-02-02,Resolved,High,4,2,Email,2025,1,January,1,Wednesday,1,1
+GRV000701,Street cleaning is not performed,Sanitation,Telangana,Khammam,2025-04-30,,In Progress,Low,,,Mobile App,2025,4,April,2,Wednesday,0,0
+GRV000702,Garbage is not collected regularly,Sanitation,Tamil Nadu,Tiruchirappalli,2025-01-24,2025-01-30,Resolved,Medium,6,1,Web Portal,2025,1,January,1,Friday,1,0
+GRV000703,Public buses are frequently delayed,Transport,Tamil Nadu,Tiruchirappalli,2025-03-29,,Pending,Low,,,Web Portal,2025,3,March,1,Saturday,0,0
+GRV000704,Street lights are not working,Electricity,Maharashtra,Mumbai Suburban,2025-04-23,2025-05-19,Resolved,Low,26,4,Helpline,2025,4,April,2,Wednesday,1,0
+GRV000705,School infrastructure requires repair,Education,Maharashtra,Mumbai Suburban,2025-03-12,2025-04-06,Resolved,Critical,25,1,Mobile App,2025,3,March,1,Wednesday,1,1
+GRV000706,Illegal construction in residential area,Municipal Services,Andhra Pradesh,Anantapur,2025-05-21,2025-06-08,Resolved,Medium,18,2,Helpline,2025,5,May,2,Wednesday,1,0
+GRV000707,Public toilets are not maintained,Sanitation,Maharashtra,Pune,2025-03-10,2025-03-23,Resolved,High,13,2,Walk-in,2025,3,March,1,Monday,1,1
+GRV000708,Low water pressure in residential area,Water Supply,Andhra Pradesh,Anantapur,2025-01-04,2025-02-02,Resolved,Low,29,3,Walk-in,2025,1,January,1,Saturday,1,0
+GRV000709,Property records are incorrect,Revenue Services,Telangana,Warangal,2025-03-15,2025-03-23,Resolved,Medium,8,2,Email,2025,3,March,1,Saturday,1,0
+GRV000710,Irregular drinking water supply,Water Supply,Telangana,Nizamabad,2025-11-10,,In Progress,Medium,,,Helpline,2025,11,November,4,Monday,0,0
+GRV000711,Textbooks have not been distributed,Education,Andhra Pradesh,Chittoor,2025-05-01,2025-05-21,Resolved,Critical,20,3,Web Portal,2025,5,May,2,Thursday,1,1
+GRV000712,Medical equipment is not functioning,Healthcare,Telangana,Karimnagar,2025-01-28,2025-02-13,Resolved,High,16,2,Email,2025,1,January,1,Tuesday,1,1
+GRV000713,Road is damaged and needs repair,Municipal Services,Andhra Pradesh,Guntur,2025-05-26,2025-06-21,Resolved,Medium,26,4,Walk-in,2025,5,May,2,Monday,1,0
+GRV000714,Drinking water is not available in our area,Water Supply,Andhra Pradesh,Chittoor,2025-04-01,2025-04-05,Resolved,Low,4,1,Walk-in,2025,4,April,2,Tuesday,1,0
+GRV000715,Medical equipment is not functioning,Healthcare,Maharashtra,Mumbai Suburban,2025-06-16,2025-06-24,Resolved,High,8,1,Helpline,2025,6,June,2,Monday,1,1
+GRV000716,Teachers unavailable at government school,Education,Andhra Pradesh,Kurnool,2025-07-31,,Pending,Medium,,,Mobile App,2025,7,July,3,Thursday,0,0
+GRV000717,Street lights are not working,Electricity,Maharashtra,Nashik,2025-01-28,,Pending,Low,,,Walk-in,2025,1,January,1,Tuesday,0,0
+GRV000718,Public toilets are not maintained,Sanitation,Tamil Nadu,Madurai,2025-03-11,2025-03-20,Resolved,Low,9,2,Helpline,2025,3,March,1,Tuesday,1,0
+GRV000719,Teachers unavailable at government school,Education,Andhra Pradesh,Chittoor,2025-01-31,2025-02-15,Resolved,Low,15,4,Email,2025,1,January,1,Friday,1,0
+GRV000720,Illegal construction in residential area,Municipal Services,Telangana,Karimnagar,2025-11-06,2025-12-05,Resolved,High,29,2,Walk-in,2025,11,November,4,Thursday,1,1
+GRV000721,Medicines unavailable at government hospital,Healthcare,Tamil Nadu,Tiruchirappalli,2025-09-08,,Pending,Low,,,Email,2025,9,September,3,Monday,0,0
+GRV000722,Drainage system is blocked,Sanitation,Andhra Pradesh,Visakhapatnam,2025-05-07,2025-06-05,Resolved,Medium,29,5,Mobile App,2025,5,May,2,Wednesday,1,0
+GRV000723,Drainage infrastructure is damaged,Municipal Services,Andhra Pradesh,Visakhapatnam,2025-01-23,2025-01-25,Resolved,Medium,2,4,Walk-in,2025,1,January,1,Thursday,1,0
+GRV000724,Property records are incorrect,Revenue Services,Andhra Pradesh,Visakhapatnam,2025-09-11,2025-10-04,Resolved,Medium,23,4,Web Portal,2025,9,September,3,Thursday,1,0
+GRV000725,Long waiting time at public hospital,Healthcare,Karnataka,Belagavi,2025-05-03,2025-05-25,Resolved,Low,22,3,Email,2025,5,May,2,Saturday,1,0
+GRV000726,Public park requires maintenance,Municipal Services,Maharashtra,Mumbai Suburban,2025-01-13,,In Progress,Medium,,,Mobile App,2025,1,January,1,Monday,0,0
+GRV000727,Land records require correction,Revenue Services,Karnataka,Dharwad,2025-12-27,2025-12-31,Resolved,High,4,3,Web Portal,2025,12,December,4,Saturday,1,1
+GRV000728,Contaminated water is being supplied,Water Supply,Tamil Nadu,Madurai,2025-12-24,,In Progress,Medium,,,Mobile App,2025,12,December,4,Wednesday,0,0
+GRV000729,Delay in new electricity connection,Electricity,Karnataka,Bengaluru Urban,2025-09-21,,In Progress,Medium,,,Web Portal,2025,9,September,3,Sunday,0,0
+GRV000730,Street lights are not working,Electricity,Karnataka,Dharwad,2025-11-13,2025-12-06,Resolved,Medium,23,1,Walk-in,2025,11,November,4,Thursday,1,0
+GRV000731,Long waiting time at public hospital,Healthcare,Karnataka,Mysuru,2025-10-04,2025-11-01,Resolved,Medium,28,2,Walk-in,2025,10,October,4,Saturday,1,0
+GRV000732,Doctors unavailable at health centre,Healthcare,Karnataka,Belagavi,2025-09-15,2025-09-27,Resolved,Medium,12,3,Web Portal,2025,9,September,3,Monday,1,0
+GRV000733,Waste is dumped in residential area,Sanitation,Maharashtra,Mumbai Suburban,2025-03-04,2025-04-02,Resolved,Medium,29,3,Walk-in,2025,3,March,1,Tuesday,1,0
+GRV000734,Street cleaning is not performed,Sanitation,Karnataka,Bengaluru Urban,2025-04-07,,Pending,Medium,,,Web Portal,2025,4,April,2,Monday,0,0
+GRV000735,Land records require correction,Revenue Services,Karnataka,Bengaluru Urban,2025-02-25,2025-03-13,Resolved,Low,16,2,Mobile App,2025,2,February,1,Tuesday,1,0
+GRV000736,Poor facilities at government hospital,Healthcare,Andhra Pradesh,Guntur,2025-08-02,,In Progress,Medium,,,Mobile App,2025,8,August,3,Saturday,0,0
+GRV000737,Drainage system is blocked,Sanitation,Tamil Nadu,Salem,2025-11-27,2025-12-25,Resolved,Low,28,2,Web Portal,2025,11,November,4,Thursday,1,0
+GRV000738,Textbooks have not been distributed,Education,Maharashtra,Thane,2025-12-02,2025-12-24,Resolved,Medium,22,5,Walk-in,2025,12,December,4,Tuesday,1,0
+GRV000739,Waste is dumped in residential area,Sanitation,Karnataka,Shivamogga,2025-03-09,,Pending,Medium,,,Helpline,2025,3,March,1,Sunday,0,0
+GRV000740,Medical equipment is not functioning,Healthcare,Karnataka,Belagavi,2025-01-25,2025-02-14,Resolved,Medium,20,2,Mobile App,2025,1,January,1,Saturday,1,0
+GRV000741,Bus service unavailable in rural area,Transport,Telangana,Warangal,2025-03-24,2025-04-12,Resolved,Low,19,2,Helpline,2025,3,March,1,Monday,1,0
+GRV000742,Drainage system is blocked,Sanitation,Karnataka,Mysuru,2025-04-16,2025-04-28,Resolved,Low,12,2,Helpline,2025,4,April,2,Wednesday,1,0
+GRV000743,Textbooks have not been distributed,Education,Maharashtra,Nagpur,2025-10-01,2025-10-31,Resolved,High,30,4,Email,2025,10,October,4,Wednesday,1,1
+GRV000744,Public park requires maintenance,Municipal Services,Karnataka,Mysuru,2025-01-03,,In Progress,Medium,,,Walk-in,2025,1,January,1,Friday,0,0
+GRV000745,Delay in scholarship payment,Education,Tamil Nadu,Madurai,2025-10-21,2025-11-01,Resolved,High,11,1,Email,2025,10,October,4,Tuesday,1,1
+GRV000746,Garbage is not collected regularly,Sanitation,Telangana,Khammam,2025-03-01,2025-03-16,Resolved,Medium,15,3,Mobile App,2025,3,March,1,Saturday,1,0
+GRV000747,Incorrect electricity bill received,Electricity,Andhra Pradesh,Chittoor,2025-11-25,2025-12-02,Resolved,Medium,7,1,Helpline,2025,11,November,4,Tuesday,1,0
+GRV000748,Delay in new electricity connection,Electricity,Tamil Nadu,Chennai,2025-09-20,2025-10-10,Resolved,Medium,20,5,Walk-in,2025,9,September,3,Saturday,1,0
+GRV000749,Contaminated water is being supplied,Water Supply,Tamil Nadu,Coimbatore,2025-08-07,2025-08-19,Resolved,Medium,12,3,Helpline,2025,8,August,3,Thursday,1,0
+GRV000750,Bus stop requires maintenance,Transport,Maharashtra,Pune,2025-04-21,,Pending,Medium,,,Email,2025,4,April,2,Monday,0,0
+GRV000751,Drainage system is blocked,Sanitation,Telangana,Nizamabad,2025-08-01,2025-08-06,Resolved,Medium,5,2,Web Portal,2025,8,August,3,Friday,1,0
+GRV000752,Bus stop requires maintenance,Transport,Maharashtra,Thane,2025-02-03,,In Progress,Medium,,,Email,2025,2,February,1,Monday,0,0
+GRV000753,Frequent power cuts in our area,Electricity,Tamil Nadu,Madurai,2025-08-01,2025-08-26,Resolved,Medium,25,2,Walk-in,2025,8,August,3,Friday,1,0
+GRV000754,Long waiting time at public hospital,Healthcare,Tamil Nadu,Madurai,2025-10-11,2025-11-07,Resolved,High,27,5,Helpline,2025,10,October,4,Saturday,1,1
+GRV000755,Bus stop requires maintenance,Transport,Maharashtra,Nashik,2025-04-25,2025-05-05,Resolved,Low,10,4,Helpline,2025,4,April,2,Friday,1,0
+GRV000756,Incorrect electricity bill received,Electricity,Tamil Nadu,Coimbatore,2025-09-09,,In Progress,Medium,,,Web Portal,2025,9,September,3,Tuesday,0,0
+GRV000757,Incorrect electricity bill received,Electricity,Tamil Nadu,Chennai,2025-11-03,,Pending,Medium,,,Walk-in,2025,11,November,4,Monday,0,0
+GRV000758,Delay in issuing caste certificate,Revenue Services,Tamil Nadu,Chennai,2025-07-11,2025-07-17,Resolved,Medium,6,5,Helpline,2025,7,July,3,Friday,1,0
+GRV000759,Water pipeline is leaking,Water Supply,Karnataka,Dharwad,2025-12-21,2025-12-27,Resolved,Low,6,4,Helpline,2025,12,December,4,Sunday,1,0
+GRV000760,School infrastructure requires repair,Education,Karnataka,Belagavi,2025-09-29,2025-10-24,Resolved,Low,25,2,Mobile App,2025,9,September,3,Monday,1,0
+GRV000761,Delay in new electricity connection,Electricity,Telangana,Khammam,2025-06-15,,Pending,High,,,Helpline,2025,6,June,2,Sunday,0,1
+GRV000762,Poor condition of public buses,Transport,Andhra Pradesh,Chittoor,2025-10-24,2025-11-10,Resolved,Low,17,3,Mobile App,2025,10,October,4,Friday,1,0
+GRV000763,Textbooks have not been distributed,Education,Tamil Nadu,Madurai,2025-03-25,2025-04-21,Resolved,Low,27,2,Mobile App,2025,3,March,1,Tuesday,1,0
+GRV000764,Street lights are not working,Electricity,Tamil Nadu,Chennai,2025-03-01,,Pending,High,,,Email,2025,3,March,1,Saturday,0,1
+GRV000765,Delay in scholarship payment,Education,Karnataka,Mysuru,2025-08-15,,Pending,Medium,,,Helpline,2025,8,August,3,Friday,0,0
+GRV000766,Illegal construction in residential area,Municipal Services,Andhra Pradesh,Anantapur,2025-04-24,2025-05-04,Resolved,Medium,10,2,Mobile App,2025,4,April,2,Thursday,1,0
+GRV000767,Long waiting time at public hospital,Healthcare,Andhra Pradesh,Visakhapatnam,2025-12-20,,Pending,Low,,,Web Portal,2025,12,December,4,Saturday,0,0
+GRV000768,Waste is dumped in residential area,Sanitation,Andhra Pradesh,Kurnool,2025-02-25,2025-02-27,Resolved,Medium,2,4,Walk-in,2025,2,February,1,Tuesday,1,0
+GRV000769,Incorrect electricity bill received,Electricity,Andhra Pradesh,Anantapur,2025-06-04,2025-07-04,Resolved,High,30,5,Web Portal,2025,6,June,2,Wednesday,1,1
+GRV000770,Poor facilities at government hospital,Healthcare,Telangana,Warangal,2025-12-10,2025-12-29,Resolved,Low,19,3,Helpline,2025,12,December,4,Wednesday,1,0
+GRV000771,Teachers unavailable at government school,Education,Maharashtra,Mumbai Suburban,2025-05-04,2025-05-29,Resolved,Low,25,1,Walk-in,2025,5,May,2,Sunday,1,0
+GRV000772,Long waiting time at public hospital,Healthcare,Karnataka,Mysuru,2025-10-03,2025-11-02,Resolved,High,30,5,Mobile App,2025,10,October,4,Friday,1,1
+GRV000773,Drainage system is blocked,Sanitation,Maharashtra,Nagpur,2025-08-14,2025-08-27,Resolved,Low,13,4,Helpline,2025,8,August,3,Thursday,1,0
+GRV000774,Poor facilities at government hospital,Healthcare,Telangana,Nizamabad,2025-02-27,,Pending,Medium,,,Email,2025,2,February,1,Thursday,0,0
+GRV000775,Delay in new electricity connection,Electricity,Telangana,Nizamabad,2025-07-04,,Pending,Medium,,,Web Portal,2025,7,July,3,Friday,0,0
+GRV000776,Incorrect electricity bill received,Electricity,Tamil Nadu,Chennai,2025-07-17,2025-08-08,Resolved,Medium,22,4,Helpline,2025,7,July,3,Thursday,1,0
+GRV000777,Poor facilities at government hospital,Healthcare,Tamil Nadu,Madurai,2025-08-08,2025-08-30,Resolved,Low,22,3,Email,2025,8,August,3,Friday,1,0
+GRV000778,Road is damaged and needs repair,Municipal Services,Tamil Nadu,Chennai,2025-07-22,2025-07-26,Resolved,Medium,4,2,Web Portal,2025,7,July,3,Tuesday,1,0
+GRV000779,Property records are incorrect,Revenue Services,Maharashtra,Pune,2025-03-28,2025-04-04,Resolved,Critical,7,5,Helpline,2025,3,March,1,Friday,1,1
+GRV000780,Delay in issuing income certificate,Revenue Services,Telangana,Nizamabad,2025-09-13,2025-10-02,Resolved,High,19,3,Walk-in,2025,9,September,3,Saturday,1,1
+GRV000781,Delay in issuing caste certificate,Revenue Services,Tamil Nadu,Tiruchirappalli,2025-07-27,,In Progress,Medium,,,Mobile App,2025,7,July,3,Sunday,0,0
+GRV000782,Garbage is not collected regularly,Sanitation,Andhra Pradesh,Guntur,2025-09-08,2025-09-09,Resolved,Medium,1,1,Mobile App,2025,9,September,3,Monday,1,0
+GRV000783,Drinking water is not available in our area,Water Supply,Tamil Nadu,Chennai,2025-04-02,2025-04-12,Resolved,Medium,10,5,Mobile App,2025,4,April,2,Wednesday,1,0
+GRV000784,Frequent power cuts in our area,Electricity,Maharashtra,Nashik,2025-08-27,2025-09-13,Resolved,Medium,17,3,Email,2025,8,August,3,Wednesday,1,0
+GRV000785,Classroom facilities are inadequate,Education,Maharashtra,Pune,2025-01-17,,In Progress,High,,,Web Portal,2025,1,January,1,Friday,0,1
+GRV000786,Property records are incorrect,Revenue Services,Karnataka,Dharwad,2025-08-15,2025-09-06,Resolved,Low,22,3,Walk-in,2025,8,August,3,Friday,1,0
+GRV000787,Public park requires maintenance,Municipal Services,Tamil Nadu,Coimbatore,2025-06-09,,Pending,Medium,,,Web Portal,2025,6,June,2,Monday,0,0
+GRV000788,Street cleaning is not performed,Sanitation,Maharashtra,Mumbai Suburban,2025-08-29,2025-08-31,Resolved,High,2,4,Walk-in,2025,8,August,3,Friday,1,1
+GRV000789,Bus stop requires maintenance,Transport,Maharashtra,Nashik,2025-11-12,2025-11-23,Resolved,High,11,1,Helpline,2025,11,November,4,Wednesday,1,1
+GRV000790,Irregular drinking water supply,Water Supply,Andhra Pradesh,Kurnool,2025-07-07,2025-08-01,Resolved,High,25,3,Web Portal,2025,7,July,3,Monday,1,1
+GRV000791,Delay in issuing income certificate,Revenue Services,Tamil Nadu,Madurai,2025-07-02,2025-07-10,Resolved,Low,8,2,Mobile App,2025,7,July,3,Wednesday,1,0
+GRV000792,Incorrect public transport fare charged,Transport,Andhra Pradesh,Anantapur,2025-06-06,2025-06-17,Resolved,Low,11,1,Walk-in,2025,6,June,2,Friday,1,0
+GRV000793,Waste is dumped in residential area,Sanitation,Maharashtra,Mumbai Suburban,2025-08-04,2025-08-05,Resolved,Medium,1,3,Walk-in,2025,8,August,3,Monday,1,0
+GRV000794,Revenue application is not processed,Revenue Services,Tamil Nadu,Madurai,2025-10-21,2025-11-01,Resolved,Medium,11,4,Mobile App,2025,10,October,4,Tuesday,1,0
+GRV000795,Teachers unavailable at government school,Education,Maharashtra,Thane,2025-07-06,,In Progress,Low,,,Web Portal,2025,7,July,3,Sunday,0,0
+GRV000796,Doctors unavailable at health centre,Healthcare,Karnataka,Bengaluru Urban,2025-06-02,,In Progress,Medium,,,Mobile App,2025,6,June,2,Monday,0,0
+GRV000797,Delay in new electricity connection,Electricity,Andhra Pradesh,Chittoor,2025-06-22,2025-07-08,Resolved,Medium,16,4,Walk-in,2025,6,June,2,Sunday,1,0
+GRV000798,Doctors unavailable at health centre,Healthcare,Andhra Pradesh,Guntur,2025-09-16,,Pending,Medium,,,Walk-in,2025,9,September,3,Tuesday,0,0
+GRV000799,Teachers unavailable at government school,Education,Tamil Nadu,Salem,2025-05-09,2025-05-15,Resolved,Medium,6,1,Walk-in,2025,5,May,2,Friday,1,0
+GRV000800,Drainage infrastructure is damaged,Municipal Services,Tamil Nadu,Coimbatore,2025-12-05,,In Progress,High,,,Email,2025,12,December,4,Friday,0,1
+GRV000801,Incorrect public transport fare charged,Transport,Maharashtra,Nashik,2025-10-17,,Pending,Low,,,Mobile App,2025,10,October,4,Friday,0,0
+GRV000802,Textbooks have not been distributed,Education,Telangana,Warangal,2025-03-19,,Pending,High,,,Email,2025,3,March,1,Wednesday,0,1
+GRV000803,Delay in issuing caste certificate,Revenue Services,Andhra Pradesh,Kurnool,2025-07-31,2025-08-09,Resolved,Medium,9,5,Mobile App,2025,7,July,3,Thursday,1,0
+GRV000804,Medical equipment is not functioning,Healthcare,Telangana,Hyderabad,2025-03-18,2025-04-02,Resolved,Low,15,4,Helpline,2025,3,March,1,Tuesday,1,0
+GRV000805,Property records are incorrect,Revenue Services,Andhra Pradesh,Kurnool,2025-03-23,2025-04-14,Resolved,Low,22,5,Helpline,2025,3,March,1,Sunday,1,0
+GRV000806,Road is damaged and needs repair,Municipal Services,Tamil Nadu,Chennai,2025-01-29,,Pending,Low,,,Walk-in,2025,1,January,1,Wednesday,0,0
+GRV000807,Public buses are frequently delayed,Transport,Tamil Nadu,Madurai,2025-12-10,2025-12-18,Resolved,Low,8,1,Mobile App,2025,12,December,4,Wednesday,1,0
+GRV000808,Delay in new electricity connection,Electricity,Maharashtra,Mumbai Suburban,2025-05-09,2025-05-13,Resolved,Low,4,3,Walk-in,2025,5,May,2,Friday,1,0
+GRV000809,Classroom facilities are inadequate,Education,Tamil Nadu,Coimbatore,2025-08-05,2025-08-14,Resolved,Low,9,4,Mobile App,2025,8,August,3,Tuesday,1,0
+GRV000810,Delay in issuing caste certificate,Revenue Services,Maharashtra,Pune,2025-09-09,2025-09-20,Resolved,Medium,11,5,Web Portal,2025,9,September,3,Tuesday,1,0
+GRV000811,Property records are incorrect,Revenue Services,Telangana,Karimnagar,2025-03-16,2025-03-17,Resolved,High,1,5,Helpline,2025,3,March,1,Sunday,1,1
+GRV000812,Drinking water is not available in our area,Water Supply,Telangana,Karimnagar,2025-10-10,2025-11-08,Resolved,Medium,29,1,Helpline,2025,10,October,4,Friday,1,0
+GRV000813,Medical equipment is not functioning,Healthcare,Tamil Nadu,Chennai,2025-07-21,,In Progress,High,,,Helpline,2025,7,July,3,Monday,0,1
+GRV000814,Electricity transformer is damaged,Electricity,Karnataka,Mysuru,2025-03-24,,In Progress,Medium,,,Email,2025,3,March,1,Monday,0,0
+GRV000815,Contaminated water is being supplied,Water Supply,Andhra Pradesh,Visakhapatnam,2025-08-30,,Pending,High,,,Helpline,2025,8,August,3,Saturday,0,1
+GRV000816,Delay in issuing income certificate,Revenue Services,Telangana,Karimnagar,2025-09-17,2025-10-11,Resolved,Medium,24,3,Walk-in,2025,9,September,3,Wednesday,1,0
+GRV000817,Garbage is not collected regularly,Sanitation,Andhra Pradesh,Kurnool,2025-11-19,2025-12-02,Resolved,Medium,13,2,Web Portal,2025,11,November,4,Wednesday,1,0
+GRV000818,Poor condition of public buses,Transport,Maharashtra,Pune,2025-02-26,2025-03-26,Resolved,Medium,28,5,Mobile App,2025,2,February,1,Wednesday,1,0
+GRV000819,Delay in issuing caste certificate,Revenue Services,Tamil Nadu,Salem,2025-03-10,2025-04-05,Resolved,Medium,26,3,Helpline,2025,3,March,1,Monday,1,0
+GRV000820,Medicines unavailable at government hospital,Healthcare,Tamil Nadu,Madurai,2025-04-04,2025-04-12,Resolved,Medium,8,1,Walk-in,2025,4,April,2,Friday,1,0
+GRV000821,Irregular drinking water supply,Water Supply,Maharashtra,Nagpur,2025-02-15,,In Progress,Low,,,Mobile App,2025,2,February,1,Saturday,0,0
+GRV000822,Low water pressure in residential area,Water Supply,Maharashtra,Nashik,2025-11-04,2025-11-10,Resolved,Low,6,5,Helpline,2025,11,November,4,Tuesday,1,0
+GRV000823,Frequent power cuts in our area,Electricity,Maharashtra,Nashik,2025-08-21,,Pending,Medium,,,Mobile App,2025,8,August,3,Thursday,0,0
+GRV000824,Long waiting time at public hospital,Healthcare,Karnataka,Belagavi,2025-09-11,2025-10-01,Resolved,Medium,20,2,Mobile App,2025,9,September,3,Thursday,1,0
+GRV000825,Bus service unavailable in rural area,Transport,Tamil Nadu,Coimbatore,2025-07-29,,Pending,Low,,,Helpline,2025,7,July,3,Tuesday,0,0
+GRV000826,Poor facilities at government hospital,Healthcare,Tamil Nadu,Coimbatore,2025-07-09,2025-07-10,Resolved,Medium,1,4,Web Portal,2025,7,July,3,Wednesday,1,0
+GRV000827,Illegal construction in residential area,Municipal Services,Tamil Nadu,Coimbatore,2025-07-16,,Pending,High,,,Helpline,2025,7,July,3,Wednesday,0,1
+GRV000828,Frequent power cuts in our area,Electricity,Maharashtra,Pune,2025-01-27,2025-02-16,Resolved,Low,20,5,Helpline,2025,1,January,1,Monday,1,0
+GRV000829,Drinking water is not available in our area,Water Supply,Karnataka,Shivamogga,2025-11-14,2025-11-19,Resolved,Critical,5,5,Helpline,2025,11,November,4,Friday,1,1
+GRV000830,Irregular drinking water supply,Water Supply,Telangana,Karimnagar,2025-03-28,2025-04-02,Resolved,High,5,1,Email,2025,3,March,1,Friday,1,1
+GRV000831,Classroom facilities are inadequate,Education,Tamil Nadu,Coimbatore,2025-05-14,2025-05-30,Resolved,Low,16,3,Mobile App,2025,5,May,2,Wednesday,1,0
+GRV000832,Textbooks have not been distributed,Education,Karnataka,Belagavi,2025-11-10,,Pending,High,,,Walk-in,2025,11,November,4,Monday,0,1
+GRV000833,Textbooks have not been distributed,Education,Telangana,Karimnagar,2025-09-09,,Pending,Low,,,Email,2025,9,September,3,Tuesday,0,0
+GRV000834,Water pipeline is leaking,Water Supply,Telangana,Hyderabad,2025-04-28,2025-05-21,Resolved,Medium,23,4,Mobile App,2025,4,April,2,Monday,1,0
+GRV000835,Delay in issuing income certificate,Revenue Services,Tamil Nadu,Chennai,2025-08-15,2025-08-30,Resolved,High,15,4,Email,2025,8,August,3,Friday,1,1
+GRV000836,Electricity transformer is damaged,Electricity,Andhra Pradesh,Guntur,2025-02-17,2025-03-13,Resolved,Medium,24,5,Mobile App,2025,2,February,1,Monday,1,0
+GRV000837,Incorrect public transport fare charged,Transport,Maharashtra,Nagpur,2025-10-26,,In Progress,Low,,,Walk-in,2025,10,October,4,Sunday,0,0
+GRV000838,Public park requires maintenance,Municipal Services,Andhra Pradesh,Kurnool,2025-09-13,2025-09-23,Resolved,High,10,1,Web Portal,2025,9,September,3,Saturday,1,1
+GRV000839,Delay in issuing caste certificate,Revenue Services,Maharashtra,Pune,2025-06-15,2025-06-30,Resolved,Low,15,3,Email,2025,6,June,2,Sunday,1,0
+GRV000840,Contaminated water is being supplied,Water Supply,Andhra Pradesh,Chittoor,2025-08-20,2025-08-25,Resolved,High,5,2,Walk-in,2025,8,August,3,Wednesday,1,1
+GRV000841,Contaminated water is being supplied,Water Supply,Karnataka,Bengaluru Urban,2025-02-06,2025-02-19,Resolved,Medium,13,3,Web Portal,2025,2,February,1,Thursday,1,0
+GRV000842,Potholes are causing traffic problems,Municipal Services,Tamil Nadu,Chennai,2025-01-11,,Pending,Low,,,Email,2025,1,January,1,Saturday,0,0
+GRV000843,Bus service unavailable in rural area,Transport,Andhra Pradesh,Guntur,2025-09-09,,Pending,High,,,Helpline,2025,9,September,3,Tuesday,0,1
+GRV000844,Illegal construction in residential area,Municipal Services,Andhra Pradesh,Guntur,2025-09-20,2025-10-06,Resolved,Medium,16,3,Email,2025,9,September,3,Saturday,1,0
+GRV000845,Delay in issuing income certificate,Revenue Services,Tamil Nadu,Madurai,2025-11-11,2025-11-13,Resolved,Medium,2,5,Web Portal,2025,11,November,4,Tuesday,1,0
+GRV000846,Textbooks have not been distributed,Education,Telangana,Warangal,2025-09-11,2025-09-21,Resolved,Medium,10,4,Web Portal,2025,9,September,3,Thursday,1,0
+GRV000847,Delay in issuing income certificate,Revenue Services,Tamil Nadu,Madurai,2025-03-18,,In Progress,Medium,,,Helpline,2025,3,March,1,Tuesday,0,0
+GRV000848,Poor facilities at government hospital,Healthcare,Tamil Nadu,Madurai,2025-10-19,2025-11-05,Resolved,Low,17,1,Web Portal,2025,10,October,4,Sunday,1,0
+GRV000849,Property records are incorrect,Revenue Services,Andhra Pradesh,Visakhapatnam,2025-12-05,,Pending,High,,,Helpline,2025,12,December,4,Friday,0,1
+GRV000850,Incorrect public transport fare charged,Transport,Andhra Pradesh,Chittoor,2025-01-09,2025-02-04,Resolved,Medium,26,2,Mobile App,2025,1,January,1,Thursday,1,0
+GRV000851,Delay in issuing income certificate,Revenue Services,Andhra Pradesh,Visakhapatnam,2025-12-27,2025-12-31,Resolved,Medium,4,5,Email,2025,12,December,4,Saturday,1,0
+GRV000852,Poor condition of public buses,Transport,Telangana,Warangal,2025-04-05,2025-05-03,Resolved,Critical,28,1,Helpline,2025,4,April,2,Saturday,1,1
+GRV000853,Revenue application is not processed,Revenue Services,Andhra Pradesh,Anantapur,2025-07-22,2025-08-06,Resolved,Low,15,4,Email,2025,7,July,3,Tuesday,1,0
+GRV000854,Drainage system is blocked,Sanitation,Maharashtra,Mumbai Suburban,2025-07-04,2025-07-30,Resolved,Critical,26,3,Email,2025,7,July,3,Friday,1,1
+GRV000855,Electricity transformer is damaged,Electricity,Telangana,Hyderabad,2025-04-08,2025-05-06,Resolved,Low,28,1,Mobile App,2025,4,April,2,Tuesday,1,0
+GRV000856,Medical equipment is not functioning,Healthcare,Telangana,Warangal,2025-08-12,,Pending,High,,,Walk-in,2025,8,August,3,Tuesday,0,1
+GRV000857,Medicines unavailable at government hospital,Healthcare,Karnataka,Dharwad,2025-03-17,2025-04-15,Resolved,Low,29,2,Mobile App,2025,3,March,1,Monday,1,0
+GRV000858,Waste is dumped in residential area,Sanitation,Tamil Nadu,Chennai,2025-08-19,2025-09-15,Resolved,Low,27,4,Walk-in,2025,8,August,3,Tuesday,1,0
+GRV000859,Contaminated water is being supplied,Water Supply,Andhra Pradesh,Anantapur,2025-11-19,,Pending,Medium,,,Email,2025,11,November,4,Wednesday,0,0
+GRV000860,Street cleaning is not performed,Sanitation,Maharashtra,Mumbai Suburban,2025-05-29,2025-06-17,Resolved,Medium,19,5,Walk-in,2025,5,May,2,Thursday,1,0
+GRV000861,Public toilets are not maintained,Sanitation,Andhra Pradesh,Chittoor,2025-01-10,2025-01-19,Resolved,Medium,9,4,Web Portal,2025,1,January,1,Friday,1,0
+GRV000862,Garbage is not collected regularly,Sanitation,Tamil Nadu,Tiruchirappalli,2025-11-27,2025-12-03,Resolved,Medium,6,3,Web Portal,2025,11,November,4,Thursday,1,0
+GRV000863,Medical equipment is not functioning,Healthcare,Karnataka,Dharwad,2025-04-29,2025-05-29,Resolved,Medium,30,5,Helpline,2025,4,April,2,Tuesday,1,0
+GRV000864,Public toilets are not maintained,Sanitation,Karnataka,Dharwad,2025-08-02,,Pending,Medium,,,Helpline,2025,8,August,3,Saturday,0,0
+GRV000865,Public toilets are not maintained,Sanitation,Maharashtra,Nagpur,2025-05-25,2025-05-30,Resolved,Low,5,2,Email,2025,5,May,2,Sunday,1,0
+GRV000866,Long waiting time at public hospital,Healthcare,Maharashtra,Nashik,2025-02-21,,Pending,High,,,Email,2025,2,February,1,Friday,0,1
+GRV000867,Bus service unavailable in rural area,Transport,Telangana,Khammam,2025-01-25,,In Progress,Medium,,,Helpline,2025,1,January,1,Saturday,0,0
+GRV000868,Teachers unavailable at government school,Education,Telangana,Khammam,2025-01-17,,Pending,Medium,,,Web Portal,2025,1,January,1,Friday,0,0
+GRV000869,Medicines unavailable at government hospital,Healthcare,Maharashtra,Nagpur,2025-09-07,2025-10-02,Resolved,Medium,25,1,Helpline,2025,9,September,3,Sunday,1,0
+GRV000870,Bus service unavailable in rural area,Transport,Maharashtra,Mumbai Suburban,2025-12-09,2025-12-24,Resolved,Low,15,1,Email,2025,12,December,4,Tuesday,1,0
+GRV000871,Delay in new electricity connection,Electricity,Maharashtra,Pune,2025-10-15,2025-11-12,Resolved,Low,28,2,Web Portal,2025,10,October,4,Wednesday,1,0
+GRV000872,Teachers unavailable at government school,Education,Karnataka,Dharwad,2025-09-17,2025-10-08,Resolved,High,21,3,Mobile App,2025,9,September,3,Wednesday,1,1
+GRV000873,Teachers unavailable at government school,Education,Andhra Pradesh,Kurnool,2025-08-13,,In Progress,High,,,Web Portal,2025,8,August,3,Wednesday,0,1
+GRV000874,Medical equipment is not functioning,Healthcare,Karnataka,Belagavi,2025-09-16,2025-09-28,Resolved,Medium,12,2,Email,2025,9,September,3,Tuesday,1,0
+GRV000875,Drainage infrastructure is damaged,Municipal Services,Tamil Nadu,Coimbatore,2025-03-12,,Pending,Medium,,,Email,2025,3,March,1,Wednesday,0,0
+GRV000876,Street cleaning is not performed,Sanitation,Karnataka,Bengaluru Urban,2025-08-15,2025-08-18,Resolved,Low,3,1,Walk-in,2025,8,August,3,Friday,1,0
+GRV000877,Delay in scholarship payment,Education,Tamil Nadu,Coimbatore,2025-08-11,2025-09-09,Resolved,High,29,5,Mobile App,2025,8,August,3,Monday,1,1
+GRV000878,Irregular drinking water supply,Water Supply,Karnataka,Dharwad,2025-07-25,,Pending,High,,,Helpline,2025,7,July,3,Friday,0,1
+GRV000879,Delay in scholarship payment,Education,Andhra Pradesh,Guntur,2025-09-28,2025-10-13,Resolved,Low,15,2,Email,2025,9,September,3,Sunday,1,0
+GRV000880,Drainage system is blocked,Sanitation,Tamil Nadu,Coimbatore,2025-06-04,2025-06-28,Resolved,Medium,24,2,Email,2025,6,June,2,Wednesday,1,0
+GRV000881,Bus service unavailable in rural area,Transport,Andhra Pradesh,Chittoor,2025-10-10,2025-10-11,Resolved,Medium,1,1,Mobile App,2025,10,October,4,Friday,1,0
+GRV000882,Bus service unavailable in rural area,Transport,Karnataka,Dharwad,2025-09-16,2025-09-25,Resolved,Low,9,5,Helpline,2025,9,September,3,Tuesday,1,0
+GRV000883,School infrastructure requires repair,Education,Andhra Pradesh,Anantapur,2025-08-18,2025-08-29,Resolved,High,11,2,Email,2025,8,August,3,Monday,1,1
+GRV000884,Doctors unavailable at health centre,Healthcare,Karnataka,Belagavi,2025-12-08,,Pending,High,,,Mobile App,2025,12,December,4,Monday,0,1
+GRV000885,Revenue application is not processed,Revenue Services,Telangana,Hyderabad,2025-06-17,2025-07-02,Resolved,Low,15,1,Helpline,2025,6,June,2,Tuesday,1,0
+GRV000886,Public park requires maintenance,Municipal Services,Tamil Nadu,Chennai,2025-02-17,2025-02-24,Resolved,High,7,4,Email,2025,2,February,1,Monday,1,1
+GRV000887,Incorrect electricity bill received,Electricity,Maharashtra,Nashik,2025-10-29,2025-11-17,Resolved,High,19,4,Helpline,2025,10,October,4,Wednesday,1,1
+GRV000888,Property records are incorrect,Revenue Services,Tamil Nadu,Salem,2025-03-25,2025-03-30,Resolved,Low,5,5,Email,2025,3,March,1,Tuesday,1,0
+GRV000889,Electricity transformer is damaged,Electricity,Tamil Nadu,Salem,2025-01-17,,Pending,High,,,Helpline,2025,1,January,1,Friday,0,1
+GRV000890,Delay in new electricity connection,Electricity,Tamil Nadu,Chennai,2025-03-03,2025-03-08,Resolved,Medium,5,1,Walk-in,2025,3,March,1,Monday,1,0
+GRV000891,Delay in scholarship payment,Education,Karnataka,Belagavi,2025-05-31,2025-06-26,Resolved,High,26,5,Mobile App,2025,5,May,2,Saturday,1,1
+GRV000892,Delay in issuing income certificate,Revenue Services,Karnataka,Belagavi,2025-04-21,2025-04-25,Resolved,High,4,5,Web Portal,2025,4,April,2,Monday,1,1
+GRV000893,School infrastructure requires repair,Education,Andhra Pradesh,Visakhapatnam,2025-09-04,2025-09-30,Resolved,Medium,26,4,Helpline,2025,9,September,3,Thursday,1,0
+GRV000894,Street cleaning is not performed,Sanitation,Telangana,Warangal,2025-09-16,2025-09-21,Resolved,High,5,3,Email,2025,9,September,3,Tuesday,1,1
+GRV000895,Delay in new electricity connection,Electricity,Maharashtra,Nashik,2025-07-18,2025-07-20,Resolved,Medium,2,4,Walk-in,2025,7,July,3,Friday,1,0
+GRV000896,Public buses are frequently delayed,Transport,Telangana,Hyderabad,2025-10-20,2025-11-07,Resolved,High,18,1,Helpline,2025,10,October,4,Monday,1,1
+GRV000897,Electricity transformer is damaged,Electricity,Maharashtra,Mumbai Suburban,2025-10-23,,Pending,Critical,,,Walk-in,2025,10,October,4,Thursday,0,1
+GRV000898,Medical equipment is not functioning,Healthcare,Maharashtra,Pune,2025-03-03,2025-03-12,Resolved,Medium,9,2,Web Portal,2025,3,March,1,Monday,1,0
+GRV000899,Poor facilities at government hospital,Healthcare,Tamil Nadu,Chennai,2025-10-01,2025-10-17,Resolved,Medium,16,1,Web Portal,2025,10,October,4,Wednesday,1,0
+GRV000900,Textbooks have not been distributed,Education,Telangana,Nizamabad,2025-01-13,,Pending,Medium,,,Helpline,2025,1,January,1,Monday,0,0
+GRV000901,Frequent power cuts in our area,Electricity,Andhra Pradesh,Chittoor,2025-03-28,2025-04-02,Resolved,Low,5,3,Web Portal,2025,3,March,1,Friday,1,0
+GRV000902,Land records require correction,Revenue Services,Andhra Pradesh,Chittoor,2025-06-16,2025-06-29,Resolved,High,13,1,Helpline,2025,6,June,2,Monday,1,1
+GRV000903,Teachers unavailable at government school,Education,Tamil Nadu,Madurai,2025-05-13,2025-05-15,Resolved,High,2,2,Web Portal,2025,5,May,2,Tuesday,1,1
+GRV000904,Poor facilities at government hospital,Healthcare,Maharashtra,Nagpur,2025-09-10,2025-09-19,Resolved,Medium,9,1,Web Portal,2025,9,September,3,Wednesday,1,0
+GRV000905,Textbooks have not been distributed,Education,Maharashtra,Nashik,2025-02-03,2025-03-05,Resolved,Medium,30,1,Mobile App,2025,2,February,1,Monday,1,0
+GRV000906,Incorrect public transport fare charged,Transport,Maharashtra,Pune,2025-05-07,,Pending,Medium,,,Mobile App,2025,5,May,2,Wednesday,0,0
+GRV000907,Incorrect public transport fare charged,Transport,Tamil Nadu,Salem,2025-02-12,,Pending,Medium,,,Mobile App,2025,2,February,1,Wednesday,0,0
+GRV000908,Classroom facilities are inadequate,Education,Telangana,Warangal,2025-10-03,,In Progress,Critical,,,Walk-in,2025,10,October,4,Friday,0,1
+GRV000909,Garbage is not collected regularly,Sanitation,Andhra Pradesh,Visakhapatnam,2025-11-14,2025-11-16,Resolved,Critical,2,4,Web Portal,2025,11,November,4,Friday,1,1
+GRV000910,Incorrect public transport fare charged,Transport,Karnataka,Dharwad,2025-06-29,,Pending,Low,,,Walk-in,2025,6,June,2,Sunday,0,0
+GRV000911,Public buses are frequently delayed,Transport,Telangana,Khammam,2025-10-16,2025-11-12,Resolved,Low,27,2,Web Portal,2025,10,October,4,Thursday,1,0
+GRV000912,Bus stop requires maintenance,Transport,Telangana,Khammam,2025-09-16,,In Progress,Medium,,,Helpline,2025,9,September,3,Tuesday,0,0
+GRV000913,Bus stop requires maintenance,Transport,Karnataka,Mysuru,2025-12-06,,In Progress,Medium,,,Email,2025,12,December,4,Saturday,0,0
+GRV000914,School infrastructure requires repair,Education,Telangana,Hyderabad,2025-11-08,2025-11-22,Resolved,High,14,5,Mobile App,2025,11,November,4,Saturday,1,1
+GRV000915,Waste is dumped in residential area,Sanitation,Maharashtra,Pune,2025-11-29,2025-12-21,Resolved,Medium,22,1,Email,2025,11,November,4,Saturday,1,0
+GRV000916,Textbooks have not been distributed,Education,Maharashtra,Thane,2025-07-18,2025-07-22,Resolved,High,4,4,Web Portal,2025,7,July,3,Friday,1,1
+GRV000917,Teachers unavailable at government school,Education,Tamil Nadu,Chennai,2025-04-24,,Pending,High,,,Helpline,2025,4,April,2,Thursday,0,1
+GRV000918,Medicines unavailable at government hospital,Healthcare,Maharashtra,Thane,2025-04-24,2025-04-26,Resolved,Medium,2,3,Helpline,2025,4,April,2,Thursday,1,0
+GRV000919,Street cleaning is not performed,Sanitation,Telangana,Hyderabad,2025-04-11,,In Progress,Medium,,,Web Portal,2025,4,April,2,Friday,0,0
+GRV000920,Incorrect public transport fare charged,Transport,Maharashtra,Nashik,2025-03-29,2025-04-20,Resolved,Medium,22,5,Walk-in,2025,3,March,1,Saturday,1,0
+GRV000921,Road is damaged and needs repair,Municipal Services,Maharashtra,Nagpur,2025-02-03,2025-03-04,Resolved,High,29,5,Mobile App,2025,2,February,1,Monday,1,1
+GRV000922,Bus service unavailable in rural area,Transport,Andhra Pradesh,Chittoor,2025-11-11,2025-11-12,Resolved,Medium,1,4,Email,2025,11,November,4,Tuesday,1,0
+GRV000923,Contaminated water is being supplied,Water Supply,Tamil Nadu,Salem,2025-05-21,2025-06-02,Resolved,Medium,12,5,Email,2025,5,May,2,Wednesday,1,0
+GRV000924,Water pipeline is leaking,Water Supply,Andhra Pradesh,Guntur,2025-08-04,2025-08-11,Resolved,Medium,7,3,Email,2025,8,August,3,Monday,1,0
+GRV000925,Delay in new electricity connection,Electricity,Andhra Pradesh,Kurnool,2025-12-20,2025-12-24,Resolved,Low,4,2,Mobile App,2025,12,December,4,Saturday,1,0
+GRV000926,Delay in scholarship payment,Education,Andhra Pradesh,Anantapur,2025-01-15,2025-02-10,Resolved,High,26,3,Walk-in,2025,1,January,1,Wednesday,1,1
+GRV000927,Bus service unavailable in rural area,Transport,Andhra Pradesh,Visakhapatnam,2025-05-03,,In Progress,High,,,Helpline,2025,5,May,2,Saturday,0,1
+GRV000928,Medicines unavailable at government hospital,Healthcare,Maharashtra,Mumbai Suburban,2025-08-13,,Pending,Medium,,,Walk-in,2025,8,August,3,Wednesday,0,0
+GRV000929,Frequent power cuts in our area,Electricity,Andhra Pradesh,Anantapur,2025-07-13,2025-08-08,Resolved,High,26,2,Web Portal,2025,7,July,3,Sunday,1,1
+GRV000930,Low water pressure in residential area,Water Supply,Andhra Pradesh,Guntur,2025-11-09,2025-11-27,Resolved,Low,18,1,Web Portal,2025,11,November,4,Sunday,1,0
+GRV000931,Bus stop requires maintenance,Transport,Tamil Nadu,Chennai,2025-11-13,,Pending,Low,,,Walk-in,2025,11,November,4,Thursday,0,0
+GRV000932,Low water pressure in residential area,Water Supply,Tamil Nadu,Salem,2025-08-08,,Pending,Medium,,,Helpline,2025,8,August,3,Friday,0,0
+GRV000933,Low water pressure in residential area,Water Supply,Maharashtra,Thane,2025-10-28,2025-11-20,Resolved,Low,23,1,Walk-in,2025,10,October,4,Tuesday,1,0
+GRV000934,Poor facilities at government hospital,Healthcare,Telangana,Khammam,2025-05-12,2025-05-27,Resolved,Medium,15,2,Walk-in,2025,5,May,2,Monday,1,0
+GRV000935,Long waiting time at public hospital,Healthcare,Andhra Pradesh,Anantapur,2025-03-07,2025-03-17,Resolved,Medium,10,5,Helpline,2025,3,March,1,Friday,1,0
+GRV000936,Potholes are causing traffic problems,Municipal Services,Tamil Nadu,Madurai,2025-11-05,2025-11-22,Resolved,Medium,17,5,Web Portal,2025,11,November,4,Wednesday,1,0
+GRV000937,Road is damaged and needs repair,Municipal Services,Telangana,Khammam,2025-10-14,,Pending,Medium,,,Mobile App,2025,10,October,4,Tuesday,0,0
+GRV000938,Long waiting time at public hospital,Healthcare,Andhra Pradesh,Guntur,2025-04-07,2025-04-27,Resolved,Medium,20,3,Email,2025,4,April,2,Monday,1,0
+GRV000939,Classroom facilities are inadequate,Education,Karnataka,Dharwad,2025-06-18,2025-07-04,Resolved,Medium,16,2,Web Portal,2025,6,June,2,Wednesday,1,0
+GRV000940,Water pipeline is leaking,Water Supply,Telangana,Nizamabad,2025-11-16,2025-12-12,Resolved,Medium,26,4,Helpline,2025,11,November,4,Sunday,1,0
+GRV000941,Medical equipment is not functioning,Healthcare,Telangana,Hyderabad,2025-07-05,2025-07-09,Resolved,Medium,4,2,Walk-in,2025,7,July,3,Saturday,1,0
+GRV000942,Bus stop requires maintenance,Transport,Telangana,Khammam,2025-07-04,2025-07-14,Resolved,Low,10,2,Mobile App,2025,7,July,3,Friday,1,0
+GRV000943,Doctors unavailable at health centre,Healthcare,Telangana,Karimnagar,2025-10-11,2025-11-07,Resolved,Low,27,3,Mobile App,2025,10,October,4,Saturday,1,0
+GRV000944,Frequent power cuts in our area,Electricity,Telangana,Nizamabad,2025-12-02,,Pending,Low,,,Mobile App,2025,12,December,4,Tuesday,0,0
+GRV000945,Bus stop requires maintenance,Transport,Telangana,Karimnagar,2025-07-10,2025-08-08,Resolved,High,29,4,Walk-in,2025,7,July,3,Thursday,1,1
+GRV000946,Frequent power cuts in our area,Electricity,Telangana,Warangal,2025-04-08,2025-04-19,Resolved,Medium,11,5,Helpline,2025,4,April,2,Tuesday,1,0
+GRV000947,Land records require correction,Revenue Services,Andhra Pradesh,Chittoor,2025-10-28,2025-11-08,Resolved,Medium,11,2,Mobile App,2025,10,October,4,Tuesday,1,0
+GRV000948,Contaminated water is being supplied,Water Supply,Telangana,Khammam,2025-10-27,,Pending,Low,,,Web Portal,2025,10,October,4,Monday,0,0
+GRV000949,Street cleaning is not performed,Sanitation,Andhra Pradesh,Kurnool,2025-09-18,2025-09-30,Resolved,High,12,4,Walk-in,2025,9,September,3,Thursday,1,1
+GRV000950,Public toilets are not maintained,Sanitation,Karnataka,Belagavi,2025-09-27,2025-10-13,Resolved,High,16,3,Email,2025,9,September,3,Saturday,1,1
+GRV000951,Revenue application is not processed,Revenue Services,Andhra Pradesh,Kurnool,2025-04-23,,Pending,Medium,,,Mobile App,2025,4,April,2,Wednesday,0,0
+GRV000952,Land records require correction,Revenue Services,Karnataka,Dharwad,2025-07-13,2025-07-22,Resolved,High,9,5,Helpline,2025,7,July,3,Sunday,1,1
+GRV000953,Electricity transformer is damaged,Electricity,Andhra Pradesh,Guntur,2025-08-16,2025-08-31,Resolved,Low,15,5,Web Portal,2025,8,August,3,Saturday,1,0
+GRV000954,Textbooks have not been distributed,Education,Tamil Nadu,Salem,2025-08-10,2025-08-19,Resolved,High,9,4,Helpline,2025,8,August,3,Sunday,1,1
+GRV000955,Water pipeline is leaking,Water Supply,Tamil Nadu,Coimbatore,2025-05-16,2025-05-26,Resolved,Medium,10,5,Web Portal,2025,5,May,2,Friday,1,0
+GRV000956,Incorrect electricity bill received,Electricity,Telangana,Hyderabad,2025-03-02,2025-03-13,Resolved,Low,11,2,Mobile App,2025,3,March,1,Sunday,1,0
+GRV000957,Delay in scholarship payment,Education,Karnataka,Belagavi,2025-04-08,,Pending,Critical,,,Walk-in,2025,4,April,2,Tuesday,0,1
+GRV000958,Public buses are frequently delayed,Transport,Karnataka,Belagavi,2025-06-27,,Pending,Medium,,,Email,2025,6,June,2,Friday,0,0
+GRV000959,Low water pressure in residential area,Water Supply,Maharashtra,Nagpur,2025-07-23,2025-08-08,Resolved,High,16,2,Mobile App,2025,7,July,3,Wednesday,1,1
+GRV000960,Waste is dumped in residential area,Sanitation,Karnataka,Bengaluru Urban,2025-06-10,,Pending,Medium,,,Email,2025,6,June,2,Tuesday,0,0
+GRV000961,Medical equipment is not functioning,Healthcare,Tamil Nadu,Tiruchirappalli,2025-01-16,2025-01-26,Resolved,Medium,10,1,Mobile App,2025,1,January,1,Thursday,1,0
+GRV000962,Drainage system is blocked,Sanitation,Karnataka,Mysuru,2025-08-03,2025-08-13,Resolved,High,10,3,Walk-in,2025,8,August,3,Sunday,1,1
+GRV000963,Irregular drinking water supply,Water Supply,Andhra Pradesh,Kurnool,2025-03-20,,In Progress,Critical,,,Walk-in,2025,3,March,1,Thursday,0,1
+GRV000964,Property records are incorrect,Revenue Services,Telangana,Nizamabad,2025-02-02,2025-02-13,Resolved,Low,11,5,Web Portal,2025,2,February,1,Sunday,1,0
+GRV000965,Drainage system is blocked,Sanitation,Andhra Pradesh,Kurnool,2025-02-23,2025-03-11,Resolved,Low,16,1,Walk-in,2025,2,February,1,Sunday,1,0
+GRV000966,Potholes are causing traffic problems,Municipal Services,Andhra Pradesh,Visakhapatnam,2025-05-26,2025-05-29,Resolved,Medium,3,4,Walk-in,2025,5,May,2,Monday,1,0
+GRV000967,Contaminated water is being supplied,Water Supply,Maharashtra,Pune,2025-03-29,2025-04-04,Resolved,High,6,1,Email,2025,3,March,1,Saturday,1,1
+GRV000968,Drainage infrastructure is damaged,Municipal Services,Tamil Nadu,Salem,2025-02-05,2025-02-10,Resolved,High,5,2,Mobile App,2025,2,February,1,Wednesday,1,1
+GRV000969,Bus stop requires maintenance,Transport,Tamil Nadu,Coimbatore,2025-11-06,2025-11-23,Resolved,Medium,17,4,Mobile App,2025,11,November,4,Thursday,1,0
+GRV000970,Bus service unavailable in rural area,Transport,Andhra Pradesh,Kurnool,2025-08-17,2025-09-03,Resolved,Medium,17,3,Mobile App,2025,8,August,3,Sunday,1,0
+GRV000971,Waste is dumped in residential area,Sanitation,Tamil Nadu,Tiruchirappalli,2025-01-21,,Pending,Medium,,,Email,2025,1,January,1,Tuesday,0,0
+GRV000972,Delay in scholarship payment,Education,Tamil Nadu,Tiruchirappalli,2025-03-31,2025-04-24,Resolved,Low,24,4,Walk-in,2025,3,March,1,Monday,1,0
+GRV000973,Waste is dumped in residential area,Sanitation,Telangana,Khammam,2025-02-18,2025-03-19,Resolved,High,29,2,Mobile App,2025,2,February,1,Tuesday,1,1
+GRV000974,Incorrect public transport fare charged,Transport,Karnataka,Bengaluru Urban,2025-12-24,,Pending,High,,,Email,2025,12,December,4,Wednesday,0,1
+GRV000975,Revenue application is not processed,Revenue Services,Andhra Pradesh,Guntur,2025-02-09,,Pending,Medium,,,Helpline,2025,2,February,1,Sunday,0,0
+GRV000976,Property records are incorrect,Revenue Services,Telangana,Karimnagar,2025-04-17,2025-05-08,Resolved,Medium,21,4,Web Portal,2025,4,April,2,Thursday,1,0
+GRV000977,Delay in issuing caste certificate,Revenue Services,Tamil Nadu,Coimbatore,2025-07-23,2025-08-03,Resolved,Medium,11,4,Mobile App,2025,7,July,3,Wednesday,1,0
+GRV000978,Waste is dumped in residential area,Sanitation,Andhra Pradesh,Anantapur,2025-10-08,2025-10-13,Resolved,High,5,4,Email,2025,10,October,4,Wednesday,1,1
+GRV000979,Bus service unavailable in rural area,Transport,Telangana,Hyderabad,2025-11-07,2025-12-01,Resolved,Medium,24,4,Walk-in,2025,11,November,4,Friday,1,0
+GRV000980,Road is damaged and needs repair,Municipal Services,Andhra Pradesh,Guntur,2025-03-20,2025-04-18,Resolved,Low,29,5,Web Portal,2025,3,March,1,Thursday,1,0
+GRV000981,Medical equipment is not functioning,Healthcare,Andhra Pradesh,Chittoor,2025-11-25,2025-12-08,Resolved,Medium,13,3,Web Portal,2025,11,November,4,Tuesday,1,0
+GRV000982,Garbage is not collected regularly,Sanitation,Maharashtra,Pune,2025-01-25,,Pending,High,,,Mobile App,2025,1,January,1,Saturday,0,1
+GRV000983,Teachers unavailable at government school,Education,Telangana,Hyderabad,2025-01-09,2025-02-05,Resolved,Critical,27,2,Helpline,2025,1,January,1,Thursday,1,1
+GRV000984,Electricity transformer is damaged,Electricity,Andhra Pradesh,Kurnool,2025-03-27,2025-04-07,Resolved,Medium,11,5,Helpline,2025,3,March,1,Thursday,1,0
+GRV000985,Poor facilities at government hospital,Healthcare,Telangana,Khammam,2025-07-22,,In Progress,Low,,,Mobile App,2025,7,July,3,Tuesday,0,0
+GRV000986,Incorrect electricity bill received,Electricity,Karnataka,Mysuru,2025-01-08,2025-01-15,Resolved,Medium,7,4,Email,2025,1,January,1,Wednesday,1,0
+GRV000987,Medicines unavailable at government hospital,Healthcare,Karnataka,Shivamogga,2025-07-08,2025-07-18,Resolved,High,10,5,Email,2025,7,July,3,Tuesday,1,1
+GRV000988,Garbage is not collected regularly,Sanitation,Maharashtra,Mumbai Suburban,2025-03-29,2025-04-19,Resolved,Low,21,4,Helpline,2025,3,March,1,Saturday,1,0
+GRV000989,Illegal construction in residential area,Municipal Services,Telangana,Karimnagar,2025-12-08,2025-12-27,Resolved,Medium,19,4,Walk-in,2025,12,December,4,Monday,1,0
+GRV000990,Revenue application is not processed,Revenue Services,Telangana,Khammam,2025-10-28,,Pending,Low,,,Web Portal,2025,10,October,4,Tuesday,0,0
+GRV000991,Incorrect electricity bill received,Electricity,Telangana,Nizamabad,2025-05-05,2025-05-21,Resolved,Low,16,3,Helpline,2025,5,May,2,Monday,1,0
+GRV000992,Long waiting time at public hospital,Healthcare,Tamil Nadu,Coimbatore,2025-11-25,2025-12-10,Resolved,High,15,3,Walk-in,2025,11,November,4,Tuesday,1,1
+GRV000993,Illegal construction in residential area,Municipal Services,Karnataka,Bengaluru Urban,2025-09-24,,Pending,Medium,,,Helpline,2025,9,September,3,Wednesday,0,0
+GRV000994,Water pipeline is leaking,Water Supply,Karnataka,Belagavi,2025-05-05,2025-05-31,Resolved,Low,26,2,Mobile App,2025,5,May,2,Monday,1,0
+GRV000995,Revenue application is not processed,Revenue Services,Karnataka,Mysuru,2025-08-15,2025-08-18,Resolved,Low,3,2,Email,2025,8,August,3,Friday,1,0
+GRV000996,Water pipeline is leaking,Water Supply,Telangana,Warangal,2025-02-16,2025-02-24,Resolved,Medium,8,5,Mobile App,2025,2,February,1,Sunday,1,0
+GRV000997,Street lights are not working,Electricity,Tamil Nadu,Madurai,2025-03-26,,Pending,Low,,,Mobile App,2025,3,March,1,Wednesday,0,0
+GRV000998,Doctors unavailable at health centre,Healthcare,Karnataka,Shivamogga,2025-08-18,,In Progress,Low,,,Email,2025,8,August,3,Monday,0,0
+GRV000999,Incorrect electricity bill received,Electricity,Tamil Nadu,Salem,2025-03-27,2025-04-20,Resolved,Medium,24,4,Walk-in,2025,3,March,1,Thursday,1,0
+GRV001000,Public park requires maintenance,Municipal Services,Andhra Pradesh,Visakhapatnam,2025-08-07,,Pending,High,,,Helpline,2025,8,August,3,Thursday,0,1

@@ -1,0 +1,31 @@
+{
+    "project": "JanSeva AI",
+    "model_name": "Linear SVM",
+    "dataset_type": "Synthetic",
+    "training_records": 1920,
+    "testing_records": 480,
+    "training_template_groups": 96,
+    "testing_template_groups": 24,
+    "departments": [
+        "Education",
+        "Electricity",
+        "Healthcare",
+        "Municipal Services",
+        "Revenue Services",
+        "Sanitation",
+        "Transport",
+        "Water Supply"
+    ],
+    "validation_f1": 0.7485497811459639,
+    "test_metrics": {
+        "Model": "Linear SVM",
+        "Test_Accuracy": 0.75,
+        "Test_Precision_Macro": 0.7585246116859712,
+        "Test_Recall_Macro": 0.75,
+        "Test_F1_Macro": 0.7314209157897897
+    },
+    "random_state": 42,
+    "sklearn_version": "1.9.1",
+    "supports_probability": false,
+    "limitations": "Trained on synthetic complaint templates. Not validated for real government deployment."
+}

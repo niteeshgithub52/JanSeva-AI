@@ -1,0 +1,481 @@
+Complaint_ID,Template_Group,Department
+NLP001979,revenue_services_09,Revenue Services
+NLP000135,water_supply_07,Water Supply
+NLP001290,transport_05,Transport
+NLP001908,revenue_services_06,Revenue Services
+NLP001522,education_02,Education
+NLP000519,electricity_11,Electricity
+NLP000975,healthcare_04,Healthcare
+NLP001674,education_09,Education
+NLP001436,transport_12,Transport
+NLP000963,healthcare_04,Healthcare
+NLP002322,sanitation_12,Sanitation
+NLP001666,education_09,Education
+NLP000556,electricity_13,Electricity
+NLP000875,municipal_services_14,Municipal Services
+NLP001128,healthcare_12,Healthcare
+NLP001540,education_02,Education
+NLP001434,transport_12,Transport
+NLP000887,municipal_services_15,Municipal Services
+NLP001969,revenue_services_09,Revenue Services
+NLP000870,municipal_services_14,Municipal Services
+NLP000810,municipal_services_11,Municipal Services
+NLP001668,education_09,Education
+NLP001628,education_07,Education
+NLP001906,revenue_services_06,Revenue Services
+NLP000980,healthcare_04,Healthcare
+NLP001138,healthcare_12,Healthcare
+NLP002286,sanitation_10,Sanitation
+NLP001129,healthcare_12,Healthcare
+NLP001871,revenue_services_04,Revenue Services
+NLP001964,revenue_services_09,Revenue Services
+NLP001488,transport_15,Transport
+NLP001160,healthcare_13,Healthcare
+NLP000297,water_supply_15,Water Supply
+NLP001531,education_02,Education
+NLP000820,municipal_services_11,Municipal Services
+NLP000097,water_supply_05,Water Supply
+NLP000283,water_supply_15,Water Supply
+NLP001487,transport_15,Transport
+NLP002176,sanitation_04,Sanitation
+NLP000510,electricity_11,Electricity
+NLP000545,electricity_13,Electricity
+NLP000125,water_supply_07,Water Supply
+NLP000882,municipal_services_15,Municipal Services
+NLP001912,revenue_services_06,Revenue Services
+NLP000555,electricity_13,Electricity
+NLP001870,revenue_services_04,Revenue Services
+NLP001139,healthcare_12,Healthcare
+NLP001865,revenue_services_04,Revenue Services
+NLP000966,healthcare_04,Healthcare
+NLP001966,revenue_services_09,Revenue Services
+NLP000292,water_supply_15,Water Supply
+NLP001421,transport_12,Transport
+NLP000300,water_supply_15,Water Supply
+NLP002295,sanitation_10,Sanitation
+NLP000085,water_supply_05,Water Supply
+NLP001880,revenue_services_04,Revenue Services
+NLP001977,revenue_services_09,Revenue Services
+NLP000291,water_supply_15,Water Supply
+NLP001875,revenue_services_04,Revenue Services
+NLP000862,municipal_services_14,Municipal Services
+NLP001536,education_02,Education
+NLP000801,municipal_services_11,Municipal Services
+NLP000136,water_supply_07,Water Supply
+NLP000890,municipal_services_15,Municipal Services
+NLP000974,healthcare_04,Healthcare
+NLP000290,water_supply_15,Water Supply
+NLP000874,municipal_services_14,Municipal Services
+NLP000129,water_supply_07,Water Supply
+NLP001495,transport_15,Transport
+NLP000811,municipal_services_11,Municipal Services
+NLP000509,electricity_11,Electricity
+NLP001630,education_07,Education
+NLP000508,electricity_11,Electricity
+NLP002168,sanitation_04,Sanitation
+NLP000299,water_supply_15,Water Supply
+NLP000582,electricity_15,Electricity
+NLP001967,revenue_services_09,Revenue Services
+NLP002175,sanitation_04,Sanitation
+NLP001293,transport_05,Transport
+NLP000282,water_supply_15,Water Supply
+NLP001868,revenue_services_04,Revenue Services
+NLP000977,healthcare_04,Healthcare
+NLP000893,municipal_services_15,Municipal Services
+NLP000121,water_supply_07,Water Supply
+NLP000284,water_supply_15,Water Supply
+NLP001437,transport_12,Transport
+NLP000600,electricity_15,Electricity
+NLP001905,revenue_services_06,Revenue Services
+NLP001428,transport_12,Transport
+NLP001976,revenue_services_09,Revenue Services
+NLP000287,water_supply_15,Water Supply
+NLP001438,transport_12,Transport
+NLP002300,sanitation_10,Sanitation
+NLP000583,electricity_15,Electricity
+NLP000597,electricity_15,Electricity
+NLP000298,water_supply_15,Water Supply
+NLP000100,water_supply_05,Water Supply
+NLP000884,municipal_services_15,Municipal Services
+NLP001494,transport_15,Transport
+NLP000512,electricity_11,Electricity
+NLP000808,municipal_services_11,Municipal Services
+NLP002294,sanitation_10,Sanitation
+NLP000549,electricity_13,Electricity
+NLP000288,water_supply_15,Water Supply
+NLP000515,electricity_11,Electricity
+NLP001500,transport_15,Transport
+NLP001282,transport_05,Transport
+NLP000599,electricity_15,Electricity
+NLP000964,healthcare_04,Healthcare
+NLP000122,water_supply_07,Water Supply
+NLP001152,healthcare_13,Healthcare
+NLP001133,healthcare_12,Healthcare
+NLP000809,municipal_services_11,Municipal Services
+NLP001481,transport_15,Transport
+NLP000592,electricity_15,Electricity
+NLP002296,sanitation_10,Sanitation
+NLP000553,electricity_13,Electricity
+NLP000088,water_supply_05,Water Supply
+NLP002162,sanitation_04,Sanitation
+NLP000544,electricity_13,Electricity
+NLP000965,healthcare_04,Healthcare
+NLP000501,electricity_11,Electricity
+NLP001422,transport_12,Transport
+NLP000558,electricity_13,Electricity
+NLP000880,municipal_services_14,Municipal Services
+NLP000591,electricity_15,Electricity
+NLP000520,electricity_11,Electricity
+NLP000507,electricity_11,Electricity
+NLP001125,healthcare_12,Healthcare
+NLP000084,water_supply_05,Water Supply
+NLP002166,sanitation_04,Sanitation
+NLP002171,sanitation_04,Sanitation
+NLP001526,education_02,Education
+NLP001965,revenue_services_09,Revenue Services
+NLP000863,municipal_services_14,Municipal Services
+NLP001916,revenue_services_06,Revenue Services
+NLP001134,healthcare_12,Healthcare
+NLP000586,electricity_15,Electricity
+NLP000295,water_supply_15,Water Supply
+NLP000589,electricity_15,Electricity
+NLP001877,revenue_services_04,Revenue Services
+NLP000803,municipal_services_11,Municipal Services
+NLP001911,revenue_services_06,Revenue Services
+NLP001147,healthcare_13,Healthcare
+NLP000557,electricity_13,Electricity
+NLP001288,transport_05,Transport
+NLP002290,sanitation_10,Sanitation
+NLP000092,water_supply_05,Water Supply
+NLP000868,municipal_services_14,Municipal Services
+NLP000818,municipal_services_11,Municipal Services
+NLP001901,revenue_services_06,Revenue Services
+NLP001294,transport_05,Transport
+NLP002324,sanitation_12,Sanitation
+NLP001904,revenue_services_06,Revenue Services
+NLP000124,water_supply_07,Water Supply
+NLP000892,municipal_services_15,Municipal Services
+NLP002335,sanitation_12,Sanitation
+NLP002282,sanitation_10,Sanitation
+NLP001533,education_02,Education
+NLP000962,healthcare_04,Healthcare
+NLP001978,revenue_services_09,Revenue Services
+NLP002174,sanitation_04,Sanitation
+NLP001122,healthcare_12,Healthcare
+NLP001132,healthcare_12,Healthcare
+NLP000506,electricity_11,Electricity
+NLP001286,transport_05,Transport
+NLP001524,education_02,Education
+NLP000979,healthcare_04,Healthcare
+NLP001961,revenue_services_09,Revenue Services
+NLP001869,revenue_services_04,Revenue Services
+NLP000584,electricity_15,Electricity
+NLP001919,revenue_services_06,Revenue Services
+NLP001289,transport_05,Transport
+NLP001971,revenue_services_09,Revenue Services
+NLP002332,sanitation_12,Sanitation
+NLP000889,municipal_services_15,Municipal Services
+NLP000585,electricity_15,Electricity
+NLP000293,water_supply_15,Water Supply
+NLP001623,education_07,Education
+NLP001527,education_02,Education
+NLP001863,revenue_services_04,Revenue Services
+NLP000894,municipal_services_15,Municipal Services
+NLP002328,sanitation_12,Sanitation
+NLP002167,sanitation_04,Sanitation
+NLP001980,revenue_services_09,Revenue Services
+NLP000813,municipal_services_11,Municipal Services
+NLP001667,education_09,Education
+NLP001963,revenue_services_09,Revenue Services
+NLP000594,electricity_15,Electricity
+NLP001673,education_09,Education
+NLP001498,transport_15,Transport
+NLP000137,water_supply_07,Water Supply
+NLP002323,sanitation_12,Sanitation
+NLP002281,sanitation_10,Sanitation
+NLP001968,revenue_services_09,Revenue Services
+NLP000817,municipal_services_11,Municipal Services
+NLP001538,education_02,Education
+NLP000866,municipal_services_14,Municipal Services
+NLP001633,education_07,Education
+NLP001284,transport_05,Transport
+NLP001299,transport_05,Transport
+NLP000807,municipal_services_11,Municipal Services
+NLP001492,transport_15,Transport
+NLP001300,transport_05,Transport
+NLP000819,municipal_services_11,Municipal Services
+NLP001879,revenue_services_04,Revenue Services
+NLP001135,healthcare_12,Healthcare
+NLP001914,revenue_services_06,Revenue Services
+NLP001126,healthcare_12,Healthcare
+NLP001136,healthcare_12,Healthcare
+NLP001430,transport_12,Transport
+NLP000552,electricity_13,Electricity
+NLP001670,education_09,Education
+NLP000593,electricity_15,Electricity
+NLP001287,transport_05,Transport
+NLP001291,transport_05,Transport
+NLP000514,electricity_11,Electricity
+NLP000082,water_supply_05,Water Supply
+NLP002180,sanitation_04,Sanitation
+NLP001876,revenue_services_04,Revenue Services
+NLP001144,healthcare_13,Healthcare
+NLP001534,education_02,Education
+NLP000087,water_supply_05,Water Supply
+NLP001423,transport_12,Transport
+NLP000590,electricity_15,Electricity
+NLP000286,water_supply_15,Water Supply
+NLP001622,education_07,Education
+NLP001661,education_09,Education
+NLP001671,education_09,Education
+NLP000967,healthcare_04,Healthcare
+NLP001675,education_09,Education
+NLP001678,education_09,Education
+NLP002283,sanitation_10,Sanitation
+NLP001621,education_07,Education
+NLP001431,transport_12,Transport
+NLP000969,healthcare_04,Healthcare
+NLP000814,municipal_services_11,Municipal Services
+NLP001910,revenue_services_06,Revenue Services
+NLP001874,revenue_services_04,Revenue Services
+NLP000127,water_supply_07,Water Supply
+NLP000888,municipal_services_15,Municipal Services
+NLP001862,revenue_services_04,Revenue Services
+NLP001158,healthcare_13,Healthcare
+NLP000872,municipal_services_14,Municipal Services
+NLP001669,education_09,Education
+NLP000130,water_supply_07,Water Supply
+NLP001872,revenue_services_04,Revenue Services
+NLP001285,transport_05,Transport
+NLP002327,sanitation_12,Sanitation
+NLP001491,transport_15,Transport
+NLP000865,municipal_services_14,Municipal Services
+NLP000517,electricity_11,Electricity
+NLP000598,electricity_15,Electricity
+NLP000289,water_supply_15,Water Supply
+NLP001121,healthcare_12,Healthcare
+NLP000550,electricity_13,Electricity
+NLP001489,transport_15,Transport
+NLP000554,electricity_13,Electricity
+NLP001484,transport_15,Transport
+NLP002177,sanitation_04,Sanitation
+NLP002298,sanitation_10,Sanitation
+NLP000296,water_supply_15,Water Supply
+NLP000089,water_supply_05,Water Supply
+NLP000132,water_supply_07,Water Supply
+NLP001424,transport_12,Transport
+NLP001873,revenue_services_04,Revenue Services
+NLP001878,revenue_services_04,Revenue Services
+NLP001624,education_07,Education
+NLP000898,municipal_services_15,Municipal Services
+NLP001973,revenue_services_09,Revenue Services
+NLP000139,water_supply_07,Water Supply
+NLP000559,electricity_13,Electricity
+NLP000140,water_supply_07,Water Supply
+NLP000504,electricity_11,Electricity
+NLP001640,education_07,Education
+NLP001629,education_07,Education
+NLP001917,revenue_services_06,Revenue Services
+NLP000548,electricity_13,Electricity
+NLP000543,electricity_13,Electricity
+NLP000899,municipal_services_15,Municipal Services
+NLP001663,education_09,Education
+NLP001974,revenue_services_09,Revenue Services
+NLP001676,education_09,Education
+NLP000595,electricity_15,Electricity
+NLP001638,education_07,Education
+NLP001539,education_02,Education
+NLP000812,municipal_services_11,Municipal Services
+NLP000086,water_supply_05,Water Supply
+NLP002293,sanitation_10,Sanitation
+NLP001915,revenue_services_06,Revenue Services
+NLP001972,revenue_services_09,Revenue Services
+NLP001281,transport_05,Transport
+NLP000804,municipal_services_11,Municipal Services
+NLP001145,healthcare_13,Healthcare
+NLP001429,transport_12,Transport
+NLP001490,transport_15,Transport
+NLP001427,transport_12,Transport
+NLP000093,water_supply_05,Water Supply
+NLP000281,water_supply_15,Water Supply
+NLP002173,sanitation_04,Sanitation
+NLP000126,water_supply_07,Water Supply
+NLP000546,electricity_13,Electricity
+NLP001425,transport_12,Transport
+NLP000138,water_supply_07,Water Supply
+NLP000900,municipal_services_15,Municipal Services
+NLP000133,water_supply_07,Water Supply
+NLP000081,water_supply_05,Water Supply
+NLP000542,electricity_13,Electricity
+NLP001962,revenue_services_09,Revenue Services
+NLP000098,water_supply_05,Water Supply
+NLP001627,education_07,Education
+NLP000806,municipal_services_11,Municipal Services
+NLP000095,water_supply_05,Water Supply
+NLP002284,sanitation_10,Sanitation
+NLP001918,revenue_services_06,Revenue Services
+NLP000083,water_supply_05,Water Supply
+NLP001482,transport_15,Transport
+NLP000518,electricity_11,Electricity
+NLP001867,revenue_services_04,Revenue Services
+NLP001634,education_07,Education
+NLP002291,sanitation_10,Sanitation
+NLP001143,healthcare_13,Healthcare
+NLP002299,sanitation_10,Sanitation
+NLP000883,municipal_services_15,Municipal Services
+NLP000502,electricity_11,Electricity
+NLP000869,municipal_services_14,Municipal Services
+NLP001146,healthcare_13,Healthcare
+NLP001432,transport_12,Transport
+NLP000968,healthcare_04,Healthcare
+NLP000971,healthcare_04,Healthcare
+NLP001537,education_02,Education
+NLP001903,revenue_services_06,Revenue Services
+NLP002292,sanitation_10,Sanitation
+NLP001426,transport_12,Transport
+NLP002331,sanitation_12,Sanitation
+NLP000886,municipal_services_15,Municipal Services
+NLP000815,municipal_services_11,Municipal Services
+NLP000134,water_supply_07,Water Supply
+NLP001141,healthcare_13,Healthcare
+NLP001433,transport_12,Transport
+NLP001902,revenue_services_06,Revenue Services
+NLP001532,education_02,Education
+NLP000505,electricity_11,Electricity
+NLP000895,municipal_services_15,Municipal Services
+NLP002339,sanitation_12,Sanitation
+NLP001150,healthcare_13,Healthcare
+NLP000091,water_supply_05,Water Supply
+NLP000876,municipal_services_14,Municipal Services
+NLP002338,sanitation_12,Sanitation
+NLP001156,healthcare_13,Healthcare
+NLP000511,electricity_11,Electricity
+NLP001672,education_09,Education
+NLP002178,sanitation_04,Sanitation
+NLP001677,education_09,Education
+NLP000588,electricity_15,Electricity
+NLP001157,healthcare_13,Healthcare
+NLP002165,sanitation_04,Sanitation
+NLP001493,transport_15,Transport
+NLP000891,municipal_services_15,Municipal Services
+NLP001913,revenue_services_06,Revenue Services
+NLP000885,municipal_services_15,Municipal Services
+NLP000596,electricity_15,Electricity
+NLP001297,transport_05,Transport
+NLP000873,municipal_services_14,Municipal Services
+NLP000867,municipal_services_14,Municipal Services
+NLP002330,sanitation_12,Sanitation
+NLP002326,sanitation_12,Sanitation
+NLP002287,sanitation_10,Sanitation
+NLP000978,healthcare_04,Healthcare
+NLP001123,healthcare_12,Healthcare
+NLP002288,sanitation_10,Sanitation
+NLP002164,sanitation_04,Sanitation
+NLP002179,sanitation_04,Sanitation
+NLP001525,education_02,Education
+NLP001626,education_07,Education
+NLP000970,healthcare_04,Healthcare
+NLP000090,water_supply_05,Water Supply
+NLP001631,education_07,Education
+NLP000285,water_supply_15,Water Supply
+NLP001866,revenue_services_04,Revenue Services
+NLP002169,sanitation_04,Sanitation
+NLP002329,sanitation_12,Sanitation
+NLP001499,transport_15,Transport
+NLP000896,municipal_services_15,Municipal Services
+NLP002333,sanitation_12,Sanitation
+NLP000516,electricity_11,Electricity
+NLP000802,municipal_services_11,Municipal Services
+NLP001124,healthcare_12,Healthcare
+NLP001861,revenue_services_04,Revenue Services
+NLP002285,sanitation_10,Sanitation
+NLP001636,education_07,Education
+NLP000551,electricity_13,Electricity
+NLP000094,water_supply_05,Water Supply
+NLP001680,education_09,Education
+NLP000581,electricity_15,Electricity
+NLP001296,transport_05,Transport
+NLP000897,municipal_services_15,Municipal Services
+NLP001909,revenue_services_06,Revenue Services
+NLP001625,education_07,Education
+NLP000560,electricity_13,Electricity
+NLP001142,healthcare_13,Healthcare
+NLP000513,electricity_11,Electricity
+NLP001665,education_09,Education
+NLP001151,healthcare_13,Healthcare
+NLP001975,revenue_services_09,Revenue Services
+NLP000877,municipal_services_14,Municipal Services
+NLP001127,healthcare_12,Healthcare
+NLP001149,healthcare_13,Healthcare
+NLP001907,revenue_services_06,Revenue Services
+NLP000972,healthcare_04,Healthcare
+NLP000128,water_supply_07,Water Supply
+NLP001140,healthcare_12,Healthcare
+NLP000547,electricity_13,Electricity
+NLP002163,sanitation_04,Sanitation
+NLP001159,healthcare_13,Healthcare
+NLP002172,sanitation_04,Sanitation
+NLP001528,education_02,Education
+NLP002340,sanitation_12,Sanitation
+NLP002297,sanitation_10,Sanitation
+NLP002336,sanitation_12,Sanitation
+NLP000878,municipal_services_14,Municipal Services
+NLP001920,revenue_services_06,Revenue Services
+NLP000099,water_supply_05,Water Supply
+NLP000587,electricity_15,Electricity
+NLP001155,healthcare_13,Healthcare
+NLP000881,municipal_services_15,Municipal Services
+NLP002337,sanitation_12,Sanitation
+NLP001635,education_07,Education
+NLP001439,transport_12,Transport
+NLP001970,revenue_services_09,Revenue Services
+NLP001535,education_02,Education
+NLP001148,healthcare_13,Healthcare
+NLP000294,water_supply_15,Water Supply
+NLP000123,water_supply_07,Water Supply
+NLP001440,transport_12,Transport
+NLP002334,sanitation_12,Sanitation
+NLP001154,healthcare_13,Healthcare
+NLP001662,education_09,Education
+NLP002161,sanitation_04,Sanitation
+NLP001637,education_07,Education
+NLP001292,transport_05,Transport
+NLP002289,sanitation_10,Sanitation
+NLP001521,education_02,Education
+NLP001137,healthcare_12,Healthcare
+NLP002321,sanitation_12,Sanitation
+NLP001632,education_07,Education
+NLP001435,transport_12,Transport
+NLP001283,transport_05,Transport
+NLP000973,healthcare_04,Healthcare
+NLP001497,transport_15,Transport
+NLP001530,education_02,Education
+NLP001664,education_09,Education
+NLP000541,electricity_13,Electricity
+NLP001679,education_09,Education
+NLP000096,water_supply_05,Water Supply
+NLP000864,municipal_services_14,Municipal Services
+NLP001485,transport_15,Transport
+NLP000871,municipal_services_14,Municipal Services
+NLP001486,transport_15,Transport
+NLP000961,healthcare_04,Healthcare
+NLP000805,municipal_services_11,Municipal Services
+NLP000503,electricity_11,Electricity
+NLP001864,revenue_services_04,Revenue Services
+NLP001523,education_02,Education
+NLP001496,transport_15,Transport
+NLP001153,healthcare_13,Healthcare
+NLP000879,municipal_services_14,Municipal Services
+NLP000816,municipal_services_11,Municipal Services
+NLP001130,healthcare_12,Healthcare
+NLP001298,transport_05,Transport
+NLP001529,education_02,Education
+NLP000976,healthcare_04,Healthcare
+NLP002325,sanitation_12,Sanitation
+NLP000131,water_supply_07,Water Supply
+NLP001483,transport_15,Transport
+NLP002170,sanitation_04,Sanitation
+NLP001639,education_07,Education
+NLP001131,healthcare_12,Healthcare
+NLP001295,transport_05,Transport
+NLP000861,municipal_services_14,Municipal Services

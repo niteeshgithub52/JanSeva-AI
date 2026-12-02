@@ -1,0 +1,7 @@
+{
+    "Model": "Linear SVM",
+    "Test_Accuracy": 0.75,
+    "Test_Precision_Macro": 0.7585246116859712,
+    "Test_Recall_Macro": 0.75,
+    "Test_F1_Macro": 0.7314209157897897
+}

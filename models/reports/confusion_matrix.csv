@@ -1,0 +1,9 @@
+,Education,Electricity,Healthcare,Municipal Services,Revenue Services,Sanitation,Transport,Water Supply
+Education,40,0,0,0,20,0,0,0
+Electricity,0,60,0,0,0,0,0,0
+Healthcare,0,0,60,0,0,0,0,0
+Municipal Services,0,0,0,20,1,19,20,0
+Revenue Services,0,0,0,0,60,0,0,0
+Sanitation,0,0,0,20,0,20,20,0
+Transport,0,0,0,0,0,0,60,0
+Water Supply,0,9,11,0,0,0,0,40
